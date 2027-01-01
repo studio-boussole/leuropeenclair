@@ -1,0 +1,274 @@
+{
+  "FR": {
+    "2016-12": {
+      "chef": "Bernard Cazeneuve, Prime Minister",
+      "etat": "François Hollande, President of the Republic",
+      "partis": "Socialist Party, Radical Party of the Left and Ecologist Party.",
+      "fin": "The government resigned after the 2017 presidential election.",
+      "lois": {
+        "sapin2": {
+          "nom": "“Sapin 2” anti-corruption act",
+          "texte": "Creates the French Anti-Corruption Agency, a public register of lobbyists and protection for whistleblowers."
+        },
+        "source": {
+          "nom": "2017 budget act",
+          "texte": "Article 60 creates pay-as-you-earn income tax: tax is paid when the income is received. In force since 1 January 2019."
+        },
+        "citoyennete": {
+          "nom": "Equality and citizenship act",
+          "texte": "Creates a civic reserve open from the age of 16 and changes how social housing is allocated."
+        },
+        "securite": {
+          "nom": "Public security act",
+          "texte": "Sets common rules on the use of firearms by police, gendarmes, customs officers and soldiers of Operation Sentinelle."
+        },
+        "entrave": {
+          "nom": "Act on obstructing access to abortion",
+          "texte": "Extends this offence to online practices. Penalty: up to 2 years in prison and a €30,000 fine."
+        },
+        "vigilance": {
+          "nom": "Corporate duty of vigilance act",
+          "texte": "Companies with at least 5,000 employees in France, or 10,000 worldwide, must publish and apply a vigilance plan."
+        }
+      }
+    },
+    "2021-12": {
+      "chef": "Jean Castex, Prime Minister",
+      "etat": "Emmanuel Macron, President of the Republic",
+      "partis": "La République en marche, MoDem, Agir, Territoires de progrès, En commun and Radical Party.",
+      "fin": "The government resigned after the 2022 presidential election.",
+      "lois": {
+        "recherche": {
+          "nom": "Research programming act",
+          "texte": "Plans an extra €25 billion for public research over ten years, from 2021 to 2030."
+        },
+        "bioethique": {
+          "nom": "Bioethics act",
+          "texte": "Opens assisted reproduction to female couples and single women."
+        },
+        "sanitaire": {
+          "nom": "Health crisis management act",
+          "texte": "Extends the health pass to more places, including restaurants, and makes the Covid-19 vaccine compulsory for health workers."
+        },
+        "climat": {
+          "nom": "Climate and resilience act",
+          "texte": "Plans a step-by-step ban on renting out the worst-insulated homes, and bans some domestic flights where the train takes under 2.5 hours."
+        },
+        "republique": {
+          "nom": "Act reinforcing respect for the principles of the Republic",
+          "texte": "Makes home schooling subject to authorisation and requires subsidised associations to sign a “republican commitment” contract."
+        },
+        "rixain": {
+          "nom": "“Rixain” act on equality at work",
+          "texte": "Sets a 40% quota for women in senior management at large companies."
+        },
+        "ivg": {
+          "nom": "Act on the abortion time limit",
+          "texte": "Raises the legal limit from 12 to 14 weeks."
+        }
+      }
+    }
+  },
+  "ES": {
+    "2016-12": {
+      "chef": "Mariano Rajoy, Prime Minister",
+      "etat": "Felipe VI, King",
+      "partis": "Partido Popular (PP), minority government.",
+      "fin": "Congress removed the government through a vote of no confidence.",
+      "lois": {
+        "smi": {
+          "nom": "Decree on the 2017 minimum wage",
+          "texte": "Raises the minimum wage by 8%, to €707.70 per month."
+        },
+        "suelo": {
+          "nom": "Decree-law on “floor clauses”",
+          "texte": "Creates a free, out-of-court procedure to claim refunds from banks for these clauses in variable-rate mortgages."
+        },
+        "autonomos": {
+          "nom": "Self-employment act",
+          "texte": "Extends the initial period of reduced contributions for the newly self-employed from 6 to 12 months."
+        },
+        "art155": {
+          "nom": "Use of Article 155 of the Constitution",
+          "texte": "The Senate approves the measures requested by the government in Catalonia: removal of the regional government and elections on 21 December 2017."
+        },
+        "contrats": {
+          "nom": "Public procurement act",
+          "texte": "Ends contracts awarded without public notice and requires large contracts to be split into lots."
+        }
+      }
+    },
+    "2021-12": {
+      "chef": "Pedro Sánchez, Prime Minister",
+      "etat": "Felipe VI, King",
+      "partis": "PSOE and Unidas Podemos, in coalition.",
+      "fin": "A new Sánchez government took over after the 2023 election.",
+      "lois": {
+        "imv": {
+          "nom": "Decree-law on the minimum living income",
+          "texte": "Creates a state-guaranteed income, initially set at €462 per month for a person living alone."
+        },
+        "euthanasie": {
+          "nom": "Euthanasia act",
+          "texte": "Allows assistance in dying for adults with a serious, incurable illness or a serious, chronic and disabling condition, after two requests."
+        },
+        "climat": {
+          "nom": "Climate change act",
+          "texte": "Sets a target of cutting emissions by 23% by 2030 compared with 1990, and climate neutrality by 2050."
+        },
+        "travail": {
+          "nom": "Labour decree-law",
+          "texte": "Makes permanent contracts the norm and abolishes the temporary contract tied to a project or service."
+        },
+        "pensions": {
+          "nom": "Pensions act",
+          "texte": "Raises pensions every 1 January in line with the previous year’s average inflation."
+        },
+        "consentement": {
+          "nom": "Sexual freedom act, known as “solo sí es sí” (only yes means yes)",
+          "texte": "Defines sexual assault by the absence of consent and ends the distinction between abuse and assault."
+        },
+        "logement": {
+          "nom": "Housing act",
+          "texte": "Limits rents in areas declared under pressure and makes landlords pay agency fees."
+        }
+      }
+    }
+  },
+  "IT": {
+    "2016-12": {
+      "chef": "Paolo Gentiloni, Prime Minister",
+      "etat": "Sergio Mattarella, President of the Republic",
+      "partis": "Democratic Party, New Centre-Right (renamed Popular Alternative in 2017) and Centrists for Europe.",
+      "fin": "A new government took over after the March 2018 election.",
+      "lois": {
+        "banques": {
+          "nom": "Banking decree-law",
+          "texte": "Creates a €20 billion fund to guarantee or recapitalise struggling banks."
+        },
+        "vaccins": {
+          "nom": "Vaccination act",
+          "texte": "Makes ten vaccines compulsory up to the age of 16. They are required to enter nursery and preschool."
+        },
+        "concurrence": {
+          "nom": "Competition act",
+          "texte": "Changes the rules for car insurance, telecoms, energy and pharmacies, and plans the end of regulated gas and electricity prices."
+        },
+        "rei": {
+          "nom": "Decree on the inclusion income",
+          "texte": "Creates a single anti-poverty benefit, paid alongside personal support: up to about €485 per month for the largest families."
+        },
+        "electorale": {
+          "nom": "Electoral act, known as the “Rosatellum”",
+          "texte": "Three in eight seats in the Chamber go to the candidate who comes first in the constituency; the rest are shared out proportionally."
+        },
+        "biotestament": {
+          "nom": "Act on consent to treatment",
+          "texte": "Lets people set out in advance their wishes on treatment in case they can no longer decide. All treatment requires consent."
+        }
+      }
+    },
+    "2021-12": {
+      "chef": "Mario Draghi, Prime Minister",
+      "etat": "Sergio Mattarella, President of the Republic",
+      "partis": "When formed: Five Star Movement, Lega, Democratic Party, Forza Italia, Italia Viva, Article One and ministers with no party.",
+      "fin": "Draghi resigned on 21 July 2022. A new government took over after the September election.",
+      "lois": {
+        "pnrr": {
+          "nom": "Recovery plan decree-law",
+          "texte": "Sets up how Italy’s recovery plan (PNRR) is run and simplifies procedures, for example for public works."
+        },
+        "greenpass": {
+          "nom": "Decree-law on the Covid pass at work",
+          "texte": "Makes the Covid-19 pass compulsory to enter the workplace from 15 October 2021."
+        },
+        "penal": {
+          "nom": "Criminal trial act",
+          "texte": "Limits in principle how long appeals can last: two years on appeal and one year in the Court of Cassation, with exceptions."
+        },
+        "parite": {
+          "nom": "Equal pay act",
+          "texte": "Requires companies with more than 50 employees, down from 100, to file a report on the situation of women and men."
+        },
+        "enfants": {
+          "nom": "Decree on the single child allowance",
+          "texte": "Creates a monthly allowance for dependent children, based on family resources, from 1 March 2022."
+        },
+        "environnement": {
+          "nom": "Constitutional act on the environment",
+          "texte": "Writes the protection of the environment, biodiversity and ecosystems into the Constitution."
+        }
+      }
+    }
+  },
+  "DE": {
+    "2016-12": {
+      "chef": "Angela Merkel, Chancellor",
+      "etat": "Joachim Gauck, Federal President, then Frank-Walter Steinmeier from March 2017",
+      "partis": "CDU, CSU and SPD.",
+      "fin": "The government acted as caretaker from 24 October 2017. A new Merkel government took over.",
+      "lois": {
+        "retraite63": {
+          "nom": "Pensions act",
+          "texte": "Allows retirement from 63 without deductions after 45 years of contributions, an age that then rises in stages. Raises pensions for parents of children born before 1992."
+        },
+        "smic": {
+          "nom": "Minimum wage act",
+          "texte": "Creates the first national minimum wage: €8.50 gross per hour from 2015, with exceptions."
+        },
+        "quota": {
+          "nom": "Act on women in leadership positions",
+          "texte": "Sets a 30% quota on the supervisory boards of large listed companies from 2016."
+        },
+        "integration": {
+          "nom": "Integration act",
+          "texte": "Sets the region where recognised refugees must live for three years, with exceptions, and protects people from deportation during vocational training."
+        },
+        "eeg": {
+          "nom": "Renewable energy act",
+          "texte": "Support for renewable electricity has been set through auctions since January 2017, rather than by the state."
+        },
+        "mariage": {
+          "nom": "Same-sex marriage act",
+          "texte": "Opens marriage to same-sex couples from 1 October 2017."
+        }
+      }
+    },
+    "2021-12": {
+      "chef": "Olaf Scholz, Chancellor",
+      "etat": "Frank-Walter Steinmeier, Federal President",
+      "partis": "SPD, Greens and FDP. The FDP left the coalition in November 2024.",
+      "fin": "A new government took over after the February 2025 election.",
+      "lois": {
+        "smic12": {
+          "nom": "Minimum wage increase act",
+          "texte": "Raises the minimum wage to €12 gross per hour from 1 October 2022."
+        },
+        "armee": {
+          "nom": "Act on the special fund for the armed forces",
+          "texte": "Authorises the state to borrow up to €100 billion to equip the armed forces."
+        },
+        "burgergeld": {
+          "nom": "“Bürgergeld” act",
+          "texte": "Renames and changes the basic income support for jobseekers. Basic amount in 2023: €502 per month for a single person."
+        },
+        "travailleurs": {
+          "nom": "Skilled immigration act",
+          "texte": "Creates an “opportunity card”: one year to look for a job in Germany, for qualified people from non-EU countries. Available since June 2024."
+        },
+        "chauffage": {
+          "nom": "Building heating act",
+          "texte": "Plans at least 65% renewable energy for new heating systems, from 2024 in new development areas and later elsewhere."
+        },
+        "nationalite": {
+          "nom": "Citizenship act",
+          "texte": "Allows people to apply for citizenship after five years of residence instead of eight, and permits dual nationality."
+        },
+        "cannabis": {
+          "nom": "Cannabis act",
+          "texte": "Allows adults to possess up to 25 g of cannabis in public and to grow up to three plants, since 1 April 2024."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "FR": {
+    "gouvernement": {
+      "chef": "Sébastien Lecornu, Premier ministre",
+      "depuis": "Septembre 2025, reconduit en octobre 2025",
+      "partis": "À la formation d’octobre 2025 : Renaissance, Horizons, MoDem, UDI, un élu du groupe Liot, des ministres issus des Républicains sans l’accord de leur parti, et des personnalités sans parti.",
+      "situation": "En fonction. Gouvernement remanié le 26 février 2026.",
+      "echeance": "Élection présidentielle les 11 et 25 avril 2027.",
+      "etat": "Emmanuel Macron, président de la République"
+    },
+    "retraite": {
+      "bref": "Une retraite de base calculée sur les 25 meilleures années, plus une complémentaire par points.",
+      "age": "62 ans et 9 mois pour les personnes nées en 1964 ou au 1er trimestre 1965.",
+      "evolution": "Monte jusqu’à 64 ans pour les personnes nées à partir de 1969.",
+      "qui": "Les cotisations des actifs financent les pensions des retraités : c’est la répartition.",
+      "calcul": "Salaire moyen des 25 meilleures années × taux (50 % au maximum) × durée cotisée ÷ durée requise. S’ajoutent les points Agirc-Arrco des salariés du privé.",
+      "duree": "170 trimestres (42 ans et demi) pour le taux plein, pour les personnes nées en 1964. Taux plein automatique à 67 ans.",
+      "tot": "Possible pour les carrières longues commencées avant 16, 18, 20 ou 21 ans.",
+      "salarie": "6,9 % du salaire brut jusqu’à 4 075 € par mois, plus 0,4 % sur tout le salaire. La complémentaire s’ajoute.",
+      "employeur": "8,55 % du salaire brut jusqu’à 4 075 € par mois, plus 2,11 % sur tout le salaire. La complémentaire s’ajoute.",
+      "change": "La réforme de 2023 est suspendue jusqu’en janvier 2028. Le budget 2027 de la Sécurité sociale, validé pour l’essentiel par le Conseil constitutionnel le 30 décembre 2026, maintient cette suspension."
+    },
+    "exemples": {
+      "calcul": "Avec un salaire moyen de 2 400 € par mois sur les 25 meilleures années et 170 trimestres : 2 400 × 50 % × 170 ÷ 170 = 1 200 € par mois. Avec 160 trimestres et un départ à 67 ans : 2 400 × 50 % × 160 ÷ 170 = 1 129 € par mois. La complémentaire s’ajoute.",
+      "salarie": "Sur un salaire brut de 3 000 € par mois : 3 000 × (6,9 % + 0,4 %) = 219 €. La complémentaire ajoute 3 000 × (3,15 % + 0,86 %) = 120,30 €. Total : 339,30 € retirés du salaire chaque mois.",
+      "employeur": "Pour le même salaire de 3 000 € : 3 000 × (8,55 % + 2,11 %) = 319,80 €. La complémentaire ajoute 3 000 × (4,72 % + 1,29 %) = 180,30 €. Total : 500,10 € payés en plus du salaire chaque mois."
+    }
+  },
+  "ES": {
+    "gouvernement": {
+      "chef": "Pedro Sánchez, président du gouvernement par intérim",
+      "depuis": "Juin 2018",
+      "partis": "PSOE et Sumar (gouvernement sortant).",
+      "situation": "Le gouvernement sortant assure l’intérim depuis les élections du 29 novembre 2026. Sièges : PP 134, PSOE 116, Vox 52, sur 350. La majorité absolue est à 176.",
+      "echeance": "Le roi a proposé Alberto Núñez Feijóo (PP) comme chef de gouvernement le 29 décembre 2026. Débat d’investiture les 12 et 13 janvier 2027.",
+      "etat": "Felipe VI, roi"
+    },
+    "retraite": {
+      "bref": "Une pension calculée sur les salaires cotisés et la durée de carrière.",
+      "age": "67 ans avec moins de 38 ans et 6 mois de cotisation, 65 ans au-delà.",
+      "evolution": "Pas d’autre hausse prévue : 2027 est la dernière étape.",
+      "qui": "Les cotisations des actifs financent les pensions des retraités : c’est la répartition.",
+      "calcul": "En 2027, moyenne des 304 meilleurs mois sur les 308 derniers, ou des 300 derniers si c’est plus avantageux. La pension en représente 50 % après 15 ans de cotisation, et 100 % à partir de 37 ans.",
+      "duree": "15 ans au minimum.",
+      "tot": "Possible jusqu’à 2 ans avant l’âge légal, avec 35 ans de cotisation.",
+      "salarie": "4,7 % du salaire brut, plus 0,17 %. Couvre aussi les arrêts maladie.",
+      "employeur": "23,6 % du salaire brut, plus 0,83 %. Couvre aussi les arrêts maladie.",
+      "change": "L’âge légal est passé à 67 ans en 2027 : c’est la fin de la hausse progressive."
+    },
+    "exemples": {
+      "calcul": "Avec un salaire de 2 000 € par mois sur ces 304 mois : 304 × 2 000 ÷ 354,67 = 1 714 €, versés 14 fois par an après 37 ans de cotisation, soit environ 24 000 € par an. Après 15 ans de cotisation, la moitié : environ 12 000 € par an.",
+      "salarie": "Sur un salaire brut de 3 000 € par mois : 3 000 × (4,7 % + 0,17 %) = 146,10 € retirés du salaire chaque mois.",
+      "employeur": "Pour le même salaire de 3 000 € : 3 000 × (23,6 % + 0,83 %) = 732,90 € payés en plus du salaire chaque mois."
+    }
+  },
+  "IT": {
+    "gouvernement": {
+      "chef": "Giorgia Meloni, présidente du Conseil",
+      "depuis": "22 octobre 2022",
+      "partis": "Fratelli d’Italia, Lega, Forza Italia et Noi moderati.",
+      "situation": "En fonction.",
+      "echeance": "Élections législatives en 2027, date non fixée.",
+      "etat": "Sergio Mattarella, président de la République"
+    },
+    "retraite": {
+      "bref": "Un compte virtuel : chacun accumule ses cotisations, converties en pension au départ.",
+      "age": "67 ans et 1 mois en 2027.",
+      "evolution": "67 ans et 3 mois en 2028.",
+      "qui": "Les cotisations des actifs financent les pensions des retraités. Le compte est virtuel : l’argent n’est pas placé.",
+      "calcul": "Cotisations revalorisées selon la croissance du PIB × un coefficient lié à l’âge de départ. Une règle mixte s’applique à ceux qui ont cotisé avant 1996.",
+      "duree": "20 ans au minimum.",
+      "tot": "Possible en 2027 sans condition d’âge après 42 ans et 11 mois de cotisation pour les hommes, 41 ans et 11 mois pour les femmes. À titre d’essai, aussi pour ceux qui avaient 64 ans et 39 ans de cotisation (38 pour les femmes) fin 2026, avec un calcul de pension différent et une demande avant le 30 avril 2027.",
+      "salarie": "9,19 % du salaire brut. Couvre aussi l’invalidité et la réversion.",
+      "employeur": "23,81 % du salaire brut. Couvre aussi l’invalidité et la réversion.",
+      "change": "L’âge suit l’espérance de vie. La durée exigée pour partir plus tôt a aussi augmenté d’un mois en 2027, et augmentera de deux mois en 2028."
+    },
+    "exemples": {
+      "calcul": "Avec un salaire de 30 000 € par an pendant 40 ans : 30 000 × 33 % = 9 900 € inscrits sur le compte chaque année, donc 396 000 € après 40 ans, sans compter la revalorisation. Le coefficient à 67 ans est de 5,514 % en 2027 : 396 000 × 5,514 % = 21 835 € par an. Il augmente un peu pour chaque mois de plus.",
+      "salarie": "Sur un salaire brut de 3 000 € par mois : 3 000 × 9,19 % = 275,70 € retirés du salaire chaque mois.",
+      "employeur": "Pour le même salaire de 3 000 € : 3 000 × 23,81 % = 714,30 € payés en plus du salaire chaque mois."
+    }
+  },
+  "DE": {
+    "gouvernement": {
+      "chef": "Friedrich Merz, chancelier",
+      "depuis": "6 mai 2025",
+      "partis": "CDU, CSU et SPD.",
+      "situation": "En fonction.",
+      "echeance": "Élection du président fédéral le 30 janvier 2027. Élections législatives en 2029.",
+      "etat": "Frank-Walter Steinmeier, président fédéral"
+    },
+    "retraite": {
+      "bref": "Des points gagnés chaque année selon le salaire, multipliés par la valeur du point.",
+      "age": "66 ans et 4 mois pour les personnes nées en 1960, 66 ans et 6 mois pour celles nées en 1961.",
+      "evolution": "67 ans pour les personnes nées à partir de 1964.",
+      "qui": "Les cotisations des actifs financent les pensions des retraités. L’épargne d’entreprise ou individuelle s’ajoute.",
+      "calcul": "Points accumulés × valeur du point, soit 42,52 € par mois depuis le 1er juillet 2026.",
+      "duree": "5 ans au minimum.",
+      "tot": "Possible 2 ans plus tôt sans perte après 45 ans de cotisation. Avec 35 ans de cotisation, départ possible dès 63 ans, avec 0,3 % de moins par mois d’avance.",
+      "salarie": "9,3 % du salaire brut. Couvre aussi l’invalidité et la réversion.",
+      "employeur": "9,3 % du salaire brut. Couvre aussi l’invalidité et la réversion.",
+      "change": "Une réforme est en discussion mais n’est pas adoptée. La décision du gouvernement est attendue en 2027."
+    },
+    "exemples": {
+      "calcul": "Gagner le salaire moyen (53 452 € par an en 2027, chiffre provisoire) donne 1 point ; en gagner la moitié donne un demi-point. Après 45 ans au salaire moyen : 45 × 42,52 € = 1 913,40 € par mois.",
+      "tot": "Avec 35 ans de cotisation et un départ 12 mois avant l’âge prévu : 12 × 0,3 % = 3,6 % de moins. Une pension de 1 500 € devient 1 500 × 96,4 % = 1 446 € par mois.",
+      "salarie": "Sur un salaire brut de 3 000 € par mois : 3 000 × 9,3 % = 279 € retirés du salaire chaque mois.",
+      "employeur": "Pour le même salaire de 3 000 € : 3 000 × 9,3 % = 279 € payés en plus du salaire chaque mois."
+    }
+  }
+}

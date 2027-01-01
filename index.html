@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L’Europe en clair</title>
+<meta name="description" content="Compare la France, l’Espagne, l’Italie et l’Allemagne avec des chiffres officiels : travail, économie, population, retraites. Et les candidats à la présidentielle de 2027, avec les sources.">
+<meta name="claude:search" content="L’Europe en clair (Europe Made Clear) : site qui compare la France, l'Espagne, l'Italie et l'Allemagne avec des chiffres Eurostat. En français ou en anglais (French or English). On coche les pays à comparer, puis on lit près de quarante indicateurs en barres (travail, études et premier emploi, économie, population, immigration, retraites, vie quotidienne) et leur évolution depuis 2016. Une fiche par pays, en parties qui s’ouvrent et se ferment, décrit le gouvernement, ceux d’il y a 5 et 10 ans avec leurs lois, et le système de retraite, puis range ses chiffres par thème. Une page présente les candidats à la présidentielle française de 2027, leur parti et leurs propositions sourcées sur neuf sujets (French presidential election 2027 candidates). Comparateur de pays, tableau de bord européen.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Les balises marquées data-t sont traduites avec les fichiers du dossier langues/ -->
+<!-- 1. Le bandeau : le menu et le titre -->
+<header class="bande">
+  <div class="haut">
+    <!-- À gauche les pays, à droite la présidentielle, qui est un sujet à part -->
+    <nav id="menu"></nav>
+    <div class="cote">
+      <a id="election" href="#presidentielle">Présidentielle 2027</a>
+      <select id="langue" aria-label="Langue"></select>
+    </div>
+  </div>
+  <h1 id="titre">L’Europe en clair</h1>
+  <p id="intro" data-t="intro">Le comparateur des pays européens : leurs chiffres côte à côte. Pour tout savoir sur un seul pays, touche son drapeau en haut.</p>
+  <!-- L'encart de la présidentielle : rempli par app.js, il disparaît tout seul après le second tour -->
+  <aside id="encart" aria-labelledby="t-encart" hidden></aside>
+</header>
+
+<main id="comparateur">
+  <!-- Les cases à cocher : elles restent visibles en haut quand on descend dans la page -->
+  <div class="bande" id="choix-pays" role="group" aria-labelledby="t-pays">
+    <strong id="t-pays" data-t="groupe">Pays à comparer</strong>
+    <div id="pays"></div>
+    <small id="dernier" role="status"></small>
+  </div>
+
+  <!-- 2. Les barres : remplies par app.js -->
+  <section class="bande" aria-labelledby="t-barres">
+    <h2 id="t-barres" data-t="derniers">Les derniers chiffres</h2>
+    <div id="themes" role="group"></div>
+    <div id="barres"><p data-t="chargement">Chargement des chiffres…</p></div>
+  </section>
+
+  <!-- 3. La courbe : dessinée par app.js -->
+  <section class="bande courbe" aria-labelledby="t-courbe">
+    <h2 id="t-courbe" data-t="evolution">L’évolution depuis 2016</h2>
+    <label for="choix" data-t="indicateur">Indicateur</label>
+    <select id="choix"></select>
+    <div id="lecture" aria-live="polite"></div>
+    <svg id="graphe" role="img" tabindex="0"></svg>
+    <p id="note"></p>
+    <details>
+      <summary data-t="tableau">Voir les chiffres en tableau</summary>
+      <div class="defile"><table id="tableau"></table></div>
+    </details>
+  </section>
+</main>
+
+<!-- 4. La fiche d’un pays : remplie par app.js, cachée tant qu’on compare -->
+<main id="fiche" hidden></main>
+
+<footer class="bande">
+  <p id="pied">Source des chiffres : Eurostat.</p>
+  <a href="#mentions" data-t="mentions">Mentions légales</a>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

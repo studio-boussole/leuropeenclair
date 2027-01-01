@@ -1,0 +1,461 @@
+{
+  "titre": "2027 presidential election",
+  "lien": "See the candidates for the 2027 presidential election",
+  "encart": {
+    "titre": "French election 2027: compare the programmes",
+    "date": "First round on {tour1}, second round on {tour2}.",
+    "texte": "What {n} candidates propose on {sujets} topics, with sources. The site does not say who to vote for.",
+    "programmes": "See the programmes",
+    "jeu": "Play: who are you close to?"
+  },
+  "intro": "The French elect their president on {tour1} and {tour2}.",
+  "officiel": "There is no official list yet: to run, a candidate needs 500 signatures from elected officials, checked by the Constitutional Council. Until then, it can change.",
+  "liste": "Declared candidates",
+  "colonnes": [
+    "Party or movement",
+    "Candidate",
+    "Announced"
+  ],
+  "sansParti": "No party",
+  "notes": {
+    "xavier-bertrand": "Official launch expected in January 2027.",
+    "raphael-glucksmann": "Winner of the Socialist primary.",
+    "jean-luc-melenchon": "La France insoumise disputes this label and asked to be placed on the left. Appeal rejected by the Council of State in February 2026.",
+    "marine-le-pen": "The Rassemblement national disputed this label. Appeal rejected by the Council of State in March 2024.",
+    "eric-zemmour": "Reconquête disputes this label.",
+    "nicolas-dupont-aignan": "Also described as sovereigntist.",
+    "florian-philippot": "Also described as sovereigntist.",
+    "francois-asselineau": "Sovereigntist. Sources do not place him in the same group.",
+    "antoine-mikolajczak": "Sources do not place his party in the same group.",
+    "teddy-riner": "Movement: La France qu’on veut.",
+    "bruno-retailleau": "He said he would decide in late January or early February 2027 whether to stay in the race."
+  },
+  "listeNote": "Within each group, in alphabetical order of parties. The date is when the candidacy was announced, chosen or confirmed. Other people have declared and are tracked by at least two of the sites cited: Augustin Billetdoux, Joël Chevé, Christian Collovati, Sylvain Durif, Jean-François Legendre, Benoît Mathieu and Manolo Mlekuz.",
+  "propositions": "What they propose",
+  "regle": "The same nine topics for everyone. Candidates run from far left to far right, then in alphabetical order. This classification is not the site’s own: the rule and its sources are higher up, under “Declared candidates”. This is a summary: each link leads to the full text. These are their promises and their figures, not the site’s.",
+  "vues": {
+    "sujet": "By topic",
+    "candidat": "By candidate"
+  },
+  "sujets": {
+    "retraites": "Pensions",
+    "argent": "Cost of living and taxes",
+    "heritage": "Inheritance",
+    "immigration": "Immigration",
+    "securite": "Security and justice",
+    "climat": "Energy and climate",
+    "sante": "Health",
+    "ecole": "Schools",
+    "europe": "Europe and defence"
+  },
+  "vide": "No proposal found as of {date}.",
+  "compte": "{n} topics out of {total}",
+  "pourquoi": "{total} candidates have declared. This section covers {n} of them: those with a score in the mesinfos polling average for December 2026.",
+  "compteCandidats": "{n} candidates",
+  "swipe": "When “Swipe Your President” is cited, the position comes from that tracking site, which links to the original text. Most sources are in French.",
+  "lexique": "Words to know",
+  "lexiqueResume": "Pay-as-you-go, funded pensions, CSG, birthright citizenship…",
+  "mots": [
+    [
+      "Pay-as-you-go",
+      "Today’s workers’ contributions pay today’s pensions."
+    ],
+    [
+      "Funded pension",
+      "Money set aside is invested, then pays for your own retirement."
+    ],
+    [
+      "CSG",
+      "A levy on almost all income, including wages and pensions, that mainly funds Social Security."
+    ],
+    [
+      "Inheritance tax",
+      "The tax paid on what you receive from someone who has died. A child pays nothing on the first €100,000 received from each parent. Above that, rates run from 5 to 45%.",
+      [
+        "Service-Public, 19 août 2026",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F35794?lang=fr"
+      ]
+    ],
+    [
+      "Gift",
+      "What people give during their lifetime. Above a certain limit, it is taxed too."
+    ],
+    [
+      "Dutreil pact",
+      "A rule that leaves 75% of the value untaxed when a family business is passed on."
+    ],
+    [
+      "Birthright citizenship",
+      "Becoming French because you were born in France, under certain conditions."
+    ],
+    [
+      "Minimum sentence",
+      "A lowest sentence the judge must in principle hand down."
+    ],
+    [
+      "NATO’s integrated command",
+      "The alliance’s shared military structure. A country can leave it and remain a NATO member."
+    ],
+    [
+      "Parcoursup",
+      "The website where pupils apply for a place in higher education."
+    ]
+  ],
+  "positions": {
+    "nathalie-arthaud": {
+      "retraites": "Reverse the 2023 reform and allow retirement at 60, with no funded pensions.",
+      "argent": "Minimum wage at €2,200 net a month and wages that follow prices. Expropriate oil and arms shareholders without compensation.",
+      "heritage": "No measure found on inheritance. In July 2025, she criticised the Dutreil pact, which she says lets big bosses escape inheritance tax.",
+      "immigration": "Give legal status to all undocumented people. Freedom to move and settle.",
+      "securite": "No measure on police, sentences or prisons. Against racism, she says she relies on workers’ mobilisation, not on the police or the courts.",
+      "climat": "Organise and rationalise energy production and water use, with no detailed measure. Ban new giant irrigation reservoirs.",
+      "sante": "Give billions to hospitals rather than to war, and decide on hiring from the needs staff express.",
+      "ecole": "More funding against overcrowded classes. In 2022, she wanted public money to go only to state schools.",
+      "europe": "Reject rearmament and a European army. Against arms deliveries to Ukraine."
+    },
+    "gabriel-attal": {
+      "retraites": "Scrap the legal age: only the length of contributions would count. Open a funded account for each child, with €1,000 from the state at birth.",
+      "argent": "Scrap the CSG levy on earnings from work: up to €270 more net a month, according to his booklet. €150 billion in savings over five years.",
+      "heritage": "No increase in inheritance tax. Let each grandparent give each grandchild up to €100,000 tax-free.",
+      "immigration": "Quotas voted by Parliament and a points system. Family reunification possible after 24 months in France, instead of 18.",
+      "securite": "A municipal police force in every town of over 10,000 people. Hire 3,000 judges, prosecutors and clerks. Reduced sentences for minors would no longer be automatic.",
+      "climat": "Confirm 14 new nuclear reactors. Cut fossil fuels from nearly 60% to 30% of energy use by 2035, then carbon neutrality in 2050.",
+      "sante": "More than 20,000 medical assistants to free up doctors’ time. Compulsory HPV vaccination between ages 11 and 14.",
+      "ecole": "Fewer than 20 pupils per class in primary school. Teachers paid €200 more net a month, up to €500 in mid-career.",
+      "europe": "Create a “United States of Europe”. Defence budget at 3% of GDP in 2032 and 3.5% in 2035. Extend French nuclear protection to European allies."
+    },
+    "nicolas-dupont-aignan": {
+      "retraites": "A fixed age of 62 and pensions that at least follow inflation. Add a funded top-up.",
+      "argent": "Minimum wage at €1,600 net a month, offset by lower contributions. 0% VAT on 50 basic products.",
+      "heritage": "Scrap inheritance tax on the main home and on the first 100 hectares of farmland. Double the limits for tax-free gifts.",
+      "immigration": "Leave the Schengen area and hire 10,000 border officers. End birthright citizenship by referendum. Suspend family reunification and scrap state medical aid.",
+      "securite": "40,000 new prison places and 20,000 guards. Presumption of self-defence for police officers who use their weapon.",
+      "climat": "Keep nuclear power at 70% or more of electricity. Double the home renovation grant budget, from €3 billion to €6 billion. Scrap the 2035 end of new petrol and diesel cars.",
+      "sante": "Go from about 8,500 to 13,000 doctors trained a year. No bed closures for at least five years. An MRI scan within twenty days.",
+      "ecole": "Compulsory uniforms. 30% more hours of French and maths in primary school. Teachers’ pay up 15% in four years.",
+      "europe": "Leave the European Union if the French agree in a referendum. Stop support for Ukraine and lift sanctions against Russia."
+    },
+    "raphael-glucksmann": {
+      "retraites": "Repeal the 2023 reform and go back to 62, with earlier retirement for physically demanding jobs. No funded pensions.",
+      "argent": "Minimum wage at €1,700 net a month. One-off 5% contribution on fortunes over €100 million.",
+      "heritage": "Higher tax on the largest inheritances, those above €2 million, or 1% of them according to him. Review the Dutreil pact. He expects €15 billion a year from this.",
+      "immigration": "Give legal status to 250,000 to 300,000 undocumented workers. Make legal work immigration easier and open local elections to non-EU foreigners.",
+      "securite": "Neighbourhood police constantly present on the ground. A national office against money laundering. Twice as many local law and justice centres.",
+      "climat": "€200 billion of public money over five years. At least double renewable energy by 2035 and extend existing nuclear reactors. One million electric cars leased at €100 a month.",
+      "sante": "His party’s 2025 plan: stop paying hospitals per procedure, organise care area by area and make young people’s mental health a priority.",
+      "ecole": "Teachers’ pay up 10%, and up to 25% in mid-career. Replace the Parcoursup admissions platform. Link funding of private schools to social mix.",
+      "europe": "A joint European loan of €500 billion for defence. Increase aid to Ukraine, using frozen Russian assets, and bring it into the European Union."
+    },
+    "marine-le-pen": {
+      "retraites": "Repeal the 2023 reform on 1 January 2028. Retirement at 60 with 40 years of contributions for those who started before 20, and up to 62 with 42 years for others. Add a funded part.",
+      "argent": "€140 billion in net savings by 2032 and at least €30 billion in net tax cuts. Lower VAT on energy and essential products. A tax on financial wealth that leaves out property.",
+      "heritage": "Stop counting the main home in gifts and inheritances, up to €850,000. In 2022, she proposed €300,000.",
+      "immigration": "A referendum on immigration. End birthright citizenship and give priority to French nationals. Deport foreigners convicted of a crime or offence once they have served their sentence.",
+      "securite": "Her party’s 2024 programme: minimum sentences, adult criminal responsibility at 16 and presumption of self-defence for police.",
+      "climat": "Keep the 2050 carbon neutrality target. Her party’s 2024 programme: relaunch nuclear power and leave EU rules on energy prices.",
+      "sante": "Her party’s 2024 programme: scrap regional health agencies, limit administrative jobs in hospitals to 10% and train more doctors.",
+      "ecole": "Uniforms in primary and lower secondary school and an end to the Parcoursup admissions platform. Expel pupils over 16 who cause damage or make threats.",
+      "europe": "Stay in the European Union but cap France’s net contribution at €5 billion a year. Leave NATO’s integrated command. End financial aid to Ukraine within six months, without ruling out military aid."
+    },
+    "david-lisnard": {
+      "retraites": "Keep a pay-as-you-go base and add a compulsory funded part. Retirement age chosen according to contributions. Capital reports retirement at 65 with 43 and a half years of contributions.",
+      "argent": "€80 billion in savings by 2028 and 450,000 fewer civil service jobs over the term. Cut the CSG levy on workers by three points.",
+      "heritage": "Scrap inheritance tax between parents and children, including when a business is passed on.",
+      "immigration": "Divide the number of residence permits by eight, with quotas. End automatic birthright citizenship. Ten years of legal residence before non-contributory benefits.",
+      "securite": "20,000 new prison places. Minimum sentences for repeat offenders and adult criminal responsibility at 16.",
+      "climat": "Build new reactors, large and small. Scrap the rule limiting building on natural land (“zero net artificialisation”).",
+      "sante": "Scrap regional health agencies and allow direct access to specialists. Let doctors keep choosing where they work, with incentives where they are lacking.",
+      "ecole": "Free choice of school with an “education voucher”: public money follows the pupil. More French and maths in the mornings.",
+      "europe": "Support Ukraine’s independence. Stay allied with the United States without aligning on every position. End the 1968 agreement with Algeria."
+    },
+    "jean-luc-melenchon": {
+      "retraites": "Repeal the 2023 reform, then move towards full-pension retirement at 60 after 40 years of contributions. For a full career, a pension at least equal to the minimum wage.",
+      "argent": "Minimum wage at €1,700 net a month and frozen prices on basic products. Bring back the wealth tax and tax fortunes over €100 million at 2% or more.",
+      "heritage": "No tax below €150,000. More tax on the largest fortunes, counting all gifts and inheritances received over a lifetime, and a maximum inheritance of €12 million.",
+      "immigration": "Make the ten-year residence card the standard permit. Give legal status to undocumented workers, students and parents of schoolchildren. Close detention centres.",
+      "securite": "Ban tasers and sting-ball grenades for everyday policing. Repeal the 2017 law on police use of firearms. A binding mechanism against prison overcrowding.",
+      "climat": "100% renewable energy by 2060 at the latest. Stop the new reactor programme and not extend plants beyond 60 years. Insulate at least 700,000 homes a year.",
+      "sante": "Regulate where doctors set up. Stop paying hospitals per procedure. Legalise cannabis under a state monopoly.",
+      "ecole": "Truly free state schools, including meals and transport. Fewer than 19 pupils per class and compulsory schooling until 18. Scrap the Parcoursup admissions platform.",
+      "europe": "Leave NATO’s integrated command, then NATO itself in stages. Propose new European treaties, put to a referendum. In Ukraine, seek a ceasefire and the withdrawal of Russian troops."
+    },
+    "edouard-philippe": {
+      "retraites": "Move gradually to 65 and 45 years of contributions, in under ten years. He says one in three people could leave earlier. A funded part for all employees.",
+      "argent": "No new tax for five years and nearly €150 billion in savings. No income tax or employee contributions on hours worked beyond 35.",
+      "heritage": "No increase. Encourage passing wealth on earlier: raise gift limits sharply for three years and keep gifts to children and grandchildren tax-free for a first home.",
+      "immigration": "Halve legal immigration. Suspend family reunification for five years. End the 1968 agreement with Algeria.",
+      "securite": "A “narco state of emergency” in the areas hit hardest by drug trafficking. Minimum sentences brought back and new prisons. RSA income support suspended for convicted offenders.",
+      "climat": "Build 14 new nuclear reactors. Raise rail’s share of freight to 20%. Give the same help for a used electric car as for a new one.",
+      "sante": "Each doctor would give at least one week a year to areas short of doctors. Regulate where they set up if talks fail after a year. 14,000 doctors trained a year.",
+      "ecole": "Tutoring for every pupil. Teachers’ pay up 20% in five years. Phones banned from primary to upper secondary school.",
+      "europe": "Support Ukraine and its entry into NATO. Go from 45,000 to 250,000 reservists. Compulsory national service, military or civilian."
+    },
+    "natacha-polony": {
+      "retraites": "Stop raising pensions above €2,500 a month in line with prices. No position found on the retirement age.",
+      "argent": "€250 more net a month up to a gross salary of €4,500, by replacing some contributions with the CSG levy. €5 billion in revenue from very large fortunes and inheritances.",
+      "heritage": "Reform tax on inheritances of several million euros and on very large fortunes, while sparing industrial businesses. €5 billion expected.",
+      "immigration": "Family reunification after five years of residence and with income of at least twice the minimum wage. Make irregular stay an offence again. Link visas to cooperation from countries of origin.",
+      "securite": "Minimum prison sentences from the first conviction for violence, armed offences or drug trafficking.",
+      "climat": "Make EDF a national public service with a monopoly and build new reactors. Reuse ten times more waste water by 2030.",
+      "sante": "20,000 doctors in areas that lack them, through compulsory service of three years. 4,000 more places a year in medical schools.",
+      "ecole": "Bring back dedicated teacher training colleges and raise teachers’ pay by at least 20%. Anonymous national exams from age 11 to 18.",
+      "europe": "Stay in the European Union and renegotiate the Schengen agreements. Help Ukraine on condition that the money buys European weapons."
+    },
+    "bruno-retailleau": {
+      "retraites": "Retirement possible from 63, full pension at 65. An individual fund for each employee, fed by 1% of salary.",
+      "argent": "Cut contributions by €30 billion a year, half of it for employees: about €500 net a year on the median salary. End the 35-hour week.",
+      "heritage": "Lower inheritance tax. Let each donor pass on up to €150,000 tax-free to someone under 30, or €100,000 to someone under 40.",
+      "immigration": "End birthright citizenship and require ten years in France to become French. Quotas set by law. Social benefits after five years of residence and work.",
+      "securite": "Minimum sentences for violence against police officers, gendarmes and firefighters. Abolish the judges who oversee how sentences are served. His security and justice chapters are marked “coming soon”.",
+      "climat": "Extend nuclear plants to 80 years and build the planned reactors. Stop subsidising wind turbines.",
+      "sante": "Put a doctor in charge of each hospital. Cut paperwork with AI. A €200 allowance for doctors who volunteer in areas short of doctors.",
+      "ecole": "An entrance exam for lower secondary school, ability groups and an end to the single-track collège. A thousand autonomous state schools.",
+      "europe": "Keep aid to Ukraine at the same level. Prefer national armies and agreements between countries to a common European defence. Set aside EU law when it exceeds its powers."
+    },
+    "teddy-riner": {
+      "retraites": "A reform he calls unavoidable. Keep pay-as-you-go, without ruling out a funded part. No figures yet.",
+      "argent": "Narrow the gap between gross and net pay, and ease charges on companies. Let those who want to work more than 35 hours. In the overseas territories, cap the price of ten basic products.",
+      "securite": "Build new prison places so that sentences are carried out. No number given.",
+      "climat": "A five-year national water plan, with private companies. No position found on energy.",
+      "europe": "Against sending French troops to Ukraine. On aid, he wants to put the question to the French people."
+    },
+    "fabien-roussel": {
+      "retraites": "Repeal the 2023 reform and set full-pension retirement at 60.",
+      "argent": "Minimum wage at €2,200 gross a month and wages that follow prices. Fuel capped at €1.60 a litre. Bring back the wealth tax.",
+      "heritage": "No tax on inheritances below €200,000. Higher tax on the largest ones.",
+      "immigration": "Give legal status to undocumented workers in jobs short of staff. Reject preference for French nationals.",
+      "securite": "60,000 neighbourhood police officers, gendarmes and customs officers. Ban rubber-bullet launchers.",
+      "climat": "Double low-carbon electricity by 2050, with 20 large reactors and 12 small ones. Nationalise TotalEnergies. Leave the European electricity market.",
+      "sante": "Hire 100,000 people in public hospitals. Reimburse prescribed care at 100%.",
+      "ecole": "Hire 90,000 teachers. Scrap the Parcoursup admissions platform and open 300,000 places in public higher education.",
+      "europe": "Leave NATO and freeze military budgets."
+    },
+    "dominique-de-villepin": {
+      "retraites": "Replace the legal age of 64 with a points-based pension: everyone would choose when to retire. A public pension fund, with €15 billion a year.",
+      "argent": "Replace over €200 billion of contributions with the CSG levy in ten years: eventually €200 more net a month on average, €100 on the minimum wage. Bring back the wealth tax.",
+      "heritage": "No tax between parents and children up to €1 million, then rates rising to 50 or 60%. In August, he also wanted gifts made during one’s lifetime to be fully tax-free.",
+      "immigration": "Agreements with countries of origin to increase returns. Compulsory biometric registration of foreigners without a permit. An independent authority to publish the figures.",
+      "securite": "An agency against drug trafficking. 15,000 places for first-time offenders. Speed up the hiring of judges and prosecutors.",
+      "climat": "Go ahead with six reactors. A carbon tax fully paid back to households. Fuel prices capped at €2.50 a litre.",
+      "sante": "50% more spending on prevention over five years. Cap what people pay out of pocket according to income.",
+      "ecole": "Teachers’ pay up by at least 10%. 100 hours of arts practice a year. Have private schools take their share of social mix.",
+      "europe": "A European security council with willing countries and a European defence pillar within NATO. Aim for 3.5% of GDP on defence between 2031 and 2036, if growth allows."
+    },
+    "eric-zemmour": {
+      "retraites": "Retirement at 64 in 2032, then 65 in 2036. Move gradually to a fully funded system.",
+      "argent": "Scrap the CSG levy and the wealth tax. Cut fuel taxes by 40 cents.",
+      "heritage": "Scrap inheritance tax between parents and children, with no upper limit.",
+      "immigration": "Stop legal and illegal immigration. Remove foreigners who are undocumented, offenders or long-term unemployed, which he calls “remigration”. Reserve family benefits and social housing for French nationals.",
+      "securite": "100,000 prison places in 24 months and 40,000 guards. Minimum sentences brought back and an end to adjusted sentences.",
+      "climat": "Cancel the 2035 end of new petrol and diesel cars. In 2022, he proposed 14 nuclear reactors and a halt to wind farm projects.",
+      "sante": "Scrap regional health agencies and the numerus clausus, which limits places in medicine. No income tax for retired doctors who go back to work.",
+      "ecole": "End the single-track collège, with vocational paths from age 13. Demanding exams at each stage.",
+      "europe": "Stop all support for Ukraine and favour diplomacy. In 2024, he wanted national law to come before EU law and a 20% cut in the contribution to the European Union."
+    }
+  },
+  "orientations": {
+    "extreme-gauche": "Far left",
+    "gauche": "Left",
+    "centre": "Centre",
+    "droite": "Right",
+    "extreme-droite": "Far right",
+    "autre": "Other or unclassified"
+  },
+  "classement": "This classification is not the site’s own. It first follows the blocs the Interior Ministry uses to present election results (February 2026 grid). When a party is not named there, it follows two sites that classify the candidates, presidentielle-france.fr and Hémicycle. If they disagree, or there is no classification, the person is under “Other”. Candidates without a party follow Hémicycle.",
+  "sondages": {
+    "titre": "Latest polls",
+    "regle": "First-round voting intentions, in %. The site shows each pollster’s latest poll, most recent first, with the longest list of candidates tested. Rows follow the order of the most recent poll.",
+    "prudence": "A poll is a snapshot, not a prediction. According to the official notices, the margin of error is about 1 to 3 points for most of these polls. A dash means the person was not on the list tested. Marine Tondelier (Les Écologistes) withdrew in December, so she is no longer in the table. Four of these polls still tested her, at between 1.5 and 2.5%.",
+    "candidat": "Candidate",
+    "qui": "Who ran these polls?",
+    "detail": "Carried out from {debut} to {fin} for {pour}, among {n} registered voters.",
+    "notice": "Official notice",
+    "resume": "{n} pollsters, from {debut} to {fin}"
+  },
+  "carte": {
+    "titre": "Voting maps",
+    "resume": "2022 results by department, December 2026 poll by large area",
+    "vues": {
+      "2022": "2022 results",
+      "sondage": "December 2026 poll"
+    },
+    "v2022": {
+      "regle": "The official results of the last presidential election, as % of valid votes. These are not voting intentions for 2027: several candidates have changed.",
+      "montrer": "What to show?",
+      "tours": {
+        "t1": "First round, {date}",
+        "t2": "Second round, {date}"
+      },
+      "tete": "Who came first",
+      "abstention": "Abstention",
+      "lieu": "Where?",
+      "france": "Whole of France",
+      "legendeTete": "{n} departments or territories",
+      "legendeTeinte": "Each shade groups about one fifth of the departments and territories. The scale changes from one candidate to another.",
+      "de": "{a} to {b}",
+      "participation": "Abstention: {a} of the {n} registered voters. Candidates’ percentages are based on valid votes.",
+      "loupe": "Paris and inner suburbs",
+      "ailleurs": "Overseas and abroad",
+      "astuce": "Tap a department to see its details.",
+      "tableau": "All departments",
+      "lieuColonne": "Department or territory",
+      "partis": "Parties are those of 2022.",
+      "calcul": "Percentages worked out by this site from the number of votes: votes divided by valid votes. They match the ministry’s.",
+      "couleurs": "Colours are only there to tell the names apart."
+    },
+    "regle": "First-round voting intentions, in %. The larger the circle, the higher the score. The scale is the same for every candidate.",
+    "choisir": "Choose a candidate",
+    "france": "Whole of France",
+    "zones": {
+      "no": "North-west",
+      "ne": "North-east",
+      "idf": "Paris region",
+      "se": "South-east",
+      "so": "South-west"
+    },
+    "prudence": "Read with care: each area rests on few answers ({bases}). For a score of 30%, the margin of error, worked out by this site, runs from about 6 points in the south-east to 10 points in the south-west. A gap of a few points between two areas therefore means little.",
+    "base": "{zone}: {n} people",
+    "tableau": "All the figures",
+    "limites": "Why not regions or departments? Of the seven latest polls, only YouGov’s publishes results by large area, and none by region or department. The pollster does not state the exact boundaries of the areas: the map simply places a circle in each one.",
+    "projection": "An association publishes a map by department, but it is a calculation based on the 2022 results, not a poll:",
+    "fond": "Map outline (CC BY 4.0, simplified):",
+    "resumeSondage": "5 large areas, {institut} poll from {debut} to {fin}"
+  },
+  "jeu": {
+    "titre": "Who are you close to?",
+    "lien": "Play: which candidates are your answers close to?",
+    "intro": "{n} questions, two or three possible answers. At the end, you see which candidates propose things close to your answers.",
+    "prive": "Your answers stay on this page. They are not saved or sent, and disappear when you close it.",
+    "regle": "The calculation is the same for everyone: an answer identical to the candidate’s position is worth one point, otherwise zero. We divide by the number of questions where their position is known. An unknown position counts neither for nor against. The order of answers is random.",
+    "commencer": "Start",
+    "numero": "Question {n} of {total}",
+    "passer": "I don’t know, skip",
+    "retour": "Previous question",
+    "recommencer": "Start again",
+    "resultat": "The closest matches",
+    "suite": "The other candidates",
+    "avertissement": "This is a game, not voting advice. It compares your answers on {n} questions summed up in a few words: read the proposals and the sources before making up your mind.",
+    "score": "{p}%",
+    "detail": "{ok} identical answers out of {connues} known positions",
+    "detailUn": "{ok} identical answer out of {connues} known positions",
+    "identique": "Same answer as you",
+    "different": "Different answer from you",
+    "saPosition": "Their position: ",
+    "taReponse": "Your answer: ",
+    "tropPeu": "Not enough known positions to compare: {noms}. The candidate’s position must be known on at least half of the questions you answered.",
+    "minimum": "Answer at least {n} questions to see a result.",
+    "propositions": "Read all the proposals",
+    "questions": {
+      "age": {
+        "question": "At what age should people be able to retire?",
+        "choix": {
+          "tot": "Between 60 and 62",
+          "choix": "No age set by law: people leave according to their contributions or points",
+          "tard": "Eventually, 65 for a full pension"
+        }
+      },
+      "financement": {
+        "question": "How should tomorrow’s pensions be paid for?",
+        "choix": {
+          "repartition": "Only through workers’ contributions, with no compulsory saving",
+          "mixte": "Through contributions, plus a share of invested savings",
+          "capital": "Eventually, only through invested savings"
+        }
+      },
+      "salaires": {
+        "question": "To improve living standards, what should come first?",
+        "choix": {
+          "smic": "Raise the minimum wage",
+          "net": "Cut levies on work to raise take-home pay",
+          "tva": "Cut VAT on energy and essential products"
+        }
+      },
+      "fortune": {
+        "question": "Should the largest fortunes be taxed more?",
+        "choix": {
+          "oui": "Yes, through a wealth tax or a contribution from the richest",
+          "financiere": "Tax financial wealth, but not property",
+          "non": "No, no new wealth tax"
+        }
+      },
+      "heritage": {
+        "question": "What should be done about inheritance tax?",
+        "choix": {
+          "plus": "Raise it on the largest inheritances",
+          "moins": "Keep it, but ease it for some assets or for gifts made during one’s lifetime",
+          "supprimer": "Scrap it between parents and children"
+        }
+      },
+      "immigration": {
+        "question": "What should be done about legal immigration?",
+        "choix": {
+          "ouvrir": "Make it easier to get legal status, at least for people who work",
+          "cadrer": "Accept it, with quotas or stricter conditions",
+          "reduire": "Reduce it sharply or stop it"
+        }
+      },
+      "sol": {
+        "question": "Should someone born in France to foreign parents be able to become French because they were born here?",
+        "choix": {
+          "garder": "Yes, this rule should stay",
+          "conditions": "Yes, but never automatically",
+          "supprimer": "No, this rule should be scrapped"
+        }
+      },
+      "delinquance": {
+        "question": "What is the priority against crime?",
+        "choix": {
+          "peines": "Minimum sentences or more prison places",
+          "terrain": "More police on the ground or more judges",
+          "cadre": "Rely less on prison and set tighter rules on police use of force"
+        }
+      },
+      "nucleaire": {
+        "question": "Should new nuclear reactors be built?",
+        "choix": {
+          "oui": "Yes",
+          "non": "No, we should move to 100% renewable energy"
+        }
+      },
+      "carburants": {
+        "question": "When fuel prices rise, what should the state do?",
+        "choix": {
+          "taxes": "Cut taxes for everyone",
+          "plafond": "Cap or freeze prices",
+          "cible": "Help only those who need it most"
+        }
+      },
+      "medecins": {
+        "question": "How can every area have enough doctors?",
+        "choix": {
+          "regles": "Set rules or obligations for doctors",
+          "liberte": "Leave doctors free to choose, with incentives"
+        }
+      },
+      "parcoursup": {
+        "question": "What should happen to Parcoursup, the higher education admissions website?",
+        "choix": {
+          "supprimer": "Scrap or replace it",
+          "ameliorer": "Keep it and improve it"
+        }
+      },
+      "ukraine": {
+        "question": "What should France do for Ukraine?",
+        "choix": {
+          "aider": "Keep helping it",
+          "argent": "End financial aid, without ruling out military aid",
+          "arreter": "Stop supporting it or sending it weapons"
+        }
+      },
+      "ue": {
+        "question": "What place should France have in the European Union?",
+        "choix": {
+          "plus": "Move towards a more united Europe, for example on defence",
+          "autrement": "Stay in, but change its rules or pay less into it",
+          "sortir": "Leave, if a referendum decides so"
+        }
+      }
+    }
+  },
+  "aide": "To help you"
+}

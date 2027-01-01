@@ -1,0 +1,465 @@
+{
+  "titre": "Présidentielle 2027",
+  "lien": "Voir les candidats à la présidentielle de 2027",
+  "encart": {
+    "titre": "Présidentielle 2027 : compare les programmes",
+    "date": "Premier tour le {tour1}, second tour le {tour2}.",
+    "texte": "Ce que proposent {n} candidats sur {sujets} sujets, avec les sources. Le site ne dit pas pour qui voter.",
+    "programmes": "Voir les programmes",
+    "jeu": "Jouer : de qui es-tu proche ?"
+  },
+  "intro": "Les Français élisent leur président ou leur présidente les {tour1} et {tour2}.",
+  "officiel": "La liste officielle n’existe pas encore : pour se présenter, il faut 500 signatures d’élus, vérifiées par le Conseil constitutionnel. D’ici là, elle peut changer.",
+  "liste": "Les candidats déclarés",
+  "colonnes": [
+    "Parti ou mouvement",
+    "Candidat",
+    "Annonce"
+  ],
+  "sansParti": "Sans étiquette",
+  "notes": {
+    "xavier-bertrand": "Déclaration officielle attendue en janvier 2027.",
+    "raphael-glucksmann": "Vainqueur de la primaire socialiste.",
+    "jean-luc-melenchon": "La France insoumise conteste ce classement et demandait à être classée à gauche. Recours rejeté par le Conseil d’État en février 2026.",
+    "marine-le-pen": "Le Rassemblement national a contesté ce classement. Recours rejeté par le Conseil d’État en mars 2024.",
+    "eric-zemmour": "Reconquête conteste ce classement.",
+    "nicolas-dupont-aignan": "Aussi présenté comme souverainiste.",
+    "florian-philippot": "Aussi présenté comme souverainiste.",
+    "francois-asselineau": "Souverainiste. Les sources ne le classent pas au même endroit.",
+    "antoine-mikolajczak": "Les sources ne classent pas son parti au même endroit.",
+    "teddy-riner": "Mouvement : La France qu’on veut.",
+    "bruno-retailleau": "Il a dit qu’il déciderait fin janvier ou début février 2027 s’il maintient sa candidature."
+  },
+  "listeNote": "Dans chaque groupe, par ordre alphabétique des partis. La date est celle de l’annonce, de la désignation ou de la confirmation de la candidature. D’autres personnes se sont déclarées et sont suivies par au moins deux des sites cités : Augustin Billetdoux, Joël Chevé, Christian Collovati, Sylvain Durif, Jean-François Legendre, Benoît Mathieu et Manolo Mlekuz.",
+  "propositions": "Leurs propositions",
+  "regle": "Les mêmes neuf sujets pour tout le monde. Les candidats sont rangés de l’extrême gauche à l’extrême droite, puis par ordre alphabétique. Ce classement n’est pas celui du site : la règle et ses sources sont plus haut, dans « Les candidats déclarés ». C’est un résumé : chaque lien mène au texte complet. Ce sont leurs promesses et leurs chiffres, pas ceux du site.",
+  "vues": {
+    "sujet": "Par sujet",
+    "candidat": "Par candidat"
+  },
+  "sujets": {
+    "retraites": "Retraites",
+    "argent": "Pouvoir d’achat et impôts",
+    "heritage": "Héritage",
+    "immigration": "Immigration",
+    "securite": "Sécurité et justice",
+    "climat": "Énergie et climat",
+    "sante": "Santé",
+    "ecole": "École",
+    "europe": "Europe et défense"
+  },
+  "vide": "Pas de proposition trouvée au {date}.",
+  "compte": "{n} sujets sur {total}",
+  "pourquoi": "{total} candidats sont déclarés. Cette partie en détaille {n} : ceux qui ont un score dans la moyenne des sondages de mesinfos en décembre 2026.",
+  "compteCandidats": "{n} candidats",
+  "swipe": "Quand « Swipe Your President » est cité, la position vient de ce site de suivi, qui renvoie au texte d’origine.",
+  "lexique": "Les mots à connaître",
+  "lexiqueResume": "Répartition, capitalisation, CSG, droit du sol…",
+  "mots": [
+    [
+      "Répartition",
+      "Les cotisations des actifs d’aujourd’hui paient les pensions des retraités d’aujourd’hui."
+    ],
+    [
+      "Capitalisation",
+      "L’argent mis de côté est placé, puis sert à payer sa propre retraite."
+    ],
+    [
+      "CSG",
+      "Un prélèvement sur presque tous les revenus, dont les salaires et les pensions, qui finance surtout la Sécurité sociale."
+    ],
+    [
+      "Droits de succession",
+      "L’impôt payé sur ce qu’on reçoit d’une personne décédée. Un enfant ne paie rien sur les 100 000 premiers euros reçus de chaque parent. Au-delà, le taux va de 5 à 45 %.",
+      [
+        "Service-Public, 19 août 2026",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F35794?lang=fr"
+      ]
+    ],
+    [
+      "Ligne directe",
+      "Entre parents et enfants, ou entre grands-parents et petits-enfants."
+    ],
+    [
+      "Donation",
+      "Ce qu’on donne de son vivant. Au-dessus d’un plafond, elle est taxée aussi."
+    ],
+    [
+      "Pacte Dutreil",
+      "Une règle qui laisse 75 % de la valeur sans impôt quand une entreprise familiale est transmise."
+    ],
+    [
+      "Droit du sol",
+      "Devenir français parce qu’on est né en France, sous certaines conditions."
+    ],
+    [
+      "Peine plancher",
+      "Une peine minimale que le juge doit en principe prononcer."
+    ],
+    [
+      "Commandement intégré de l’OTAN",
+      "La structure militaire commune de l’alliance. Un pays peut la quitter et rester membre de l’OTAN."
+    ],
+    [
+      "Parcoursup",
+      "Le site où les lycéens demandent leur place dans l’enseignement supérieur."
+    ]
+  ],
+  "positions": {
+    "nathalie-arthaud": {
+      "retraites": "Revenir sur la réforme de 2023 et permettre la retraite à 60 ans, sans capitalisation.",
+      "argent": "SMIC à 2 200 € net par mois et salaires qui suivent les prix. Exproprier sans indemnité les actionnaires du pétrole et de l’armement.",
+      "heritage": "Pas de mesure trouvée sur l’héritage. En juillet 2025, elle critiquait le pacte Dutreil, qui permet selon elle aux grands patrons d’échapper à l’impôt sur la succession.",
+      "immigration": "Régulariser toutes les personnes sans papiers. Liberté de circulation et d’installation.",
+      "securite": "Pas de mesure sur la police, les peines ou les prisons. Contre le racisme, elle dit ne compter ni sur la police ni sur la justice, mais sur la mobilisation des travailleurs.",
+      "climat": "Organiser et rationaliser la production d’énergie et les usages de l’eau, sans mesure détaillée. Interdire les nouvelles mégabassines.",
+      "sante": "Donner des milliards aux hôpitaux plutôt qu’à la guerre, et décider des embauches à partir des besoins exprimés par le personnel.",
+      "ecole": "Plus de moyens contre les classes surchargées. En 2022, elle voulait réserver l’argent public à l’école publique.",
+      "europe": "Refuser le réarmement et une armée européenne. Contre les livraisons d’armes à l’Ukraine."
+    },
+    "gabriel-attal": {
+      "retraites": "Supprimer l’âge légal : seule la durée de cotisation compterait. Ouvrir à chaque enfant un compte de capitalisation, avec 1 000 € versés par l’État à la naissance.",
+      "argent": "Supprimer la CSG sur les revenus du travail : jusqu’à 270 € net de plus par mois, selon son livret. 150 milliards d’euros d’économies en cinq ans.",
+      "heritage": "Ne pas augmenter les droits de succession. Permettre à chaque grand-parent de donner jusqu’à 100 000 € sans impôt à chaque petit-enfant.",
+      "immigration": "Des quotas votés par le Parlement et une sélection par points. Regroupement familial possible après 24 mois de présence, au lieu de 18.",
+      "securite": "Une police municipale dans chaque ville de plus de 10 000 habitants. Recruter 3 000 magistrats et greffiers. L’excuse de minorité ne serait plus automatique.",
+      "climat": "Confirmer 14 nouveaux réacteurs nucléaires. Ramener les énergies fossiles de près de 60 % à 30 % de la consommation d’énergie en 2035, puis neutralité carbone en 2050.",
+      "sante": "Plus de 20 000 assistants médicaux pour libérer du temps aux médecins. Vaccination obligatoire contre les papillomavirus entre 11 et 14 ans.",
+      "ecole": "Moins de 20 élèves par classe au primaire. Enseignants payés 200 € net de plus par mois, jusqu’à 500 € en milieu de carrière.",
+      "europe": "Créer des « États-Unis d’Europe ». Budget de la défense à 3 % du PIB en 2032 et 3,5 % en 2035. Étendre la protection nucléaire française à des alliés européens."
+    },
+    "nicolas-dupont-aignan": {
+      "retraites": "Un âge fixe à 62 ans et des pensions qui suivent au moins l’inflation. Ajouter un complément par capitalisation.",
+      "argent": "SMIC à 1 600 € net par mois, compensé par une baisse des cotisations. TVA à 0 % sur 50 produits de première nécessité.",
+      "heritage": "Supprimer les droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles. Doubler les plafonds des dons sans impôt.",
+      "immigration": "Sortir de l’espace Schengen et recruter 10 000 agents aux frontières. Supprimer le droit du sol par référendum. Suspendre le regroupement familial et supprimer l’aide médicale d’État.",
+      "securite": "40 000 nouvelles places de prison et 20 000 surveillants. Présomption de légitime défense pour les policiers qui utilisent leur arme.",
+      "climat": "Garder au moins 70 % de nucléaire dans l’électricité. Doubler le budget de MaPrimeRénov’, de 3 à 6 milliards d’euros. Supprimer la fin des voitures thermiques neuves prévue en 2035.",
+      "sante": "Passer d’environ 8 500 à 13 000 médecins formés par an. Pas de fermeture de lits pendant au moins cinq ans. Une IRM en vingt jours maximum.",
+      "ecole": "Uniforme obligatoire. 30 % d’heures en plus en français et en maths au primaire. Salaire des enseignants augmenté de 15 % en quatre ans.",
+      "europe": "Quitter l’Union européenne si les Français l’acceptent par référendum. Arrêter le soutien à l’Ukraine et lever les sanctions contre la Russie."
+    },
+    "raphael-glucksmann": {
+      "retraites": "Abroger la réforme de 2023 et revenir à 62 ans, avec des départs plus tôt pour les métiers pénibles. Pas de capitalisation.",
+      "argent": "SMIC à 1 700 € net par mois. Contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 millions d’euros.",
+      "heritage": "Taxer davantage les plus gros héritages, ceux de plus de 2 millions d’euros, soit 1 % des héritages selon lui. Revoir le pacte Dutreil. Il en attend 15 milliards d’euros par an.",
+      "immigration": "Régulariser 250 000 à 300 000 travailleurs sans papiers. Faciliter l’immigration légale de travail et ouvrir les élections locales aux étrangers non européens.",
+      "securite": "Une police de proximité présente en continu sur le terrain. Un office national contre le blanchiment. Deux fois plus de Maisons du droit et de la justice.",
+      "climat": "200 milliards d’euros d’argent public en cinq ans. Au moins doubler les énergies renouvelables d’ici 2035 et prolonger les réacteurs nucléaires existants. Un million de voitures électriques louées 100 € par mois.",
+      "sante": "Projet de son parti en 2025 : arrêter de payer l’hôpital à l’acte, organiser les soins territoire par territoire et faire de la santé mentale des jeunes une priorité.",
+      "ecole": "Salaire des enseignants augmenté de 10 %, jusqu’à 25 % en milieu de carrière. Remplacer Parcoursup. Aides au privé liées à la mixité sociale.",
+      "europe": "Un emprunt européen commun de 500 milliards d’euros pour la défense. Augmenter l’aide à l’Ukraine, en utilisant les avoirs russes gelés, et la faire entrer dans l’Union européenne."
+    },
+    "marine-le-pen": {
+      "retraites": "Abroger la réforme de 2023 au 1er janvier 2028. Départ à 60 ans avec 40 annuités pour qui a commencé avant 20 ans, et jusqu’à 62 ans avec 42 annuités pour les autres. Ajouter une part de capitalisation.",
+      "argent": "140 milliards d’euros d’économies nettes en 2032 et au moins 30 milliards de baisses d’impôts nettes. Baisser la TVA sur l’énergie et les produits essentiels. Un impôt sur la fortune financière, sans l’immobilier.",
+      "heritage": "Ne plus compter la résidence principale dans les donations et les successions, jusqu’à 850 000 €. En 2022, elle proposait 300 000 €.",
+      "immigration": "Un référendum sur l’immigration. Supprimer le droit du sol et instaurer la priorité nationale. Expulser les étrangers condamnés pour crime ou délit, une fois la peine purgée.",
+      "securite": "Programme de son parti en 2024 : peines planchers, majorité pénale à 16 ans et présomption de légitime défense pour les forces de l’ordre.",
+      "climat": "Garder l’objectif de neutralité carbone en 2050. Programme de son parti en 2024 : relancer le nucléaire et sortir des règles européennes sur les prix de l’énergie.",
+      "sante": "Programme de son parti en 2024 : supprimer les agences régionales de santé, limiter à 10 % les postes administratifs à l’hôpital et former plus de médecins.",
+      "ecole": "Uniforme au primaire et au collège et suppression de Parcoursup. Exclure de leur établissement les élèves de plus de 16 ans qui dégradent ou menacent.",
+      "europe": "Rester dans l’Union européenne, mais limiter la contribution nette de la France à 5 milliards d’euros par an. Quitter le commandement intégré de l’OTAN. Arrêter l’aide financière à l’Ukraine en six mois, sans exclure l’aide militaire."
+    },
+    "david-lisnard": {
+      "retraites": "Garder un socle par répartition et ajouter une part obligatoire de capitalisation. Âge de départ choisi selon les cotisations. Capital évoque un départ à 65 ans avec 43 ans et demi de cotisation.",
+      "argent": "80 milliards d’euros d’économies d’ici 2028 et 450 000 postes de fonctionnaires en moins sur le mandat. Baisser de trois points la CSG des actifs.",
+      "heritage": "Supprimer les droits de succession en ligne directe, y compris quand on transmet une entreprise.",
+      "immigration": "Diviser par huit le nombre de titres de séjour, avec des quotas. Mettre fin au droit du sol automatique. Dix ans de résidence légale avant les aides non contributives.",
+      "securite": "20 000 nouvelles places de prison. Peines minimales pour les récidivistes et majorité pénale à 16 ans.",
+      "climat": "Construire de nouveaux réacteurs, grands et petits. Supprimer la règle qui limite la construction sur les terres naturelles (« zéro artificialisation nette »).",
+      "sante": "Supprimer les agences régionales de santé et permettre l’accès direct aux spécialistes. Garder la liberté d’installation des médecins, avec des incitations là où ils manquent.",
+      "ecole": "Libre choix de l’école, avec un « chèque éducation » : l’argent public suit l’élève. Français et maths renforcés le matin.",
+      "europe": "Soutenir l’indépendance de l’Ukraine. Rester allié des États-Unis sans s’aligner sur toutes leurs positions. Mettre fin à l’accord franco-algérien de 1968."
+    },
+    "jean-luc-melenchon": {
+      "retraites": "Abroger la réforme de 2023, puis aller vers un départ à 60 ans à taux plein après 40 ans de cotisation. Pour une carrière complète, une pension au moins égale au SMIC.",
+      "argent": "SMIC à 1 700 € net par mois et prix bloqués sur les produits de première nécessité. Rétablir l’impôt sur la fortune et taxer à 2 % au moins les patrimoines de plus de 100 millions d’euros.",
+      "heritage": "Aucun impôt sous 150 000 €. Plus d’impôt sur les plus hauts patrimoines, en comptant tous les dons et héritages reçus dans une vie, et un héritage maximal de 12 millions d’euros.",
+      "immigration": "Faire de la carte de séjour de dix ans le titre de référence. Régulariser les travailleurs, les étudiants et les parents d’élèves sans papiers. Fermer les centres de rétention.",
+      "securite": "Interdire à la police du quotidien les pistolets électriques et les grenades de désencerclement. Abroger la loi de 2017 sur l’usage des armes. Un mécanisme obligatoire contre la surpopulation en prison.",
+      "climat": "100 % d’énergies renouvelables au plus tard en 2060. Arrêter le programme de nouveaux réacteurs et ne pas prolonger les centrales au-delà de 60 ans. Isoler au moins 700 000 logements par an.",
+      "sante": "Encadrer l’installation des médecins. Arrêter de payer l’hôpital à l’acte. Légaliser le cannabis sous monopole d’État.",
+      "ecole": "École publique vraiment gratuite, cantine et transport compris. Moins de 19 élèves par classe et école obligatoire jusqu’à 18 ans. Supprimer Parcoursup.",
+      "europe": "Quitter le commandement intégré de l’OTAN, puis l’OTAN par étapes. Proposer de nouveaux traités européens, soumis à référendum. En Ukraine, chercher un cessez-le-feu et le retrait des troupes russes."
+    },
+    "edouard-philippe": {
+      "retraites": "Aller progressivement vers 65 ans et 45 ans de cotisation, en moins de dix ans. Un Français sur trois pourrait partir plus tôt, selon lui. Une part de capitalisation pour tous les salariés.",
+      "argent": "Aucun nouvel impôt pendant cinq ans et près de 150 milliards d’euros d’économies. Pas d’impôt ni de cotisations salariales sur les heures au-delà de 35 heures.",
+      "heritage": "Pas de hausse. Faire transmettre plus tôt : relever fortement les plafonds de donation pendant trois ans et garder sans impôt les dons aux enfants et petits-enfants pour un premier achat immobilier.",
+      "immigration": "Diviser par deux l’immigration légale. Suspendre le regroupement familial pendant cinq ans. Mettre fin à l’accord franco-algérien de 1968.",
+      "securite": "Un « état d’urgence narco » dans les zones les plus touchées par le trafic de drogue. Retour des peines planchers et nouvelles prisons. RSA suspendu pour les délinquants condamnés.",
+      "climat": "Construire 14 nouveaux réacteurs nucléaires. Porter la part du train à 20 % du transport de marchandises. Aider autant l’achat d’une voiture électrique d’occasion que d’une neuve.",
+      "sante": "Chaque médecin donnerait au moins une semaine par an aux zones qui en manquent. Encadrer l’installation si la négociation échoue après un an. 14 000 médecins formés par an.",
+      "ecole": "Du soutien scolaire pour tous les élèves. Rémunération des enseignants augmentée de 20 % en cinq ans. Téléphone interdit de l’école au lycée.",
+      "europe": "Soutenir l’Ukraine et son entrée dans l’OTAN. Passer de 45 000 à 250 000 réservistes. Un service national obligatoire, militaire ou civil."
+    },
+    "natacha-polony": {
+      "retraites": "Ne plus augmenter avec les prix les pensions de plus de 2 500 € par mois. Pas de position trouvée sur l’âge de départ.",
+      "argent": "250 € net de plus par mois jusqu’à 4 500 € de salaire brut, en remplaçant une partie des cotisations par la CSG. 5 milliards d’euros de recettes sur les très hauts patrimoines et les gros héritages.",
+      "heritage": "Réformer l’impôt sur les héritages de plusieurs millions d’euros et sur les très hauts patrimoines, en préservant les entreprises industrielles. 5 milliards d’euros attendus.",
+      "immigration": "Regroupement familial après cinq ans de résidence et avec des revenus d’au moins deux SMIC. Rétablir le délit de séjour irrégulier. Lier les visas à la coopération des pays d’origine.",
+      "securite": "Des peines planchers de prison ferme dès la première condamnation pour violence, infraction avec arme ou trafic de drogue.",
+      "climat": "Faire d’EDF un service public national en situation de monopole et construire de nouveaux réacteurs. Réutiliser dix fois plus d’eaux usées d’ici 2030.",
+      "sante": "20 000 médecins dans les zones qui en manquent, grâce à un service obligatoire de trois ans. 4 000 places de plus par an en médecine.",
+      "ecole": "Recréer les Écoles normales pour former les enseignants et augmenter leur salaire d’au moins 20 %. Des examens nationaux anonymes de la sixième à la terminale.",
+      "europe": "Rester dans l’Union européenne et renégocier les accords de Schengen. Aider l’Ukraine à condition que l’argent serve à acheter des armes européennes."
+    },
+    "bruno-retailleau": {
+      "retraites": "Départ possible dès 63 ans, taux plein à 65 ans. Un capital individuel pour chaque salarié, alimenté par 1 % du salaire.",
+      "argent": "Baisser les cotisations de 30 milliards d’euros par an, moitié pour les salariés : environ 500 € net par an au salaire médian. Fin des 35 heures.",
+      "heritage": "Baisser les droits de succession. Permettre à chaque donateur de transmettre sans impôt jusqu’à 150 000 € à une personne de moins de 30 ans, 100 000 € avant 40 ans.",
+      "immigration": "Supprimer le droit du sol et exiger dix ans de présence pour devenir français. Des quotas fixés par la loi. Prestations sociales après cinq ans de séjour et de travail.",
+      "securite": "Peines minimales pour les violences contre les policiers, gendarmes et pompiers. Supprimer les juges d’application des peines. Ses volets sécurité et justice sont annoncés « à venir ».",
+      "climat": "Prolonger les centrales nucléaires jusqu’à 80 ans et construire les réacteurs prévus. Arrêter de subventionner les éoliennes.",
+      "sante": "Confier la présidence de l’hôpital à un médecin. Alléger les tâches administratives avec l’IA. Indemnité de 200 € pour les médecins volontaires là où ils manquent.",
+      "ecole": "Un examen d’entrée en sixième, des groupes de niveau et la fin du collège unique. Mille écoles publiques autonomes.",
+      "europe": "Maintenir l’aide à l’Ukraine au même niveau. Préférer des armées nationales et des accords entre pays à une défense européenne commune. Écarter le droit européen quand il dépasse ses compétences."
+    },
+    "teddy-riner": {
+      "retraites": "Une réforme qu’il juge incontournable. Garder la répartition, sans exclure une part de capitalisation. Pas encore de chiffres.",
+      "argent": "Réduire l’écart entre salaire brut et salaire net, et alléger les charges des entreprises. Permettre de travailler plus de 35 heures à ceux qui le veulent. Dans les outre-mer, plafonner le prix de dix produits de première nécessité.",
+      "securite": "Construire de nouvelles places de prison pour que les peines soient appliquées. Pas de nombre annoncé.",
+      "climat": "Un plan national pour l’eau sur cinq ans, avec des entreprises privées. Pas de position trouvée sur l’énergie.",
+      "europe": "Contre l’envoi de troupes françaises en Ukraine. Sur l’aide, il veut poser la question aux Français."
+    },
+    "fabien-roussel": {
+      "retraites": "Abroger la réforme de 2023 et fixer la retraite à 60 ans à taux plein.",
+      "argent": "SMIC à 2 200 € brut par mois et salaires qui suivent les prix. Carburant plafonné à 1,60 € le litre. Rétablir l’impôt sur la fortune.",
+      "heritage": "Aucun impôt sur les héritages de moins de 200 000 €. Taxer davantage les plus gros.",
+      "immigration": "Régulariser les travailleurs sans papiers des métiers qui manquent de bras. Refuser la préférence nationale.",
+      "securite": "60 000 policiers, gendarmes et douaniers de proximité. Interdire les lanceurs de balles de défense.",
+      "climat": "Doubler la production d’électricité décarbonée d’ici 2050, avec 20 grands réacteurs et 12 petits. Nationaliser TotalEnergies. Sortir du marché européen de l’électricité.",
+      "sante": "Recruter 100 000 personnes à l’hôpital public. Rembourser à 100 % les soins prescrits.",
+      "ecole": "Recruter 90 000 enseignants. Supprimer Parcoursup et ouvrir 300 000 places dans l’enseignement supérieur public.",
+      "europe": "Sortir de l’OTAN et geler les budgets militaires."
+    },
+    "dominique-de-villepin": {
+      "retraites": "Remplacer l’âge légal de 64 ans par une retraite à points : chacun choisirait son âge de départ. Un fonds public de capitalisation, avec 15 milliards d’euros par an.",
+      "argent": "Remplacer en dix ans plus de 200 milliards d’euros de cotisations par la CSG : à terme, 200 € net de plus par mois en moyenne, 100 € au SMIC. Rétablir l’impôt sur la fortune.",
+      "heritage": "Aucun impôt en ligne directe jusqu’à 1 million d’euros, puis des taux qui montent à 50 ou 60 %. En août, il voulait aussi rendre les dons faits de son vivant entièrement libres d’impôt.",
+      "immigration": "Des accords avec les pays d’origine pour augmenter les retours. Enregistrement biométrique obligatoire des étrangers sans titre de séjour. Une autorité indépendante pour publier les chiffres.",
+      "securite": "Une agence contre le trafic de drogue. 15 000 places pour les délinquants condamnés pour la première fois. Accélérer le recrutement de magistrats.",
+      "climat": "Poursuivre la construction de six réacteurs. Une taxe carbone entièrement reversée aux ménages. Un prix du carburant plafonné à 2,50 € le litre.",
+      "sante": "50 % de dépenses de prévention en plus en cinq ans. Plafonner selon les revenus ce que chacun paie de sa poche.",
+      "ecole": "Salaire des enseignants augmenté d’au moins 10 %. 100 heures de pratique artistique par an. Associer les écoles privées à la mixité sociale.",
+      "europe": "Un conseil de sécurité européen avec les pays volontaires et une défense européenne au sein de l’OTAN. Viser 3,5 % du PIB pour la défense entre 2031 et 2036, si la croissance le permet."
+    },
+    "eric-zemmour": {
+      "retraites": "Un départ à 64 ans en 2032, puis à 65 ans en 2036. Passer progressivement à un système entièrement par capitalisation.",
+      "argent": "Supprimer la CSG et l’impôt sur la fortune. Baisser les taxes sur les carburants de 40 centimes.",
+      "heritage": "Supprimer les droits de succession entre parents et enfants, sans plafond.",
+      "immigration": "Arrêter l’immigration légale et illégale. Faire partir les étrangers en situation irrégulière, délinquants ou chômeurs de longue durée, ce qu’il appelle « remigration ». Réserver allocations familiales et logement social aux Français.",
+      "securite": "100 000 places de prison en 24 mois et 40 000 surveillants. Retour des peines planchers et fin des aménagements de peine.",
+      "climat": "Annuler la fin des voitures thermiques neuves prévue en 2035. En 2022, il proposait 14 réacteurs nucléaires et l’arrêt des projets d’éoliennes.",
+      "sante": "Supprimer les agences régionales de santé et le numerus clausus, qui limite les places en médecine. Pas d’impôt sur le revenu pour les médecins retraités qui reprennent.",
+      "ecole": "Fin du collège unique, avec une orientation vers les métiers dès la quatrième. Des examens exigeants à chaque étape.",
+      "europe": "Arrêter tout soutien à l’Ukraine et privilégier la diplomatie. En 2024, il voulait faire passer le droit national avant le droit européen et baisser de 20 % la contribution à l’Union européenne."
+    }
+  },
+  "orientations": {
+    "extreme-gauche": "Extrême gauche",
+    "gauche": "Gauche",
+    "centre": "Centre",
+    "droite": "Droite",
+    "extreme-droite": "Extrême droite",
+    "autre": "Autres ou non classés"
+  },
+  "classement": "Ce classement n’est pas celui du site. Il suit d’abord les blocs que le ministère de l’Intérieur utilise pour présenter les résultats des élections (grille de février 2026). Quand un parti n’y est pas cité, il suit deux sites qui classent les candidats, presidentielle-france.fr et Hémicycle. S’ils ne sont pas d’accord, ou sans classement, la personne est dans « Autres ». Les candidats sans parti suivent Hémicycle.",
+  "sondages": {
+    "titre": "Les derniers sondages",
+    "regle": "Intentions de vote au premier tour, en %. Le site montre le dernier sondage de chaque institut, du plus récent au plus ancien, avec la liste de candidats la plus longue testée. Les lignes suivent l’ordre du sondage le plus récent.",
+    "prudence": "Un sondage est une photo du moment, pas une prédiction. Selon les notices, la marge d’erreur va d’environ 1 à 3 points pour la plupart de ces sondages. Un tiret veut dire que la personne n’était pas dans la liste testée. Marine Tondelier (Les Écologistes) a retiré sa candidature en décembre et n’est donc plus dans le tableau. Quatre de ces sondages la testaient encore, entre 1,5 et 2,5 %.",
+    "candidat": "Candidat",
+    "qui": "Qui a fait ces sondages ?",
+    "detail": "Réalisé du {debut} au {fin} pour {pour}, auprès de {n} personnes inscrites sur les listes électorales.",
+    "notice": "Notice officielle",
+    "resume": "{n} instituts, du {debut} au {fin}"
+  },
+  "carte": {
+    "titre": "Les cartes du vote",
+    "resume": "Résultats de 2022 par département, sondage de décembre 2026 par grande zone",
+    "vues": {
+      "2022": "Résultats de 2022",
+      "sondage": "Sondage de décembre 2026"
+    },
+    "v2022": {
+      "regle": "Les résultats officiels de la dernière présidentielle, en % des suffrages exprimés. Ce ne sont pas des intentions de vote pour 2027 : plusieurs candidats ont changé.",
+      "montrer": "Que montrer ?",
+      "tours": {
+        "t1": "1er tour, {date}",
+        "t2": "2nd tour, {date}"
+      },
+      "tete": "Qui est en tête",
+      "abstention": "Abstention",
+      "lieu": "Où ?",
+      "france": "France entière",
+      "legendeTete": "{n} départements ou territoires",
+      "legendeTeinte": "Chaque teinte regroupe environ un cinquième des départements et territoires. L’échelle change d’un candidat à l’autre.",
+      "de": "{a} à {b}",
+      "participation": "Abstention : {a} des {n} inscrits. Les pourcentages des candidats sont calculés sur les suffrages exprimés.",
+      "loupe": "Paris et sa petite couronne",
+      "ailleurs": "Outre-mer et étranger",
+      "astuce": "Touche un département pour voir son détail.",
+      "tableau": "Tous les départements",
+      "lieuColonne": "Département ou territoire",
+      "partis": "Les partis sont ceux de 2022.",
+      "calcul": "Pourcentages calculés par le site à partir du nombre de voix : voix divisées par suffrages exprimés. Ils retombent sur ceux du ministère.",
+      "couleurs": "Les couleurs servent seulement à distinguer les noms."
+    },
+    "regle": "Intentions de vote au premier tour, en %. Plus le rond est grand, plus le score est élevé. L’échelle est la même pour tous les candidats.",
+    "choisir": "Choisis un candidat",
+    "france": "France entière",
+    "zones": {
+      "no": "Nord-Ouest",
+      "ne": "Nord-Est",
+      "idf": "Région parisienne",
+      "se": "Sud-Est",
+      "so": "Sud-Ouest"
+    },
+    "prudence": "À lire avec prudence : chaque zone repose sur peu de réponses ({bases}). Pour un score de 30 %, la marge d’erreur calculée par le site va d’environ 6 points dans le Sud-Est à 10 points dans le Sud-Ouest. Quelques points d’écart entre deux zones ne veulent donc pas dire grand-chose.",
+    "base": "{zone} : {n} personnes",
+    "tableau": "Tous les chiffres",
+    "limites": "Pourquoi pas les régions ou les départements ? Parmi les sept derniers sondages, seul celui de YouGov publie des résultats par grande zone, et aucun par région ou par département. Le sondeur n’indique pas les limites exactes des zones : la carte place seulement un rond dans chacune.",
+    "projection": "Une association publie une carte par département, mais c’est un calcul à partir des résultats de 2022, pas un sondage :",
+    "fond": "Contour de la carte (CC BY 4.0, simplifié) :",
+    "resumeSondage": "5 grandes zones, sondage {institut} du {debut} au {fin}"
+  },
+  "jeu": {
+    "titre": "De qui es-tu proche ?",
+    "lien": "Jouer : de quels candidats tes réponses sont-elles proches ?",
+    "intro": "{n} questions, deux ou trois réponses possibles. À la fin, tu vois quels candidats proposent des choses proches de tes réponses.",
+    "prive": "Tes réponses restent dans cette page. Elles ne sont ni enregistrées ni envoyées, et disparaissent quand tu la fermes.",
+    "regle": "Le calcul est le même pour tout le monde : une réponse identique à la position du candidat vaut un point, sinon zéro. On divise par le nombre de questions où sa position est connue. Une position inconnue ne compte ni pour ni contre. L’ordre des réponses est tiré au sort.",
+    "commencer": "Commencer",
+    "numero": "Question {n} sur {total}",
+    "passer": "Je ne sais pas, passer",
+    "retour": "Question précédente",
+    "recommencer": "Recommencer",
+    "resultat": "Ceux qui ressortent le plus",
+    "suite": "Les autres candidats",
+    "avertissement": "C’est un jeu, pas un conseil de vote. Il compare tes réponses sur {n} questions résumées en quelques mots : va lire les propositions et les sources avant de te faire un avis.",
+    "score": "{p} %",
+    "detail": "{ok} réponses identiques sur {connues} positions connues",
+    "detailUn": "{ok} réponse identique sur {connues} positions connues",
+    "identique": "Même réponse que toi",
+    "different": "Autre réponse que toi",
+    "saPosition": "Sa position : ",
+    "taReponse": "Ta réponse : ",
+    "tropPeu": "Pas assez de positions connues pour comparer : {noms}. Il faut connaître la position du candidat sur au moins la moitié des questions auxquelles tu as répondu.",
+    "minimum": "Réponds à au moins {n} questions pour voir un résultat.",
+    "propositions": "Lire toutes les propositions",
+    "questions": {
+      "age": {
+        "question": "À partir de quel âge devrait-on pouvoir prendre sa retraite ?",
+        "choix": {
+          "tot": "Entre 60 et 62 ans",
+          "choix": "Pas d’âge fixé par la loi : chacun part selon ses cotisations ou ses points",
+          "tard": "À terme, 65 ans pour une pension complète"
+        }
+      },
+      "financement": {
+        "question": "Comment payer les retraites de demain ?",
+        "choix": {
+          "repartition": "Seulement avec les cotisations des actifs, sans obliger à épargner",
+          "mixte": "Avec les cotisations, et une part d’épargne placée",
+          "capital": "À terme, uniquement avec de l’épargne placée"
+        }
+      },
+      "salaires": {
+        "question": "Pour améliorer le pouvoir d’achat, que faire en priorité ?",
+        "choix": {
+          "smic": "Augmenter le salaire minimum",
+          "net": "Baisser les prélèvements sur le travail pour augmenter le salaire net",
+          "tva": "Baisser la TVA sur l’énergie et les produits essentiels"
+        }
+      },
+      "fortune": {
+        "question": "Faut-il taxer davantage les plus grandes fortunes ?",
+        "choix": {
+          "oui": "Oui, avec un impôt sur la fortune ou une contribution des plus riches",
+          "financiere": "Taxer la fortune financière, mais pas l’immobilier",
+          "non": "Non, pas de nouvel impôt sur la fortune"
+        }
+      },
+      "heritage": {
+        "question": "Que faire de l’impôt sur les héritages ?",
+        "choix": {
+          "plus": "L’augmenter sur les plus gros héritages",
+          "moins": "Le garder, mais l’alléger pour certains biens ou pour les dons faits de son vivant",
+          "supprimer": "Le supprimer entre parents et enfants"
+        }
+      },
+      "immigration": {
+        "question": "Que faire de l’immigration légale ?",
+        "choix": {
+          "ouvrir": "Faciliter l’obtention de papiers, au moins pour ceux qui travaillent",
+          "cadrer": "L’accepter, avec des quotas ou des conditions plus strictes",
+          "reduire": "La réduire fortement ou l’arrêter"
+        }
+      },
+      "sol": {
+        "question": "Une personne née en France de parents étrangers doit-elle pouvoir devenir française grâce à sa naissance ici ?",
+        "choix": {
+          "garder": "Oui, il faut garder cette règle",
+          "conditions": "Oui, mais plus jamais automatiquement",
+          "supprimer": "Non, il faut supprimer cette règle"
+        }
+      },
+      "delinquance": {
+        "question": "Contre la délinquance, quelle est la priorité ?",
+        "choix": {
+          "peines": "Des peines minimales ou plus de places de prison",
+          "terrain": "Plus de policiers sur le terrain ou de magistrats",
+          "cadre": "Moins recourir à la prison et mieux encadrer l’usage de la force par la police"
+        }
+      },
+      "nucleaire": {
+        "question": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+        "choix": {
+          "oui": "Oui",
+          "non": "Non, il faut aller vers 100 % d’énergies renouvelables"
+        }
+      },
+      "carburants": {
+        "question": "Quand le prix des carburants monte, que doit faire l’État ?",
+        "choix": {
+          "taxes": "Baisser les taxes pour tout le monde",
+          "plafond": "Plafonner ou bloquer les prix",
+          "cible": "Aider seulement ceux qui en ont le plus besoin"
+        }
+      },
+      "medecins": {
+        "question": "Comment avoir assez de médecins partout ?",
+        "choix": {
+          "regles": "Fixer des règles ou des obligations aux médecins",
+          "liberte": "Laisser les médecins libres de s’installer, avec des aides"
+        }
+      },
+      "parcoursup": {
+        "question": "Que faire de Parcoursup, le site d’admission dans l’enseignement supérieur ?",
+        "choix": {
+          "supprimer": "Le supprimer ou le remplacer",
+          "ameliorer": "Le garder en l’améliorant"
+        }
+      },
+      "ukraine": {
+        "question": "Que doit faire la France pour l’Ukraine ?",
+        "choix": {
+          "aider": "Continuer à l’aider",
+          "argent": "Arrêter l’aide en argent, sans exclure l’aide militaire",
+          "arreter": "Arrêter de la soutenir ou de lui livrer des armes"
+        }
+      },
+      "ue": {
+        "question": "Quelle place pour la France dans l’Union européenne ?",
+        "choix": {
+          "plus": "Aller vers une Europe plus unie, par exemple pour la défense",
+          "autrement": "Y rester, mais changer ses règles ou y verser moins d’argent",
+          "sortir": "En sortir, si un référendum le décide"
+        }
+      }
+    }
+  },
+  "aide": "Pour t’aider"
+}

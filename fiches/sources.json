@@ -1,0 +1,247 @@
+{
+  "verifie": "2027-01-01",
+  "FR": {
+    "gouvernement": [
+      [
+        "info.gouv.fr",
+        "https://www.info.gouv.fr/composition-du-gouvernement"
+      ],
+      [
+        "Élysée",
+        "https://www.elysee.fr/emmanuel-macron/2025/09/09/le-president-de-la-republique-a-nomme-sebastien-lecornu-premier-ministre"
+      ],
+      [
+        "Maire-info",
+        "https://www.maire-info.com/gouvernement/un-nouveau-gouvernement-largement-domine-par-lancien-socle-commun-article-30083"
+      ],
+      [
+        "info.gouv.fr, 2027",
+        "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+      ]
+    ],
+    "retraite": [
+      [
+        "Service-Public",
+        "https://www.service-public.gouv.fr/particuliers/actualites/A18825?lang=en"
+      ],
+      [
+        "Cleiss",
+        "https://www.cleiss.fr/docs/regimes/regime_france3.html"
+      ],
+      [
+        "Cleiss, 2026",
+        "https://www.cleiss.fr/docs/regimes/regime_francea2.html"
+      ],
+      [
+        "Toute l’Europe",
+        "https://www.touteleurope.eu/economie-et-social/retraites-quels-systemes-chez-nos-voisins-europeens/"
+      ],
+      [
+        "Vie publique",
+        "https://www.vie-publique.fr/loi/300445-loi-de-financement-de-la-securite-sociale-2026-retraites-lfss"
+      ],
+      [
+        "Sénat",
+        "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-financement-de-la-securite-sociale-pour-2027.html"
+      ],
+      [
+        "Conseil constitutionnel",
+        "https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm"
+      ],
+      [
+        "Urssaf, plafond 2027",
+        "https://www.urssaf.fr/accueil/actualites/plafond-annuel-securite-sociale.html"
+      ],
+      [
+        "LégiSocial, taux 2027",
+        "https://www.legisocial.fr/reperes-sociaux/taux-cotisations-sociales-urssaf-2027.html"
+      ],
+      [
+        "Agirc-Arrco 2027",
+        "https://www.legisocial.fr/reperes-sociaux/cotisations-agirc-arrco-2027.html"
+      ]
+    ]
+  },
+  "ES": {
+    "gouvernement": [
+      [
+        "La Moncloa",
+        "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+      ],
+      [
+        "CIDOB",
+        "https://www.cidob.org/sites/default/files/2026-12/Espa%C3%B1a_01_12_26.pdf"
+      ],
+      [
+        "Demócrata",
+        "https://www.democrata.es/elecciones-generales-espana/resultados-29n"
+      ],
+      [
+        "El Progreso, 29 déc. 2026",
+        "https://www.elprogreso.es/espana/directo-rey-cierra-martes-consultas-investidura-feijoo-que-preve-que-designe-como-candidato/202612291016152023764.html"
+      ]
+    ],
+    "retraite": [
+      [
+        "Seguridad Social",
+        "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10963/28393/28396/28472"
+      ],
+      [
+        "Cleiss, 2026",
+        "https://www.cleiss.fr/docs/regimes/regime_espagne_salaries.html"
+      ],
+      [
+        "Cleiss",
+        "https://www.cleiss.fr/docs/cotisations/espagne.html"
+      ],
+      [
+        "Toute l’Europe",
+        "https://www.touteleurope.eu/economie-et-social/retraites-quels-systemes-chez-nos-voisins-europeens/"
+      ],
+      [
+        "Loi espagnole, calcul",
+        "https://www.supercontable.com/informacion/laboral/Disposicion_cuadragesima.Real_Decreto_Legislativo_.html"
+      ],
+      [
+        "BBVA, 2027",
+        "https://www.bbvamijubilacion.es/blog/novedades-pensiones-seguridad-social-2027/"
+      ],
+      [
+        "Cuatrecasas, cotisations 2027",
+        "https://www.cuatrecasas.com/es/spain/laboral/art/nuevo-aumento-cotizaciones-empresariales-2027"
+      ]
+    ]
+  },
+  "IT": {
+    "gouvernement": [
+      [
+        "Geopop",
+        "https://www.geopop.it/il-governo-meloni-e-il-piu-longevo-della-repubblica-con-1-413-giorni-i-10-esecutivi-piu-duraturi/"
+      ],
+      [
+        "Pagella Politica",
+        "https://pagellapolitica.it/articoli/ministri-governo-meloni"
+      ],
+      [
+        "Toute l’Europe",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/quelles-sont-les-elections-a-surveiller-dans-l-union-europeenne-en-2027/"
+      ],
+      [
+        "Sky TG24",
+        "https://tg24.sky.it/politica/2026/12/21/mattarella-meloni-auguri-fine-anno-quirinale"
+      ]
+    ],
+    "retraite": [
+      [
+        "INPS, 19/2026",
+        "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15179/Allegati/16591_Circolare-numero-19-del-25-02-2026.pdf"
+      ],
+      [
+        "INPS, 28/2026",
+        "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15199/Allegati/16640_Circolare-numero-28-del-16-03-2026.pdf"
+      ],
+      [
+        "INPS, guide 2026",
+        "https://www.inps.it/content/dam/inps-site/pdf/inpscomunica/Libretto_INPS_giovani.pdf"
+      ],
+      [
+        "Ministero del Lavoro",
+        "https://www.lavoro.gov.it/temi-e-priorita-previdenza/focus/nota-tecnica-decreto-direttoriale-16102026-coefficienti"
+      ],
+      [
+        "Cleiss",
+        "https://www.cleiss.fr/docs/regimes/regime_italie.html"
+      ],
+      [
+        "Cleiss, 2026",
+        "https://www.cleiss.fr/docs/cotisations/italie.html"
+      ],
+      [
+        "Cleiss, âges",
+        "https://www.cleiss.fr/docs/ages_retraite.html"
+      ],
+      [
+        "Toute l’Europe",
+        "https://www.touteleurope.eu/economie-et-social/retraites-quels-systemes-chez-nos-voisins-europeens/"
+      ],
+      [
+        "Pensioni e Fisco, 2027",
+        "https://www.pensioniefisco.it/coefficienti-di-trasformazione-2027-2028"
+      ],
+      [
+        "Investire Oggi, 2027",
+        "https://www.investireoggi.it/pensioni-2027-quota-64-nuovi-requisiti-e-assegni-tutte-le-novita/"
+      ],
+      [
+        "Idealista, budget 2027",
+        "https://www.idealista.it/news/finanza/economia/2026/12/29/553881-legge-di-bilancio-2027-approvata-le-novita-su-lavoro-pensioni-casa-e-famiglia"
+      ]
+    ]
+  },
+  "DE": {
+    "gouvernement": [
+      [
+        "Bundestag",
+        "https://www.bundestag.de/dokumente/textarchiv/2025/kw19-de-kanzlerwahl-vereidigung-1063890"
+      ],
+      [
+        "Bundesregierung",
+        "https://www.bundesregierung.de/breg-de/aktuelles/regierungsbefragung-bk-2464438"
+      ],
+      [
+        "evangelisch.de",
+        "https://www.evangelisch.de/inhalte/253164/26-02-2026/steinmeier-nachfolge-wird-am-30-januar-2027-gewaehlt"
+      ],
+      [
+        "Bundeswahlleiterin",
+        "https://bundeswahlleiterin.de/bundestagswahlen/2029.html"
+      ]
+    ],
+    "retraite": [
+      [
+        "SGB VI, § 236",
+        "https://www.gesetze-im-internet.de/sgb_6/__236.html"
+      ],
+      [
+        "§ 236b",
+        "https://www.gesetze-im-internet.de/sgb_6/__236b.html"
+      ],
+      [
+        "§ 77",
+        "https://www.gesetze-im-internet.de/sgb_6/__77.html"
+      ],
+      [
+        "Bundesregierung",
+        "https://www.bundesregierung.de/breg-de/aktuelles/rentenanpassung-2026-2337000"
+      ],
+      [
+        "Beitragssätze 2027",
+        "https://www.gesetze-im-internet.de/rvbeitrsbek_2027/BJNR1770A0026.html"
+      ],
+      [
+        "Ihre Vorsorge, 2027",
+        "https://www.ihre-vorsorge.de/rente/nachrichten/werte-der-rentenversicherung-2027"
+      ],
+      [
+        "BMAS",
+        "https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/Rentenlexikon/A/altersgrenze.html"
+      ],
+      [
+        "Cleiss",
+        "https://www.cleiss.fr/docs/regimes/regime_allemagne6.html"
+      ],
+      [
+        "Cleiss, âges",
+        "https://www.cleiss.fr/docs/ages_retraite.html"
+      ],
+      [
+        "Personalwirtschaft",
+        "https://www.personalwirtschaft.de/news/arbeitsrecht/rentenreform-koalition-schraenkt-rente-mit-63-deutlich-ein-212012/"
+      ],
+      [
+        "Toute l’Europe",
+        "https://www.touteleurope.eu/economie-et-social/retraites-quels-systemes-chez-nos-voisins-europeens/"
+      ]
+    ]
+  }
+}

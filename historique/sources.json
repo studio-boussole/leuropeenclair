@@ -1,0 +1,791 @@
+{
+  "verifie": "2026-12-26",
+  "FR": [
+    {
+      "repere": "2016-12",
+      "debut": "2016-12-06",
+      "fin": "2017-05-10",
+      "sources": [
+        [
+          "info.gouv.fr",
+          "https://www.info.gouv.fr/les-anciens-premiers-et-premieres-ministres-de-la-ve-republique/bernard-cazeneuve"
+        ],
+        [
+          "Élysée",
+          "https://www.elysee.fr/francois-hollande/2017/05/10/declaration-de-m-francois-hollande-president-de-la-republique-sur-la-demission-du-premier-ministre-m-bernard-cazeneuve-a-paris-le-10-mai-2017"
+        ],
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Cazeneuve_government"
+        ]
+      ],
+      "lois": [
+        {
+          "id": "sapin2",
+          "date": "2016-12-09",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/loi/20762-transparence-lutte-contre-la-corruption-modernisation-vie-economique"
+            ]
+          ]
+        },
+        {
+          "id": "source",
+          "date": "2016-12-29",
+          "sources": [
+            [
+              "BOFiP",
+              "https://bofip.impots.gouv.fr/bofip/11178-PGP.html/identifiant%3DBOI-IR-PAS-20180515"
+            ],
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/dossierlegislatif/JORFDOLE000033171317?detailId=&detailType=ECHEANCIER"
+            ]
+          ]
+        },
+        {
+          "id": "citoyennete",
+          "date": "2017-01-27",
+          "sources": [
+            [
+              "Vie publique",
+              "https://vie-publique.fr/eclairage/19444-egalite-et-citoyennete-qua-change-la-loi-du-27-janvier-2017"
+            ]
+          ]
+        },
+        {
+          "id": "securite",
+          "date": "2017-02-28",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/loi/20990-securite-publique-policiers-usage-des-armes-feu-anonymat"
+            ]
+          ]
+        },
+        {
+          "id": "entrave",
+          "date": "2017-03-20",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/eclairage/19590-histoire-des-droits-des-femmes-chronologie-1945-2026"
+            ]
+          ]
+        },
+        {
+          "id": "vigilance",
+          "date": "2017-03-27",
+          "sources": [
+            [
+              "DG Trésor",
+              "https://www.tresor.economie.gouv.fr/Articles/2017/05/09/devoir-de-vigilance-des-societes-meres-et-des-entreprises-donneuses-d-ordre"
+            ],
+            [
+              "Légifrance",
+              "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000034290626/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "repere": "2021-12",
+      "debut": "2020-07-03",
+      "fin": "2022-05-16",
+      "sources": [
+        [
+          "info.gouv.fr",
+          "https://www.info.gouv.fr/les-anciens-premiers-et-premieres-ministres-de-la-ve-republique/jean-castex"
+        ],
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Castex_government"
+        ]
+      ],
+      "lois": [
+        {
+          "id": "recherche",
+          "date": "2020-12-24",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/loi/275347-loi-de-programmation-de-la-recherche-2021-2030-lppr"
+            ]
+          ]
+        },
+        {
+          "id": "bioethique",
+          "date": "2021-08-02",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/eclairage/19590-histoire-des-droits-des-femmes-chronologie-1945-2026"
+            ]
+          ]
+        },
+        {
+          "id": "sanitaire",
+          "date": "2021-08-05",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/loi/280798-loi-5-aout-2021-vaccination-obligatoire-pass-sanitaire-crise-covid-19"
+            ]
+          ]
+        },
+        {
+          "id": "climat",
+          "date": "2021-08-22",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/loi/278460-loi-climat-et-resilience-convention-citoyenne-climat"
+            ]
+          ]
+        },
+        {
+          "id": "republique",
+          "date": "2021-08-24",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/loi/277621-loi-separatisme-respect-des-principes-de-la-republique-24-aout-2021"
+            ]
+          ]
+        },
+        {
+          "id": "rixain",
+          "date": "2021-12-24",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/eclairage/19590-histoire-des-droits-des-femmes-chronologie-1945-2026"
+            ],
+            [
+              "Légifrance",
+              "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000044559192/"
+            ]
+          ]
+        },
+        {
+          "id": "ivg",
+          "date": "2022-03-02",
+          "sources": [
+            [
+              "Vie publique",
+              "https://www.vie-publique.fr/eclairage/19590-histoire-des-droits-des-femmes-chronologie-1945-2026"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "ES": [
+    {
+      "repere": "2016-12",
+      "debut": "2016-10-31",
+      "fin": "2018-06-01",
+      "sources": [
+        [
+          "La Moncloa",
+          "https://www.lamoncloa.gob.es/gobierno/gobiernosporlegislaturas/paginas/xii-legislatura.aspx"
+        ],
+        [
+          "Legal Today, Reuters",
+          "https://www.legaltoday.com/actualidad-juridica/rincon-de-reuters/los-trece-de-rajoy-para-un-gobierno-en-minoria-2016-11-04"
+        ]
+      ],
+      "lois": [
+        {
+          "id": "smi",
+          "date": "2016-12-30",
+          "sources": [
+            [
+              "La Moncloa",
+              "https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlaces/301216-enlacesalario.aspx"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-12598"
+            ]
+          ]
+        },
+        {
+          "id": "suelo",
+          "date": "2017-01-20",
+          "sources": [
+            [
+              "La Moncloa",
+              "https://www.lamoncloa.gob.es/consejodeministros/paginas/enlaces/200117-enlacehipotecas.aspx"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/buscar/act.php?id=BOE-A-2017-653"
+            ]
+          ]
+        },
+        {
+          "id": "autonomos",
+          "date": "2017-10-24",
+          "sources": [
+            [
+              "Congreso",
+              "https://www.congreso.es/l12p/e8/e_0085736_n_000.pdf"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12207"
+            ]
+          ]
+        },
+        {
+          "id": "art155",
+          "date": "2017-10-27",
+          "sources": [
+            [
+              "La Moncloa",
+              "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2017/271017-rajoycm.aspx"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-12327"
+            ]
+          ]
+        },
+        {
+          "id": "contrats",
+          "date": "2017-11-08",
+          "sources": [
+            [
+              "INAP",
+              "https://laadministracionaldia.inap.es/noticia.asp?id=1507991"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "repere": "2021-12",
+      "debut": "2020-01-13",
+      "fin": "2023-11-21",
+      "sources": [
+        [
+          "La Moncloa",
+          "https://www.lamoncloa.gob.es/gobierno/gobiernosporlegislaturas/Paginas/xiv_legislatura.aspx"
+        ],
+        [
+          "Público",
+          "https://www.publico.es/politica/sanchez-e-iglesias-pactan-primer-gobierno-coalicion-estructura.html"
+        ]
+      ],
+      "lois": [
+        {
+          "id": "imv",
+          "date": "2020-05-29",
+          "sources": [
+            [
+              "La Moncloa",
+              "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2020/290520-cministros.aspx"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/buscar/act.php?id=BOE-A-2020-5493"
+            ]
+          ]
+        },
+        {
+          "id": "euthanasie",
+          "date": "2021-03-24",
+          "sources": [
+            [
+              "Ministerio de Sanidad",
+              "https://www.sanidad.gob.es/areas/calidadAsistencial/eutanasia/faqs/faqs.htm"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-4628"
+            ]
+          ]
+        },
+        {
+          "id": "climat",
+          "date": "2021-05-20",
+          "sources": [
+            [
+              "MITECO",
+              "https://www.miteco.gob.es/es/cambio-climatico/temas/mitigacion-politicas-y-medidas/objetivos.html"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-8447"
+            ]
+          ]
+        },
+        {
+          "id": "travail",
+          "date": "2021-12-28",
+          "sources": [
+            [
+              "La Moncloa",
+              "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2021/281221-rp-cministros.aspx"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21788"
+            ]
+          ]
+        },
+        {
+          "id": "pensions",
+          "date": "2021-12-28",
+          "sources": [
+            [
+              "Ministerio de Inclusión",
+              "https://www.inclusion.gob.es/w/las-cortes-generales-aprueban-la-ley-que-garantiza-el-poder-adquisitivo-de-las-pensiones"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/eli/es/l/2021/12/28/21"
+            ]
+          ]
+        },
+        {
+          "id": "consentement",
+          "date": "2022-09-06",
+          "sources": [
+            [
+              "El Derecho",
+              "https://elderecho.com/ley-libertad-sexual-claves-principales"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630"
+            ]
+          ]
+        },
+        {
+          "id": "logement",
+          "date": "2023-05-24",
+          "sources": [
+            [
+              "La Moncloa",
+              "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes/paginas/2023/040523-nueva-ley-vivienda-2023.aspx"
+            ],
+            [
+              "BOE",
+              "https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "IT": [
+    {
+      "repere": "2016-12",
+      "debut": "2016-12-12",
+      "fin": "2018-06-01",
+      "sources": [
+        [
+          "Sky TG24",
+          "https://tg24.sky.it/politica/approfondimenti/presidenti-del-consiglio-italiani"
+        ],
+        [
+          "Il Post",
+          "https://www.ilpost.it/2016/12/12/giuramento-governo-gentiloni/"
+        ],
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Gentiloni_government"
+        ]
+      ],
+      "lois": [
+        {
+          "id": "banques",
+          "date": "2016-12-23",
+          "sources": [
+            [
+              "Eunews",
+              "https://www.eunews.it/2017/02/16/salva-banche-fondo-20-miliardi-legge-gentiloni-piu-sicurezza-economica-famiglie-imprese/"
+            ],
+            [
+              "Normattiva",
+              "https://www.normattiva.it/eli/id/2016/12/23/16G00252/ORIGINAL"
+            ]
+          ]
+        },
+        {
+          "id": "vaccins",
+          "date": "2017-07-31",
+          "sources": [
+            [
+              "Il Foglio",
+              "https://www.ilfoglio.it/salute/2017/07/28/news/le-novita-spiegate-in-dieci-punti--242169"
+            ],
+            [
+              "Normattiva",
+              "https://www.normattiva.it/eli/id/2017/08/05/17G00132/CONSOLIDATED/20210504"
+            ]
+          ]
+        },
+        {
+          "id": "concurrence",
+          "date": "2017-08-04",
+          "sources": [
+            [
+              "Camera",
+              "https://documenti.camera.it/leg17/dossier/Testi/AP0029h.htm"
+            ],
+            [
+              "Normattiva",
+              "https://www.normattiva.it/eli/stato/LEGGE/2017/08/04/124/CONSOLIDATED"
+            ]
+          ]
+        },
+        {
+          "id": "rei",
+          "date": "2017-09-15",
+          "sources": [
+            [
+              "Ministero del Lavoro",
+              "https://www.lavoro.gov.it/priorita/pagine/il-reddito-di-inclusione-rei-e-legge"
+            ]
+          ]
+        },
+        {
+          "id": "electorale",
+          "date": "2017-11-03",
+          "sources": [
+            [
+              "Camera",
+              "https://temi.camera.it/leg18/temi/tl18_riforma_elettorale"
+            ]
+          ]
+        },
+        {
+          "id": "biotestament",
+          "date": "2017-12-22",
+          "sources": [
+            [
+              "Camera",
+              "https://temi.camera.it/leg18/temi/tl18_consenso_informato_e_dichiarazioni_anticipate_di_trattamento.html"
+            ],
+            [
+              "Normattiva",
+              "https://www.normattiva.it/eli/id/2018/01/16/18G00006/CONSOLIDATED"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "repere": "2021-12",
+      "debut": "2021-02-13",
+      "fin": "2022-10-22",
+      "sources": [
+        [
+          "Pagella Politica",
+          "https://pagellapolitica.it/articoli/durata-governi-italia"
+        ],
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Draghi_government"
+        ]
+      ],
+      "lois": [
+        {
+          "id": "pnrr",
+          "date": "2021-05-31",
+          "sources": [
+            [
+              "Camera",
+              "https://temi.camera.it/leg18/temi/d-l-77-2021-governance-del-pnrr-e-semplificazioni.html"
+            ],
+            [
+              "Normattiva",
+              "https://www.normattiva.it/eli/id/2021/05/31/21G00087/ORIGINAL"
+            ]
+          ]
+        },
+        {
+          "id": "greenpass",
+          "date": "2021-09-21",
+          "sources": [
+            [
+              "ANCE",
+              "https://ance.it/2021/09/dl-n-127-2021-green-pass-sui-luoghi-di-lavoro-pubblicazione-in-gu/"
+            ]
+          ]
+        },
+        {
+          "id": "penal",
+          "date": "2021-09-27",
+          "sources": [
+            [
+              "Camera",
+              "https://temi.camera.it/leg19/post/il-contenuto-della-legge-n-134-del-2021-modifiche-ai-codici-e-deleghe-al-governo.html"
+            ]
+          ]
+        },
+        {
+          "id": "parite",
+          "date": "2021-11-05",
+          "sources": [
+            [
+              "MioLegale",
+              "https://miolegale.it/norme/legge-162-2021/"
+            ],
+            [
+              "Normattiva",
+              "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2021-11-18&atto.codiceRedazionale=21G00175&tipoDettaglio=originario&qId="
+            ]
+          ]
+        },
+        {
+          "id": "enfants",
+          "date": "2021-12-29",
+          "sources": [
+            [
+              "Normattiva",
+              "https://www.normattiva.it/eli/id/2021/12/30/21G00252/CONSOLIDATED"
+            ]
+          ]
+        },
+        {
+          "id": "environnement",
+          "date": "2022-02-11",
+          "sources": [
+            [
+              "Normattiva",
+              "https://www.normattiva.it/eli/id/2022/02/22/22G00019/ORIGINAL"
+            ],
+            [
+              "Diritto Bancario",
+              "https://www.dirittobancario.it/wp-content/uploads/2022/02/Legge-costituzionale-11-febbraio-2022-n.-1.pdf"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "DE": [
+    {
+      "repere": "2016-12",
+      "debut": "2013-12-17",
+      "fin": "2018-03-14",
+      "sources": [
+        [
+          "Bundestag",
+          "https://www.bundestag.de/dokumente/textarchiv/kw44-rueckblick-18-wahlperiode-530386"
+        ],
+        [
+          "Bundestag, 2018",
+          "https://www.bundestag.de/dokumente/textarchiv/2018/kw11-de-kanzlerwahl-vereidigung-546766"
+        ],
+        [
+          "Bundestag, 2025",
+          "https://www.bundestag.de/resource/blob/196254/Kapitel_06_06_Koalitionen_und_Opposition_im_Bundestag.pdf"
+        ],
+        [
+          "Bundestag, 2017",
+          "https://www.bundestag.de/dokumente/textarchiv/2017/kw12-de-bundespraesident-eid-496800"
+        ]
+      ],
+      "lois": [
+        {
+          "id": "retraite63",
+          "date": "2014-06-23",
+          "sources": [
+            [
+              "BMAS",
+              "https://dbb.de/fileadmin/user_upload/globale_elemente/pdfs/2014/140625_rv_leistungsverbesserung_faq_bundesministerium_arbeit_soziales.pdf"
+            ],
+            [
+              "Buzer",
+              "https://www.buzer.de/gesetz/11195/index.htm"
+            ]
+          ]
+        },
+        {
+          "id": "smic",
+          "date": "2014-08-11",
+          "sources": [
+            [
+              "Bundestag",
+              "https://www.bundestag.de/dokumente/textarchiv/2014/kw27_de_tarifautonomie-286268"
+            ],
+            [
+              "gesetze-im-internet.de",
+              "https://www.gesetze-im-internet.de/milog/BJNR134810014.html"
+            ]
+          ]
+        },
+        {
+          "id": "quota",
+          "date": "2015-04-24",
+          "sources": [
+            [
+              "BMFSFJ",
+              "https://www.bmbfsfj.bund.de/bmbfsfj/ministerium/gesetze/gesetz-fuer-die-gleichberechtigte-teilhabe-von-frauen-und-maennern-an-fuehrungspositionen-in-der-privatwirtschaft-und-im-oeffentlichen-dienst-119350"
+            ],
+            [
+              "GÖRG",
+              "https://www.goerg.de/aktuelles/veroeffentlichungen/06-05-2015/gesetz-ueber-die-geschlechterquote-in-kraft-getreten-erhebliche-aenderungen-fuer-weite-teile-der-wirtschaft"
+            ]
+          ]
+        },
+        {
+          "id": "integration",
+          "date": "2016-07-31",
+          "sources": [
+            [
+              "Bundesgesetzblatt",
+              "https://integrationsportal.sachsen-anhalt.de/fileadmin/Bibliothek/AGSA/Integrationsbeauftragte/bgbl_IntG16.pdf"
+            ]
+          ]
+        },
+        {
+          "id": "eeg",
+          "date": "2016-10-13",
+          "sources": [
+            [
+              "BMWK",
+              "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Energie/eeg-2017-start-in-die-naechste-phase-der-energiewende.html"
+            ],
+            [
+              "DIN Media",
+              "https://www.dinmedia.de/en/law/eestromausschrguarvsaendg/264941603"
+            ]
+          ]
+        },
+        {
+          "id": "mariage",
+          "date": "2017-07-20",
+          "sources": [
+            [
+              "Buzer",
+              "https://www.buzer.de/gesetz/12739/index.htm"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "repere": "2021-12",
+      "debut": "2021-12-08",
+      "fin": "2025-05-06",
+      "sources": [
+        [
+          "Bundestag",
+          "https://www.bundestag.de/dokumente/textarchiv/2021/kw49-de-kanzlerwahl-vereidigung-870144"
+        ],
+        [
+          "Bundeskanzler",
+          "https://www.bundeskanzler.de/bk-en/chancellorship-olaf-scholz-2344810"
+        ]
+      ],
+      "lois": [
+        {
+          "id": "smic12",
+          "date": "2022-06-28",
+          "sources": [
+            [
+              "BMAS",
+              "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/mindestlohnerhoehungsgesetz.html"
+            ],
+            [
+              "dejure.org",
+              "https://dejure.org/BGBl/BGBl._I_2022,_969"
+            ]
+          ]
+        },
+        {
+          "id": "armee",
+          "date": "2022-07-01",
+          "sources": [
+            [
+              "gesetze-im-internet.de",
+              "https://www.gesetze-im-internet.de/bwfinsvermg/BJNR103010022.html"
+            ]
+          ]
+        },
+        {
+          "id": "burgergeld",
+          "date": "2022-12-16",
+          "sources": [
+            [
+              "bpb",
+              "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/522544/buergergeld-gesetz/"
+            ],
+            [
+              "Bundesregierung",
+              "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/faq-zum-buergergeld-2149774"
+            ]
+          ]
+        },
+        {
+          "id": "travailleurs",
+          "date": "2023-08-16",
+          "sources": [
+            [
+              "Bundesgesetzblatt",
+              "https://www.recht.bund.de/bgbl/1/2023/217/VO.html"
+            ],
+            [
+              "deutschland.de",
+              "https://www.deutschland.de/de/topic/wirtschaft/die-neue-chancenkarte"
+            ]
+          ]
+        },
+        {
+          "id": "chauffage",
+          "date": "2023-10-16",
+          "sources": [
+            [
+              "BMWK",
+              "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2023/10/03-novelle-des-gebaeudeenergiegesetzes.html"
+            ],
+            [
+              "Buzer",
+              "https://www.buzer.de/gesetz/14072/b36739.htm"
+            ]
+          ]
+        },
+        {
+          "id": "nationalite",
+          "date": "2024-03-22",
+          "sources": [
+            [
+              "Bundesregierung",
+              "https://www.bundesregierung.de/breg-de/aktuelles/modernisierung-staatsangehoerigkeitsrecht-2215610"
+            ],
+            [
+              "Bundesgesetzblatt",
+              "https://www.recht.bund.de/bgbl/1/2024/104/VO.html"
+            ]
+          ]
+        },
+        {
+          "id": "cannabis",
+          "date": "2024-03-27",
+          "sources": [
+            [
+              "BMG",
+              "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/cannabis-und-krankenhaustransparenzgesetz-22-03-24.html"
+            ],
+            [
+              "Bundesgesetzblatt",
+              "https://www.recht.bund.de/bgbl/1/2024/109/VO.html"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

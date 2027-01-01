@@ -1,0 +1,2768 @@
+{
+  "verifie": "2027-01-01",
+  "tours": [
+    "2027-04-11",
+    "2027-04-25"
+  ],
+  "sujets": [
+    "retraites",
+    "argent",
+    "heritage",
+    "immigration",
+    "securite",
+    "climat",
+    "sante",
+    "ecole",
+    "europe"
+  ],
+  "dates": [
+    [
+      "Élysée, 23 déc. 2026",
+      "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+    ],
+    [
+      "Service-Public",
+      "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr"
+    ],
+    [
+      "Conseil constitutionnel (règles de 2022)",
+      "https://presidentielle2022.conseil-constitutionnel.fr/les-candidats/etre-candidat/etre-candidat-e-a-lelection-presidentielle.html"
+    ]
+  ],
+  "liste": [
+    [
+      "Swipe Your President",
+      "https://swipeyourpresident.com/candidats"
+    ],
+    [
+      "Poligraph",
+      "https://poligraph.fr/elections/presidentielle-2027/candidats"
+    ],
+    [
+      "presidentielle-france.fr",
+      "https://presidentielle-france.fr/candidats/"
+    ],
+    [
+      "ICI, sur Bruno Retailleau",
+      "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/je-prendrai-ma-responsabilite-a-valence-bruno-retailleau-n-exclut-pas-de-renoncer-a-la-presidentielle-6061341"
+    ]
+  ],
+  "sondages": [
+    [
+      "mesinfos",
+      "https://mesinfos.fr/elections/presidentielle-2027/intentions-de-vote"
+    ]
+  ],
+  "candidats": [
+    {
+      "id": "nathalie-arthaud",
+      "nom": "Nathalie Arthaud",
+      "date": "2025-12-08",
+      "parti": "Lutte ouvrière",
+      "positions": {
+        "retraites": [
+          [
+            "Éditorial de Lutte ouvrière, juin 2024",
+            "https://www.lutte-ouvriere.org/portail/editoriaux/dimanche-prochain-votez-lutte-ouvriere-camp-travailleurs-175911.html"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+          ]
+        ],
+        "argent": [
+          [
+            "Meeting du 26 sept. 2026",
+            "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html"
+          ],
+          [
+            "Brochure de Lutte ouvrière, juin 2026",
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf"
+          ]
+        ],
+        "heritage": [
+          [
+            "Éditorial de Lutte ouvrière, 7 juil. 2025",
+            "https://www.lutte-ouvriere.org/portail/editoriaux/saignee-classes-populaires-jackpot-marchands-darmes-185617.html"
+          ]
+        ],
+        "immigration": [
+          [
+            "Brochure de Lutte ouvrière, juin 2026",
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf"
+          ]
+        ],
+        "securite": [
+          [
+            "Brochure de Lutte ouvrière, juin 2026",
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf"
+          ],
+          [
+            "Meeting du 26 sept. 2026",
+            "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html"
+          ]
+        ],
+        "climat": [
+          [
+            "Meeting du 26 sept. 2026",
+            "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+          ]
+        ],
+        "sante": [
+          [
+            "Brochure de Lutte ouvrière, juin 2026",
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf"
+          ]
+        ],
+        "ecole": [
+          [
+            "Meeting du 26 sept. 2026",
+            "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html"
+          ],
+          [
+            "France Inter, avril 2022",
+            "https://www.radiofrance.fr/franceinter/presidentielle-2022-voici-les-reponses-de-nathalie-arthaud-aux-questions-sur-la-jeunesse-3199613"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+          ]
+        ],
+        "europe": [
+          [
+            "Brochure de Lutte ouvrière, juin 2026",
+            "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf"
+          ],
+          [
+            "Meeting du 14 févr. 2026",
+            "https://www.lutte-ouvriere.org/portail/brochures/meeting-14-fevrier-2026-discours-nathalie-arthaud-191591.html"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+          ]
+        ]
+      },
+      "orientation": "extreme-gauche"
+    },
+    {
+      "id": "francois-asselineau",
+      "nom": "François Asselineau",
+      "date": "2026-03",
+      "parti": "Union populaire républicaine",
+      "orientation": "autre"
+    },
+    {
+      "id": "gabriel-attal",
+      "nom": "Gabriel Attal",
+      "date": "2026-05-22",
+      "parti": "Renaissance",
+      "positions": {
+        "retraites": [
+          [
+            "Livret « Un temps d’avance », déc. 2026",
+            "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
+          ]
+        ],
+        "argent": [
+          [
+            "Livret « Un temps d’avance », déc. 2026",
+            "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
+          ]
+        ],
+        "heritage": [
+          [
+            "LCP, 21 déc. 2026",
+            "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+          ]
+        ],
+        "immigration": [
+          [
+            "Livret « Un temps d’avance », déc. 2026",
+            "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
+          ]
+        ],
+        "securite": [
+          [
+            "Livret « Un temps d’avance », déc. 2026",
+            "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
+          ]
+        ],
+        "climat": [
+          [
+            "attalpresident.fr",
+            "https://attalpresident.fr/programme/mesures/plan-messmer-2"
+          ],
+          [
+            "Livret « Un temps d’avance », déc. 2026",
+            "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
+          ]
+        ],
+        "sante": [
+          [
+            "Livret « Un temps d’avance », déc. 2026",
+            "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
+          ]
+        ],
+        "ecole": [
+          [
+            "Livret « Un temps d’avance », déc. 2026",
+            "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
+          ]
+        ],
+        "europe": [
+          [
+            "Livret « Un temps d’avance », déc. 2026",
+            "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"
+          ]
+        ]
+      },
+      "orientation": "centre"
+    },
+    {
+      "id": "delphine-batho",
+      "nom": "Delphine Batho",
+      "date": "2025-11-25",
+      "parti": "Génération écologie",
+      "orientation": "gauche"
+    },
+    {
+      "id": "olivier-becht",
+      "nom": "Olivier Becht",
+      "date": "2026-09-24",
+      "orientation": "centre"
+    },
+    {
+      "id": "xavier-bertrand",
+      "nom": "Xavier Bertrand",
+      "date": "2026-08-27",
+      "parti": "Nous France",
+      "orientation": "droite"
+    },
+    {
+      "id": "juan-branco",
+      "nom": "Juan Branco",
+      "date": "2025-12-19",
+      "parti": "Les Ruches",
+      "orientation": "autre"
+    },
+    {
+      "id": "nicolas-dupont-aignan",
+      "nom": "Nicolas Dupont-Aignan",
+      "date": "2025-03-08",
+      "parti": "Debout la France",
+      "positions": {
+        "retraites": [
+          [
+            "Debout la France",
+            "https://www.debout-la-france.fr/projet/retraites/"
+          ],
+          [
+            "Europe 1, 15 déc. 2026",
+            "https://www.europe1.fr/societe/retraites-nicolas-dupont-aignan-souhaite-mettre-en-place-un-fonds-public-de-capitalisation-a-la-norvegienne-1258934"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan"
+          ]
+        ],
+        "argent": [
+          [
+            "Debout la France",
+            "https://www.debout-la-france.fr/projet/economie-travail/"
+          ]
+        ],
+        "heritage": [
+          [
+            "Livret économie, nov. 2026",
+            "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf"
+          ]
+        ],
+        "immigration": [
+          [
+            "Debout la France",
+            "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+          ]
+        ],
+        "securite": [
+          [
+            "Debout la France",
+            "https://www.debout-la-france.fr/projet/securite/"
+          ]
+        ],
+        "climat": [
+          [
+            "Debout la France",
+            "https://www.debout-la-france.fr/projet/environnement-energie/"
+          ],
+          [
+            "Discours du 8 mars 2025",
+            "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan"
+          ]
+        ],
+        "sante": [
+          [
+            "Debout la France",
+            "https://www.debout-la-france.fr/projet/sante/"
+          ]
+        ],
+        "ecole": [
+          [
+            "Debout la France",
+            "https://www.debout-la-france.fr/projet/instruction-publique/"
+          ]
+        ],
+        "europe": [
+          [
+            "Debout la France",
+            "https://www.debout-la-france.fr/projet/affaires-europeennes/"
+          ],
+          [
+            "Public Sénat, 16 nov. 2026",
+            "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+          ]
+        ]
+      },
+      "orientation": "droite"
+    },
+    {
+      "id": "clara-egger",
+      "nom": "Clara Egger",
+      "date": "2026-04-19",
+      "parti": "Solution démocratique",
+      "orientation": "autre"
+    },
+    {
+      "id": "raphael-glucksmann",
+      "nom": "Raphaël Glucksmann",
+      "date": "2026-10-11",
+      "parti": "Place publique",
+      "positions": {
+        "retraites": [
+          [
+            "Programme de Raphaël Glucksmann, par wikiglucksmann.fr",
+            "https://www.wikiglucksmann.fr/programme.html"
+          ],
+          [
+            "LCP, 4 oct. 2026",
+            "https://lcp.fr/actualites/glucksmann-face-a-royal-divisions-sur-lfi-lycees-ce-qu-il-faut-retenir-du-dernier-debat"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/raphael-glucksmann"
+          ]
+        ],
+        "argent": [
+          [
+            "Capital, 9 déc. 2026",
+            "https://www.capital.fr/votre-carriere/plus-de-100-euros-par-mois-sur-votre-fiche-de-paie-glucksmann-defend-son-smic-a-1-700-euros-face-a-un-patron-1532538"
+          ],
+          [
+            "Capital, 19 nov. 2026",
+            "https://www.capital.fr/economie-politique/raphael-glucksmann-lache-la-taxe-zucman-ce-quil-reserve-a-la-place-aux-tres-grandes-fortunes-1531981"
+          ],
+          [
+            "Public Sénat, 24 août 2026",
+            "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/raphael-glucksmann"
+          ]
+        ],
+        "heritage": [
+          [
+            "LCP, 21 déc. 2026",
+            "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+          ],
+          [
+            "LCP, 27 août 2026",
+            "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election"
+          ]
+        ],
+        "immigration": [
+          [
+            "DNA, 17 nov. 2026",
+            "https://www.dna.fr/elections/2026/11/17/raphael-glucksmann-voter-jean-luc-melenchon-n-a-rien-d-utile-il-perdra-au-second-tour"
+          ],
+          [
+            "Projet de Place publique, 2025",
+            "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/raphael-glucksmann"
+          ]
+        ],
+        "securite": [
+          [
+            "Public Sénat, 12 nov. 2026",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+          ],
+          [
+            "Projet de Place publique, 2025",
+            "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+          ]
+        ],
+        "climat": [
+          [
+            "glucks2027.fr, nov. 2026",
+            "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+          ]
+        ],
+        "sante": [
+          [
+            "Projet de Place publique, 2025",
+            "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+          ]
+        ],
+        "ecole": [
+          [
+            "Public Sénat, 12 nov. 2026",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+          ]
+        ],
+        "europe": [
+          [
+            "Public Sénat, 16 nov. 2026",
+            "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+          ],
+          [
+            "Projet de Place publique, 2025",
+            "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+          ]
+        ]
+      },
+      "orientation": "gauche"
+    },
+    {
+      "id": "anasse-kazib",
+      "nom": "Anasse Kazib",
+      "date": "2026-06-01",
+      "parti": "Révolution permanente",
+      "orientation": "extreme-gauche"
+    },
+    {
+      "id": "selma-labib",
+      "nom": "Selma Labib",
+      "date": "2026-06-17",
+      "parti": "NPA-Révolutionnaires",
+      "orientation": "extreme-gauche"
+    },
+    {
+      "id": "francis-lalanne",
+      "nom": "Francis Lalanne",
+      "date": "2026-08-19",
+      "parti": "France libre",
+      "orientation": "autre"
+    },
+    {
+      "id": "jean-lassalle",
+      "nom": "Jean Lassalle",
+      "date": "2026-12-07",
+      "parti": "Résistons !",
+      "orientation": "autre"
+    },
+    {
+      "id": "marine-le-pen",
+      "nom": "Marine Le Pen",
+      "date": "2026-07-07",
+      "parti": "Rassemblement national",
+      "positions": {
+        "retraites": [
+          [
+            "Europe 1, 15 oct. 2026",
+            "https://www.europe1.fr/politique/en-direct-interdiction-du-voile-ia-exclusion-des-eleves-responsables-de-degradations-ce-quil-faut-retenir-de-linterview-de-marine-le-pen-dans-objectif-elysee-2027-1151948"
+          ],
+          [
+            "marinelepen.com, 24 nov. 2026",
+            "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+          ]
+        ],
+        "argent": [
+          [
+            "marinelepen.com, 6 oct. 2026",
+            "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+          ]
+        ],
+        "heritage": [
+          [
+            "LCP, 21 déc. 2026",
+            "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+          ]
+        ],
+        "immigration": [
+          [
+            "marinelepen.com, 13 déc. 2026",
+            "https://marinelepen.com/actualites/discours-de-marine-a"
+          ],
+          [
+            "France 24, 13 sept. 2026",
+            "https://www.france24.com/fr/info-en-continu/20260913-le-pen-veut-mettre-la-priorit%C3%A9-nationale-au-centre-d-un-grand-chantier-sur-le-logement"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/marine-le-pen"
+          ]
+        ],
+        "securite": [
+          [
+            "Programme du RN, juin 2024",
+            "https://rassemblementnational.fr/documents/202406-programme.pdf"
+          ]
+        ],
+        "climat": [
+          [
+            "marinelepen.com, 6 oct. 2026",
+            "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+          ],
+          [
+            "Programme du RN, juin 2024",
+            "https://rassemblementnational.fr/documents/202406-programme.pdf"
+          ]
+        ],
+        "sante": [
+          [
+            "Programme du RN, juin 2024",
+            "https://rassemblementnational.fr/documents/202406-programme.pdf"
+          ]
+        ],
+        "ecole": [
+          [
+            "Europe 1, 15 oct. 2026",
+            "https://www.europe1.fr/politique/en-direct-interdiction-du-voile-ia-exclusion-des-eleves-responsables-de-degradations-ce-quil-faut-retenir-de-linterview-de-marine-le-pen-dans-objectif-elysee-2027-1151948"
+          ],
+          [
+            "Le Figaro, 16 nov. 2026",
+            "https://www.lefigaro.fr/elections/presidentielles/programmes/presidentielle-2027-marine-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai-20261116"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/marine-le-pen"
+          ]
+        ],
+        "europe": [
+          [
+            "Europe 1, 15 oct. 2026",
+            "https://www.europe1.fr/politique/en-direct-interdiction-du-voile-ia-exclusion-des-eleves-responsables-de-degradations-ce-quil-faut-retenir-de-linterview-de-marine-le-pen-dans-objectif-elysee-2027-1151948"
+          ],
+          [
+            "marinelepen.com, 6 oct. 2026",
+            "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+          ],
+          [
+            "21 News, 23 mai 2026",
+            "https://www.21news.be/marine-le-pen-veut-sortir-la-france-du-commandement-integre-de-lotan/"
+          ],
+          [
+            "Public Sénat, 16 nov. 2026",
+            "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+          ]
+        ]
+      },
+      "orientation": "extreme-droite"
+    },
+    {
+      "id": "david-lisnard",
+      "nom": "David Lisnard",
+      "date": "2026-03-31",
+      "parti": "Nouvelle Énergie",
+      "positions": {
+        "retraites": [
+          [
+            "LCP, 14 déc. 2026",
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ],
+          [
+            "Capital, 27 déc. 2026",
+            "https://www.capital.fr/votre-retraite/43-ans-et-demi-de-cotisation-depart-a-65-ans-la-derniere-reforme-des-retraites-que-prevoit-david-lisnard-1532918"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/david-lisnard"
+          ]
+        ],
+        "argent": [
+          [
+            "LCP, 14 déc. 2026",
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ]
+        ],
+        "heritage": [
+          [
+            "LCP, 21 déc. 2026",
+            "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+          ]
+        ],
+        "immigration": [
+          [
+            "LCP, 14 déc. 2026",
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ]
+        ],
+        "securite": [
+          [
+            "LCP, 14 déc. 2026",
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ]
+        ],
+        "climat": [
+          [
+            "LCP, 14 déc. 2026",
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ],
+          [
+            "Le Diplomate, 4 oct. 2025",
+            "https://lediplomate.media/2025/10/exclusif-le-grand-entretien-du-diplomate-avec-david-lisnard-lautorite-republicaine-nest-pas-lennemie-de-la-liberte-elle-en-est-la-co/roland-lombardi/france/culture/livres/"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/david-lisnard"
+          ]
+        ],
+        "sante": [
+          [
+            "LCP, 14 déc. 2026",
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ]
+        ],
+        "ecole": [
+          [
+            "LCP, 14 déc. 2026",
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ],
+          [
+            "Nouvelle Énergie, 15 oct. 2026",
+            "https://www.unenouvelleenergie.fr/david-lisnard-redresser-la-france-ne-se-resume-pas-a-un-slogan/"
+          ]
+        ],
+        "europe": [
+          [
+            "LCP, 14 déc. 2026",
+            "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+          ],
+          [
+            "Nouvelle Énergie, 15 oct. 2026",
+            "https://www.unenouvelleenergie.fr/david-lisnard-redresser-la-france-ne-se-resume-pas-a-un-slogan/"
+          ]
+        ]
+      },
+      "orientation": "droite"
+    },
+    {
+      "id": "mira-markovic",
+      "nom": "Mira Markovic",
+      "date": "2026-10-02",
+      "parti": "Parti animaliste",
+      "orientation": "autre"
+    },
+    {
+      "id": "jean-luc-melenchon",
+      "nom": "Jean-Luc Mélenchon",
+      "date": "2026-05-03",
+      "parti": "La France insoumise",
+      "positions": {
+        "retraites": [
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1"
+          ]
+        ],
+        "argent": [
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+          ]
+        ],
+        "heritage": [
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+          ]
+        ],
+        "immigration": [
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3"
+          ]
+        ],
+        "securite": [
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2"
+          ]
+        ],
+        "climat": [
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3"
+          ]
+        ],
+        "sante": [
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4"
+          ]
+        ],
+        "ecole": [
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2"
+          ]
+        ],
+        "europe": [
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2"
+          ],
+          [
+            "L’Avenir en commun",
+            "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1"
+          ]
+        ]
+      },
+      "orientation": "extreme-gauche"
+    },
+    {
+      "id": "antoine-mikolajczak",
+      "nom": "Antoine Mikolajczak",
+      "date": "2026-06-27",
+      "parti": "Équinoxe",
+      "orientation": "autre"
+    },
+    {
+      "id": "edouard-philippe",
+      "nom": "Édouard Philippe",
+      "date": "2024-09-03",
+      "parti": "Horizons",
+      "positions": {
+        "retraites": [
+          [
+            "edouardphilippe.fr",
+            "https://www.edouardphilippe.fr/programme/retraites"
+          ]
+        ],
+        "argent": [
+          [
+            "edouardphilippe.fr",
+            "https://www.edouardphilippe.fr/programme/comptes-publics"
+          ],
+          [
+            "edouardphilippe.fr",
+            "https://www.edouardphilippe.fr/programme/travail"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/edouard-philippe"
+          ]
+        ],
+        "heritage": [
+          [
+            "LCP, 27 août 2026",
+            "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election"
+          ],
+          [
+            "LCP, 21 déc. 2026",
+            "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+          ]
+        ],
+        "immigration": [
+          [
+            "edouardphilippe.fr",
+            "https://www.edouardphilippe.fr/programme/immigration"
+          ]
+        ],
+        "securite": [
+          [
+            "edouardphilippe.fr",
+            "https://www.edouardphilippe.fr/programme/securite"
+          ],
+          [
+            "Public Sénat, 12 nov. 2026",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+          ]
+        ],
+        "climat": [
+          [
+            "edouardphilippe.fr",
+            "https://www.edouardphilippe.fr/programme/energie"
+          ]
+        ],
+        "sante": [
+          [
+            "edouardphilippe.fr",
+            "https://www.edouardphilippe.fr/programme/sante"
+          ]
+        ],
+        "ecole": [
+          [
+            "edouardphilippe.fr, oct. 2026",
+            "https://www.edouardphilippe.fr/questions-reponses/ecoles"
+          ]
+        ],
+        "europe": [
+          [
+            "edouardphilippe.fr",
+            "https://www.edouardphilippe.fr/programme/defense"
+          ],
+          [
+            "Public Sénat, 16 nov. 2026",
+            "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+          ]
+        ]
+      },
+      "orientation": "centre"
+    },
+    {
+      "id": "florian-philippot",
+      "nom": "Florian Philippot",
+      "date": "2026-05-09",
+      "parti": "Les Patriotes",
+      "orientation": "extreme-droite"
+    },
+    {
+      "id": "gilles-platret",
+      "nom": "Gilles Platret",
+      "date": "2026-10-08",
+      "orientation": "droite"
+    },
+    {
+      "id": "natacha-polony",
+      "nom": "Natacha Polony",
+      "date": "2026-10-14",
+      "parti": "Nous sommes la France",
+      "positions": {
+        "retraites": [
+          [
+            "npolony.fr",
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        ],
+        "argent": [
+          [
+            "npolony.fr",
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        ],
+        "heritage": [
+          [
+            "npolony.fr",
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        ],
+        "immigration": [
+          [
+            "npolony.fr",
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        ],
+        "securite": [
+          [
+            "npolony.fr",
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        ],
+        "climat": [
+          [
+            "npolony.fr",
+            "https://www.npolony.fr/projet/mesures"
+          ],
+          [
+            "Discours du 12 déc. 2026",
+            "https://www.npolony.fr/discours/premier-meeting/l-energie-et-le-nucleaire"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/natacha-polony"
+          ]
+        ],
+        "sante": [
+          [
+            "npolony.fr",
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        ],
+        "ecole": [
+          [
+            "npolony.fr",
+            "https://www.npolony.fr/projet/mesures"
+          ]
+        ],
+        "europe": [
+          [
+            "npolony.fr",
+            "https://www.npolony.fr/projet/mesures"
+          ],
+          [
+            "BFMTV, 14 oct. 2026",
+            "https://www.bfmtv.com/politique/elections/presidentielle/video-l-aide-a-l-ukraine-est-indispensable-a-une-condition-c-est-qu-elle-aille-a-des-armes-europeennes-pour-natacha-polony-candidate-a-l-election-presidentielle_VN-202610140848.html"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/natacha-polony"
+          ]
+        ]
+      },
+      "orientation": "autre"
+    },
+    {
+      "id": "bruno-retailleau",
+      "nom": "Bruno Retailleau",
+      "date": "2026-04-19",
+      "parti": "Les Républicains",
+      "positions": {
+        "retraites": [
+          [
+            "avecretailleau.fr",
+            "https://www.avecretailleau.fr/projet/theme/retraites"
+          ],
+          [
+            "avecretailleau.fr, 15 oct. 2026",
+            "https://www.avecretailleau.fr/projet/mesure/donner-a-chaque-francais-un-capital-pour-sa-retraite"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/bruno-retailleau"
+          ]
+        ],
+        "argent": [
+          [
+            "avecretailleau.fr",
+            "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises"
+          ],
+          [
+            "Le Parisien, 5 nov. 2026",
+            "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retailleau-propose-la-fin-des-35-heures-pour-quasiment-deux-mois-de-salaire-supplementaires-05-11-2026-FCTWCGD4SBGAPM6J6DMWAWLDJA.php"
+          ],
+          [
+            "Les Républicains, 26 août 2026",
+            "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/bruno-retailleau"
+          ]
+        ],
+        "heritage": [
+          [
+            "LCP, 21 déc. 2026",
+            "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+          ],
+          [
+            "LCP, 27 août 2026",
+            "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election"
+          ]
+        ],
+        "immigration": [
+          [
+            "avecretailleau.fr",
+            "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol"
+          ],
+          [
+            "avecretailleau.fr",
+            "https://www.avecretailleau.fr/projet/"
+          ]
+        ],
+        "securite": [
+          [
+            "Public Sénat, 12 nov. 2026",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+          ],
+          [
+            "Europe 1, 8 sept. 2026",
+            "https://www.europe1.fr/politique/objectif-elysee-2027-sil-est-elu-bruno-retailleau-souhaite-instaurer-des-peines-minimales-1064336"
+          ],
+          [
+            "avecretailleau.fr",
+            "https://www.avecretailleau.fr/projet/"
+          ]
+        ],
+        "climat": [
+          [
+            "avecretailleau.fr",
+            "https://www.avecretailleau.fr/projet/theme/electricite"
+          ]
+        ],
+        "sante": [
+          [
+            "Egora, 12 nov. 2026",
+            "https://www.egora.fr/actus-pro/politiques/deserts-medicaux-hopital-ame-huit-candidats-la-presidentielle-devoilent-leurs"
+          ]
+        ],
+        "ecole": [
+          [
+            "Public Sénat, 12 nov. 2026",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+          ],
+          [
+            "avecretailleau.fr",
+            "https://www.avecretailleau.fr/projet/theme/education"
+          ]
+        ],
+        "europe": [
+          [
+            "Public Sénat, 16 nov. 2026",
+            "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+          ],
+          [
+            "avecretailleau.fr",
+            "https://www.avecretailleau.fr/projet/"
+          ]
+        ]
+      },
+      "orientation": "droite"
+    },
+    {
+      "id": "teddy-riner",
+      "nom": "Teddy Riner",
+      "date": "2026-11-09",
+      "positions": {
+        "retraites": [
+          [
+            "LCP, 10 nov. 2026",
+            "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+          ]
+        ],
+        "argent": [
+          [
+            "LCP, 10 nov. 2026",
+            "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+          ],
+          [
+            "RCI, 27 déc. 2026",
+            "https://rci.fm/deuxiles/infos/Politique/Presidentielle-2027-en-Guadeloupe-Teddy-Riner-promet-un-plan-pour-leau-et-des-prix"
+          ]
+        ],
+        "securite": [
+          [
+            "Midi Libre, 27 nov. 2026",
+            "https://www.midilibre.fr/2026/11/27/presidentielle-2027-dire-que-les-prisons-sont-des-hotels-cinq-etoiles-ce-nest-pas-vrai-teddy-riner-a-visite-la-prison-de-beziers-13674368.php"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/teddy-riner"
+          ]
+        ],
+        "europe": [
+          [
+            "L’Équipe, 25 nov. 2026",
+            "https://www.lequipe.fr/Judo/Actualites/-ce-n-est-pas-notre-guerre-teddy-riner-ne-comprend-pas-l-envoi-de-troupes-francaises-en-ukraine/1746115"
+          ],
+          [
+            "Le HuffPost, 29 nov. 2026",
+            "https://www.huffingtonpost.fr/politique/article/pour-teddy-riner-cette-phrase-et-ces-petits-papiers-au-20-heures-de-france-2-ne-vont-pas-l-aider-a-credibiliser-sa-candidature_367028.html"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/teddy-riner"
+          ]
+        ],
+        "climat": [
+          [
+            "RCI, 27 déc. 2026",
+            "https://rci.fm/deuxiles/infos/Politique/Presidentielle-2027-en-Guadeloupe-Teddy-Riner-promet-un-plan-pour-leau-et-des-prix"
+          ]
+        ]
+      },
+      "orientation": "autre"
+    },
+    {
+      "id": "erwan-rohou",
+      "nom": "Erwan Rohou",
+      "date": "2026-09-11",
+      "parti": "Mouvement écologiste indépendant",
+      "orientation": "autre"
+    },
+    {
+      "id": "fabien-roussel",
+      "nom": "Fabien Roussel",
+      "date": "2026-09-06",
+      "parti": "Parti communiste français",
+      "positions": {
+        "retraites": [
+          [
+            "fabienroussel2027.fr",
+            "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+          ]
+        ],
+        "argent": [
+          [
+            "fabienroussel2027.fr",
+            "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+          ],
+          [
+            "PCF, 12 sept. 2026",
+            "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/fabien-roussel"
+          ]
+        ],
+        "heritage": [
+          [
+            "Discours à la Fête de l’Humanité, 12 sept. 2026",
+            "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel"
+          ]
+        ],
+        "immigration": [
+          [
+            "Alternatives économiques, 27 juin 2026",
+            "https://www.alternatives-economiques.fr/fabien-roussel-il-faut-relancer-l-economie-par-les-salaires_27-06-2026"
+          ],
+          [
+            "PCF, avril 2026",
+            "https://www.pcf.fr/tribune_fr_le_monde_0426"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/fabien-roussel"
+          ]
+        ],
+        "securite": [
+          [
+            "Public Sénat, 12 nov. 2026",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+          ],
+          [
+            "fabienroussel2027.fr",
+            "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+          ]
+        ],
+        "climat": [
+          [
+            "fabienroussel2027.fr",
+            "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+          ]
+        ],
+        "sante": [
+          [
+            "fabienroussel2027.fr",
+            "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+          ]
+        ],
+        "ecole": [
+          [
+            "fabienroussel2027.fr",
+            "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+          ]
+        ],
+        "europe": [
+          [
+            "fabienroussel2027.fr",
+            "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+          ]
+        ]
+      },
+      "orientation": "gauche"
+    },
+    {
+      "id": "dominique-de-villepin",
+      "nom": "Dominique de Villepin",
+      "date": "2026-11-20",
+      "parti": "La France humaniste",
+      "positions": {
+        "retraites": [
+          [
+            "La France humaniste, 23 nov. 2026",
+            "https://lafrancehumaniste.fr/questions-frequentes.html"
+          ],
+          [
+            "La Dépêche, 14 déc. 2026",
+            "https://www.ladepeche.fr/2026/12/14/entretien-presidentielle-2027-dominique-de-villepin-en-visite-a-toulouse-entend-porter-un-gaullisme-du-xxie-siecle-en-reponse-au-rn-au-macronisme-ou-a-13702381.php"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/dominique-de-villepin"
+          ]
+        ],
+        "argent": [
+          [
+            "La France humaniste, chapitre 12",
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+          ],
+          [
+            "La France humaniste, chapitre 1",
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/dominique-de-villepin"
+          ]
+        ],
+        "heritage": [
+          [
+            "LCP, 21 déc. 2026",
+            "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+          ],
+          [
+            "LCP, 28 août 2026",
+            "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un"
+          ]
+        ],
+        "immigration": [
+          [
+            "La France humaniste, chapitre 6",
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+          ]
+        ],
+        "securite": [
+          [
+            "La France humaniste",
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+          ]
+        ],
+        "climat": [
+          [
+            "La France humaniste, chapitre 1",
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
+          ],
+          [
+            "La France humaniste, 23 nov. 2026",
+            "https://lafrancehumaniste.fr/questions-frequentes.html"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/dominique-de-villepin"
+          ]
+        ],
+        "sante": [
+          [
+            "La France humaniste, chapitre 13",
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
+          ]
+        ],
+        "ecole": [
+          [
+            "La France humaniste",
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+          ]
+        ],
+        "europe": [
+          [
+            "La France humaniste, chapitre 10",
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html"
+          ],
+          [
+            "La France humaniste, chapitre 6",
+            "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+          ]
+        ]
+      },
+      "orientation": "centre"
+    },
+    {
+      "id": "eric-zemmour",
+      "nom": "Éric Zemmour",
+      "date": "2026-09-17",
+      "parti": "Reconquête",
+      "positions": {
+        "retraites": [
+          [
+            "Capital, 30 nov. 2026",
+            "https://www.capital.fr/votre-retraite/ne-apres-1980-eric-zemmour-veut-basculer-votre-retraite-vers-la-capitalisation-et-repousser-l-age-a-65-ans-1532263"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/eric-zemmour"
+          ]
+        ],
+        "argent": [
+          [
+            "ericzemmour.fr",
+            "https://www.ericzemmour.fr/priorites"
+          ]
+        ],
+        "heritage": [
+          [
+            "LCP, 21 déc. 2026",
+            "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+          ],
+          [
+            "ericzemmour.fr",
+            "https://www.ericzemmour.fr/priorites"
+          ]
+        ],
+        "immigration": [
+          [
+            "ericzemmour.fr",
+            "https://www.ericzemmour.fr/priorites"
+          ]
+        ],
+        "securite": [
+          [
+            "ericzemmour.fr",
+            "https://www.ericzemmour.fr/priorites"
+          ],
+          [
+            "Public Sénat, 12 nov. 2026",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+          ]
+        ],
+        "climat": [
+          [
+            "Éric Zemmour sur X, 14 oct. 2026",
+            "https://x.com/ZemmourEric/status/2110433104515281205"
+          ],
+          [
+            "Discours d’Agen, mars 2022",
+            "https://www.ericzemmour.fr/discours-agen"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/eric-zemmour"
+          ]
+        ],
+        "sante": [
+          [
+            "Egora, 12 nov. 2026",
+            "https://www.egora.fr/actus-pro/politiques/deserts-medicaux-hopital-ame-huit-candidats-la-presidentielle-devoilent-leurs"
+          ]
+        ],
+        "ecole": [
+          [
+            "ericzemmour.fr",
+            "https://www.ericzemmour.fr/priorites"
+          ],
+          [
+            "Public Sénat, 12 nov. 2026",
+            "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+          ]
+        ],
+        "europe": [
+          [
+            "Public Sénat, 16 nov. 2026",
+            "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+          ],
+          [
+            "Programme de Reconquête, 2024",
+            "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+          ],
+          [
+            "Swipe Your President",
+            "https://swipeyourpresident.com/candidats/eric-zemmour"
+          ]
+        ]
+      },
+      "orientation": "extreme-droite"
+    }
+  ],
+  "orientations": [
+    "extreme-gauche",
+    "gauche",
+    "centre",
+    "droite",
+    "extreme-droite",
+    "autre"
+  ],
+  "classement": [
+    [
+      "Conseil d’État, 27 févr. 2026 (La France insoumise)",
+      "https://www.conseil-etat.fr/actualites/elections-municipales-2026-le-conseil-d-etat-rejette-les-recours-de-lfi-et-de-l-udr-contre-la-circulaire-attribuant-des-nuances-politiques-pour-l"
+    ],
+    [
+      "Conseil d’État, décision complète",
+      "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694"
+    ],
+    [
+      "Ouest-France, 12 mars 2024 (Rassemblement national)",
+      "https://www.ouest-france.fr/politique/rassemblement-national/le-rassemblement-national-peut-bien-etre-classe-extreme-droite-confirme-le-conseil-detat-d8a2d032-e038-11ee-b500-8385a3b868c8"
+    ],
+    [
+      "Maire-info (grille du ministère)",
+      "https://www.maire-info.com/%C3%89lections/-nuan%EF%BF%BDage-d'office-des-listes-aux-elections-municipales-le-retour-des-polemiques-article-30456"
+    ],
+    [
+      "Ouest-France (Reconquête)",
+      "https://www.ouest-france.fr/elections/municipales/decryptage/municipales-2026-qui-decide-de-la-nuance-politique-des-candidats-et-pourquoi-ca-fache-b787c7cc-0773-11f1-900b-ad4c91c3d8b7"
+    ],
+    [
+      "Geodashboard (nuances et blocs)",
+      "https://geodashboard.fr/elections/classification-politique"
+    ],
+    [
+      "presidentielle-france.fr",
+      "https://presidentielle-france.fr/partis/"
+    ],
+    [
+      "Hémicycle",
+      "https://hemicycle-france.fr/presidentielle-2027/"
+    ],
+    [
+      "votons-2027.fr",
+      "https://votons-2027.fr/partis"
+    ]
+  ],
+  "derniersSondages": [
+    {
+      "institut": "Toluna Harris Interactive",
+      "pour": [
+        "M6",
+        "RTL",
+        "L’Express"
+      ],
+      "debut": "2026-12-15",
+      "fin": "2026-12-17",
+      "inscrits": 2059,
+      "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "scores": {
+        "marine-le-pen": 31,
+        "jean-luc-melenchon": 19,
+        "david-lisnard": 17,
+        "raphael-glucksmann": 10,
+        "edouard-philippe": 6,
+        "gabriel-attal": 5,
+        "bruno-retailleau": 3,
+        "eric-zemmour": 3,
+        "dominique-de-villepin": 2,
+        "nathalie-arthaud": 1,
+        "nicolas-dupont-aignan": 1,
+        "teddy-riner": 1,
+        "fabien-roussel": 1
+      }
+    },
+    {
+      "institut": "Ifop",
+      "pour": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "debut": "2026-12-14",
+      "fin": "2026-12-16",
+      "inscrits": 1605,
+      "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "scores": {
+        "marine-le-pen": 31.5,
+        "jean-luc-melenchon": 19,
+        "david-lisnard": 17,
+        "raphael-glucksmann": 11.5,
+        "edouard-philippe": 6,
+        "gabriel-attal": 3,
+        "bruno-retailleau": 2.5,
+        "eric-zemmour": 2.5,
+        "dominique-de-villepin": 1.5,
+        "nathalie-arthaud": 0.5,
+        "nicolas-dupont-aignan": 1,
+        "teddy-riner": 1,
+        "fabien-roussel": 2,
+        "natacha-polony": 1
+      }
+    },
+    {
+      "institut": "OpinionWay",
+      "pour": [
+        "CNews"
+      ],
+      "debut": "2026-12-14",
+      "fin": "2026-12-15",
+      "inscrits": 1001,
+      "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "scores": {
+        "marine-le-pen": 32,
+        "jean-luc-melenchon": 19,
+        "david-lisnard": 18,
+        "raphael-glucksmann": 12,
+        "edouard-philippe": 7,
+        "gabriel-attal": 2,
+        "bruno-retailleau": 3,
+        "eric-zemmour": 2,
+        "dominique-de-villepin": 2,
+        "nathalie-arthaud": 0,
+        "nicolas-dupont-aignan": 1,
+        "teddy-riner": 1,
+        "fabien-roussel": 1
+      }
+    },
+    {
+      "institut": "YouGov",
+      "pour": [
+        "Le HuffPost"
+      ],
+      "debut": "2026-12-09",
+      "fin": "2026-12-15",
+      "inscrits": 1045,
+      "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "scores": {
+        "marine-le-pen": 32,
+        "jean-luc-melenchon": 13,
+        "david-lisnard": 14,
+        "raphael-glucksmann": 12,
+        "edouard-philippe": 6,
+        "gabriel-attal": 3,
+        "bruno-retailleau": 4,
+        "eric-zemmour": 4,
+        "dominique-de-villepin": 2,
+        "nathalie-arthaud": 1,
+        "nicolas-dupont-aignan": 2,
+        "teddy-riner": 1,
+        "fabien-roussel": 2,
+        "natacha-polony": 1,
+        "marine-tondelier": 2
+      }
+    },
+    {
+      "institut": "Elabe",
+      "pour": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "debut": "2026-12-10",
+      "fin": "2026-12-11",
+      "inscrits": 1420,
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2459",
+      "scores": {
+        "marine-le-pen": 30,
+        "jean-luc-melenchon": 17,
+        "david-lisnard": 14.5,
+        "raphael-glucksmann": 11.5,
+        "edouard-philippe": 6.5,
+        "gabriel-attal": 3,
+        "bruno-retailleau": 2.5,
+        "eric-zemmour": 3,
+        "dominique-de-villepin": 2,
+        "nathalie-arthaud": 1,
+        "nicolas-dupont-aignan": 3,
+        "teddy-riner": 1.5,
+        "fabien-roussel": 1.5,
+        "natacha-polony": 1.5,
+        "marine-tondelier": 1.5
+      }
+    },
+    {
+      "institut": "Odoxa",
+      "pour": [
+        "Public Sénat",
+        "la presse régionale",
+        "Le Nouvel Obs"
+      ],
+      "debut": "2026-12-02",
+      "fin": "2026-12-03",
+      "inscrits": 1202,
+      "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "scores": {
+        "marine-le-pen": 30.5,
+        "jean-luc-melenchon": 19.5,
+        "david-lisnard": 17.5,
+        "raphael-glucksmann": 11.5,
+        "edouard-philippe": 9,
+        "eric-zemmour": 3.5,
+        "nathalie-arthaud": 0.5,
+        "nicolas-dupont-aignan": 2,
+        "teddy-riner": 3,
+        "fabien-roussel": 1,
+        "marine-tondelier": 2
+      }
+    },
+    {
+      "institut": "Ipsos BVA",
+      "pour": [
+        "Le Monde",
+        "Cevipof",
+        "Fondation Jean-Jaurès",
+        "Institut Montaigne"
+      ],
+      "debut": "2026-11-26",
+      "fin": "2026-12-03",
+      "inscrits": 12490,
+      "notice": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+      "scores": {
+        "marine-le-pen": 29.5,
+        "jean-luc-melenchon": 17.5,
+        "david-lisnard": 13.5,
+        "raphael-glucksmann": 11,
+        "edouard-philippe": 7.5,
+        "gabriel-attal": 3,
+        "bruno-retailleau": 3,
+        "eric-zemmour": 3,
+        "dominique-de-villepin": 2.5,
+        "nathalie-arthaud": 0.5,
+        "nicolas-dupont-aignan": 2,
+        "teddy-riner": 1.5,
+        "fabien-roussel": 2,
+        "natacha-polony": 1,
+        "marine-tondelier": 2.5
+      }
+    }
+  ],
+  "jeu": [
+    {
+      "id": "age",
+      "sujet": "retraites",
+      "choix": [
+        "tot",
+        "choix",
+        "tard"
+      ],
+      "positions": {
+        "nathalie-arthaud": {
+          "choix": "tot"
+        },
+        "nicolas-dupont-aignan": {
+          "choix": "tot"
+        },
+        "raphael-glucksmann": {
+          "choix": "tot"
+        },
+        "marine-le-pen": {
+          "choix": "tot"
+        },
+        "jean-luc-melenchon": {
+          "choix": "tot"
+        },
+        "fabien-roussel": {
+          "choix": "tot"
+        },
+        "gabriel-attal": {
+          "choix": "choix"
+        },
+        "david-lisnard": {
+          "choix": "choix"
+        },
+        "dominique-de-villepin": {
+          "choix": "choix"
+        },
+        "edouard-philippe": {
+          "choix": "tard"
+        },
+        "bruno-retailleau": {
+          "choix": "tard"
+        },
+        "eric-zemmour": {
+          "choix": "tard"
+        }
+      }
+    },
+    {
+      "id": "financement",
+      "sujet": "retraites",
+      "choix": [
+        "repartition",
+        "mixte",
+        "capital"
+      ],
+      "positions": {
+        "nathalie-arthaud": {
+          "choix": "repartition"
+        },
+        "raphael-glucksmann": {
+          "choix": "repartition"
+        },
+        "jean-luc-melenchon": {
+          "choix": "repartition"
+        },
+        "fabien-roussel": {
+          "choix": "repartition",
+          "sources": [
+            [
+              "TF1 Info, 17 nov. 2026",
+              "https://www.tf1info.fr/politique/elections/presidentielle/video-retraite-par-capitalisation-elle-doit-etre-un-complement-jamais-la-source-de-revenus-garantis-juge-fabien-roussel-sur-lci-2476365.html"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/fabien-roussel"
+            ]
+          ]
+        },
+        "gabriel-attal": {
+          "choix": "mixte"
+        },
+        "nicolas-dupont-aignan": {
+          "choix": "mixte"
+        },
+        "marine-le-pen": {
+          "choix": "mixte"
+        },
+        "david-lisnard": {
+          "choix": "mixte"
+        },
+        "edouard-philippe": {
+          "choix": "mixte"
+        },
+        "bruno-retailleau": {
+          "choix": "mixte"
+        },
+        "dominique-de-villepin": {
+          "choix": "mixte"
+        },
+        "eric-zemmour": {
+          "choix": "capital"
+        }
+      }
+    },
+    {
+      "id": "salaires",
+      "sujet": "argent",
+      "choix": [
+        "smic",
+        "net",
+        "tva"
+      ],
+      "positions": {
+        "nathalie-arthaud": {
+          "choix": "smic"
+        },
+        "nicolas-dupont-aignan": {
+          "choix": "smic"
+        },
+        "raphael-glucksmann": {
+          "choix": "smic"
+        },
+        "jean-luc-melenchon": {
+          "choix": "smic"
+        },
+        "fabien-roussel": {
+          "choix": "smic"
+        },
+        "gabriel-attal": {
+          "choix": "net"
+        },
+        "david-lisnard": {
+          "choix": "net"
+        },
+        "edouard-philippe": {
+          "choix": "net"
+        },
+        "natacha-polony": {
+          "choix": "net"
+        },
+        "bruno-retailleau": {
+          "choix": "net"
+        },
+        "teddy-riner": {
+          "choix": "net"
+        },
+        "dominique-de-villepin": {
+          "choix": "net"
+        },
+        "eric-zemmour": {
+          "choix": "net"
+        },
+        "marine-le-pen": {
+          "choix": "tva"
+        }
+      }
+    },
+    {
+      "id": "fortune",
+      "sujet": "argent",
+      "choix": [
+        "oui",
+        "financiere",
+        "non"
+      ],
+      "positions": {
+        "nathalie-arthaud": {
+          "choix": "oui",
+          "sources": [
+            [
+              "Éditorial de Lutte ouvrière, sept. 2025",
+              "https://www.lutte-ouvriere.org/portail/editoriaux/faisons-entendre-colere-defendons-interets-travailleurs-186993.html"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+            ]
+          ]
+        },
+        "raphael-glucksmann": {
+          "choix": "oui"
+        },
+        "jean-luc-melenchon": {
+          "choix": "oui"
+        },
+        "natacha-polony": {
+          "choix": "oui"
+        },
+        "fabien-roussel": {
+          "choix": "oui"
+        },
+        "dominique-de-villepin": {
+          "choix": "oui"
+        },
+        "marine-le-pen": {
+          "choix": "financiere"
+        },
+        "gabriel-attal": {
+          "choix": "non",
+          "sources": [
+            [
+              "Vote à l’Assemblée nationale, 2025",
+              "https://www.assemblee-nationale.fr/dyn/17/scrutins/853"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/gabriel-attal"
+            ]
+          ]
+        },
+        "david-lisnard": {
+          "choix": "non",
+          "sources": [
+            [
+              "Nouvelle Énergie, sept. 2025",
+              "https://www.unenouvelleenergie.fr/taxe-zucman-ou-les-habits-neufs-du-vieux-collectivisme/"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/david-lisnard"
+            ]
+          ]
+        },
+        "edouard-philippe": {
+          "choix": "non",
+          "sources": [
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/edouard-philippe"
+            ]
+          ]
+        },
+        "bruno-retailleau": {
+          "choix": "non",
+          "sources": [
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/bruno-retailleau"
+            ]
+          ]
+        },
+        "eric-zemmour": {
+          "choix": "non"
+        }
+      }
+    },
+    {
+      "id": "heritage",
+      "sujet": "heritage",
+      "choix": [
+        "plus",
+        "moins",
+        "supprimer"
+      ],
+      "positions": {
+        "raphael-glucksmann": {
+          "choix": "plus"
+        },
+        "jean-luc-melenchon": {
+          "choix": "plus"
+        },
+        "natacha-polony": {
+          "choix": "plus"
+        },
+        "fabien-roussel": {
+          "choix": "plus"
+        },
+        "dominique-de-villepin": {
+          "choix": "plus"
+        },
+        "gabriel-attal": {
+          "choix": "moins"
+        },
+        "nicolas-dupont-aignan": {
+          "choix": "moins"
+        },
+        "marine-le-pen": {
+          "choix": "moins"
+        },
+        "edouard-philippe": {
+          "choix": "moins"
+        },
+        "bruno-retailleau": {
+          "choix": "moins"
+        },
+        "david-lisnard": {
+          "choix": "supprimer"
+        },
+        "eric-zemmour": {
+          "choix": "supprimer"
+        }
+      }
+    },
+    {
+      "id": "immigration",
+      "sujet": "immigration",
+      "choix": [
+        "ouvrir",
+        "cadrer",
+        "reduire"
+      ],
+      "positions": {
+        "nathalie-arthaud": {
+          "choix": "ouvrir"
+        },
+        "raphael-glucksmann": {
+          "choix": "ouvrir"
+        },
+        "jean-luc-melenchon": {
+          "choix": "ouvrir"
+        },
+        "fabien-roussel": {
+          "choix": "ouvrir"
+        },
+        "gabriel-attal": {
+          "choix": "cadrer"
+        },
+        "natacha-polony": {
+          "choix": "cadrer"
+        },
+        "dominique-de-villepin": {
+          "choix": "cadrer",
+          "sources": [
+            [
+              "BFMTV, 30 août 2026",
+              "https://www.bfmtv.com/politique/pas-une-formule-magique-dominique-de-villepin-repond-a-jordan-bardella-sur-sa-proposition-de-referendum-sur-l-immigration_AV-202608300216.html"
+            ],
+            [
+              "La France humaniste, chapitre 6",
+              "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/dominique-de-villepin"
+            ]
+          ]
+        },
+        "nicolas-dupont-aignan": {
+          "choix": "reduire"
+        },
+        "marine-le-pen": {
+          "choix": "reduire"
+        },
+        "david-lisnard": {
+          "choix": "reduire"
+        },
+        "edouard-philippe": {
+          "choix": "reduire"
+        },
+        "bruno-retailleau": {
+          "choix": "reduire"
+        },
+        "eric-zemmour": {
+          "choix": "reduire"
+        }
+      }
+    },
+    {
+      "id": "sol",
+      "sujet": "immigration",
+      "choix": [
+        "garder",
+        "conditions",
+        "supprimer"
+      ],
+      "positions": {
+        "nathalie-arthaud": {
+          "choix": "garder",
+          "sources": [
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+            ]
+          ]
+        },
+        "gabriel-attal": {
+          "choix": "garder",
+          "sources": [
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/gabriel-attal"
+            ]
+          ]
+        },
+        "jean-luc-melenchon": {
+          "choix": "garder",
+          "sources": [
+            [
+              "L’Avenir en commun",
+              "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/jean-luc-melenchon"
+            ]
+          ]
+        },
+        "fabien-roussel": {
+          "choix": "garder",
+          "sources": [
+            [
+              "L’Humanité, janv. 2024",
+              "https://www.humanite.fr/politique/fabien-roussel/fabien-roussel-que-toute-la-nation-republicaine-se-leve"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/fabien-roussel"
+            ]
+          ]
+        },
+        "dominique-de-villepin": {
+          "choix": "garder",
+          "sources": [
+            [
+              "La France humaniste, chapitre 6",
+              "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/dominique-de-villepin"
+            ]
+          ]
+        },
+        "david-lisnard": {
+          "choix": "conditions"
+        },
+        "edouard-philippe": {
+          "choix": "conditions"
+        },
+        "nicolas-dupont-aignan": {
+          "choix": "supprimer"
+        },
+        "marine-le-pen": {
+          "choix": "supprimer"
+        },
+        "bruno-retailleau": {
+          "choix": "supprimer"
+        },
+        "eric-zemmour": {
+          "choix": "supprimer",
+          "sources": [
+            [
+              "Franceinfo, févr. 2024",
+              "https://www.franceinfo.fr/france/mayotte/fin-du-droit-du-sol-a-mayotte-il-faut-le-supprimer-dans-toute-la-france-estime-eric-zemmour-president-de-reconquete_6360988.html"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/eric-zemmour"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "delinquance",
+      "sujet": "securite",
+      "choix": [
+        "peines",
+        "terrain",
+        "cadre"
+      ],
+      "positions": {
+        "nicolas-dupont-aignan": {
+          "choix": "peines"
+        },
+        "marine-le-pen": {
+          "choix": "peines"
+        },
+        "david-lisnard": {
+          "choix": "peines"
+        },
+        "edouard-philippe": {
+          "choix": "peines"
+        },
+        "natacha-polony": {
+          "choix": "peines"
+        },
+        "bruno-retailleau": {
+          "choix": "peines"
+        },
+        "teddy-riner": {
+          "choix": "peines"
+        },
+        "eric-zemmour": {
+          "choix": "peines"
+        },
+        "gabriel-attal": {
+          "choix": "terrain"
+        },
+        "raphael-glucksmann": {
+          "choix": "terrain"
+        },
+        "fabien-roussel": {
+          "choix": "terrain"
+        },
+        "dominique-de-villepin": {
+          "choix": "terrain"
+        },
+        "jean-luc-melenchon": {
+          "choix": "cadre"
+        }
+      }
+    },
+    {
+      "id": "nucleaire",
+      "sujet": "climat",
+      "choix": [
+        "oui",
+        "non"
+      ],
+      "positions": {
+        "gabriel-attal": {
+          "choix": "oui"
+        },
+        "nicolas-dupont-aignan": {
+          "choix": "oui",
+          "sources": [
+            [
+              "Livret économie, nov. 2026",
+              "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan"
+            ]
+          ]
+        },
+        "raphael-glucksmann": {
+          "choix": "oui",
+          "sources": [
+            [
+              "Reporterre, 10 nov. 2026",
+              "https://reporterre.net/Raphaël-Glucksmann-et-Yannick-Jadot-s-allient-sur-le-dos-de-la-lutte-antinucleaire"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/raphael-glucksmann"
+            ]
+          ]
+        },
+        "marine-le-pen": {
+          "choix": "oui"
+        },
+        "david-lisnard": {
+          "choix": "oui"
+        },
+        "edouard-philippe": {
+          "choix": "oui"
+        },
+        "natacha-polony": {
+          "choix": "oui"
+        },
+        "bruno-retailleau": {
+          "choix": "oui"
+        },
+        "fabien-roussel": {
+          "choix": "oui"
+        },
+        "dominique-de-villepin": {
+          "choix": "oui"
+        },
+        "eric-zemmour": {
+          "choix": "oui"
+        },
+        "jean-luc-melenchon": {
+          "choix": "non"
+        }
+      }
+    },
+    {
+      "id": "carburants",
+      "sujet": "climat",
+      "choix": [
+        "taxes",
+        "plafond",
+        "cible"
+      ],
+      "positions": {
+        "nicolas-dupont-aignan": {
+          "choix": "taxes",
+          "sources": [
+            [
+              "Debout la France",
+              "https://www.debout-la-france.fr/projet/economie-travail/"
+            ]
+          ]
+        },
+        "marine-le-pen": {
+          "choix": "taxes",
+          "sources": [
+            [
+              "marinelepen.com, 6 oct. 2026",
+              "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+            ]
+          ]
+        },
+        "natacha-polony": {
+          "choix": "taxes",
+          "sources": [
+            [
+              "npolony.fr, 23 sept. 2026",
+              "https://www.npolony.fr/projet/carburants"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/natacha-polony"
+            ]
+          ]
+        },
+        "eric-zemmour": {
+          "choix": "taxes",
+          "sources": [
+            [
+              "ericzemmour.fr",
+              "https://www.ericzemmour.fr/priorites"
+            ]
+          ]
+        },
+        "jean-luc-melenchon": {
+          "choix": "plafond",
+          "sources": [
+            [
+              "L’Avenir en commun",
+              "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+            ]
+          ]
+        },
+        "fabien-roussel": {
+          "choix": "plafond",
+          "sources": [
+            [
+              "fabienroussel2027.fr",
+              "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+            ]
+          ]
+        },
+        "dominique-de-villepin": {
+          "choix": "plafond"
+        },
+        "gabriel-attal": {
+          "choix": "cible",
+          "sources": [
+            [
+              "attalpresident.fr, juin 2026",
+              "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/gabriel-attal"
+            ]
+          ]
+        },
+        "raphael-glucksmann": {
+          "choix": "cible",
+          "sources": [
+            [
+              "LCP, 1er oct. 2026",
+              "https://lcp.fr/actualites/mobilisation-lyceenne-budget-situation-internationale-ce-qu-il-faut-retenir-du-deuxieme"
+            ],
+            [
+              "glucks2027.fr, nov. 2026",
+              "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/raphael-glucksmann"
+            ]
+          ]
+        },
+        "edouard-philippe": {
+          "choix": "cible",
+          "sources": [
+            [
+              "La Dépêche, 6 mai 2026",
+              "https://www.ladepeche.fr/2026/05/06/presidentielle-2027-pour-preserver-notre-modele-social-il-faudra-probablement-travailler-plus-annonce-edouard-philippe-13356558.php"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/edouard-philippe"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "medecins",
+      "sujet": "sante",
+      "choix": [
+        "regles",
+        "liberte"
+      ],
+      "positions": {
+        "nathalie-arthaud": {
+          "choix": "regles",
+          "sources": [
+            [
+              "L’Écho du Berry, avril 2022",
+              "https://www.echoduberry.fr/actualite-7581-presidentielle-2022-nathalie-arthaud-repond-a-l-echo-du-berry"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+            ]
+          ]
+        },
+        "jean-luc-melenchon": {
+          "choix": "regles"
+        },
+        "edouard-philippe": {
+          "choix": "regles"
+        },
+        "natacha-polony": {
+          "choix": "regles"
+        },
+        "fabien-roussel": {
+          "choix": "regles",
+          "sources": [
+            [
+              "Programme du PCF, 2022",
+              "https://www.pcf.fr/objectif_2"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/fabien-roussel"
+            ]
+          ]
+        },
+        "gabriel-attal": {
+          "choix": "liberte",
+          "sources": [
+            [
+              "attalpresident.fr, oct. 2026",
+              "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/gabriel-attal"
+            ]
+          ]
+        },
+        "marine-le-pen": {
+          "choix": "liberte",
+          "sources": [
+            [
+              "Mesures recensées par votons-2027.fr",
+              "https://votons-2027.fr/candidats/le-pen/programme"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/marine-le-pen"
+            ]
+          ]
+        },
+        "david-lisnard": {
+          "choix": "liberte"
+        },
+        "bruno-retailleau": {
+          "choix": "liberte"
+        }
+      }
+    },
+    {
+      "id": "parcoursup",
+      "sujet": "ecole",
+      "choix": [
+        "supprimer",
+        "ameliorer"
+      ],
+      "positions": {
+        "nicolas-dupont-aignan": {
+          "choix": "supprimer",
+          "sources": [
+            [
+              "CNews, 11 oct. 2026",
+              "https://www.cnews.fr/france/2026-10-11/il-faut-supprimer-parcoursup-martele-nicolas-dupont-aignan-1933114"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan"
+            ]
+          ]
+        },
+        "raphael-glucksmann": {
+          "choix": "supprimer"
+        },
+        "marine-le-pen": {
+          "choix": "supprimer"
+        },
+        "david-lisnard": {
+          "choix": "supprimer",
+          "sources": [
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/david-lisnard"
+            ]
+          ]
+        },
+        "jean-luc-melenchon": {
+          "choix": "supprimer"
+        },
+        "fabien-roussel": {
+          "choix": "supprimer"
+        },
+        "gabriel-attal": {
+          "choix": "ameliorer",
+          "sources": [
+            [
+              "attalpresident.fr, oct. 2026",
+              "https://attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/gabriel-attal"
+            ]
+          ]
+        },
+        "edouard-philippe": {
+          "choix": "ameliorer",
+          "sources": [
+            [
+              "edouardphilippe.fr, oct. 2026",
+              "https://www.edouardphilippe.fr/questions-reponses/ecoles"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/edouard-philippe"
+            ]
+          ]
+        },
+        "natacha-polony": {
+          "choix": "ameliorer",
+          "sources": [
+            [
+              "BFMTV, 21 oct. 2026",
+              "https://www.bfmtv.com/politique/elections/presidentielle/video-parcoursup-je-ne-suis-pas-pour-supprimer-mais-reformer-explique-natacha-polony-candidate-nous-sommes-la-france-a-l-election-presidentielle_VN-202610210956.html"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/natacha-polony"
+            ]
+          ]
+        },
+        "bruno-retailleau": {
+          "choix": "ameliorer",
+          "sources": [
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/bruno-retailleau"
+            ]
+          ]
+        },
+        "dominique-de-villepin": {
+          "choix": "ameliorer",
+          "sources": [
+            [
+              "La Semaine des Pyrénées, 10 déc. 2026",
+              "https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/dominique-de-villepin"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "ukraine",
+      "sujet": "europe",
+      "choix": [
+        "aider",
+        "argent",
+        "arreter"
+      ],
+      "positions": {
+        "gabriel-attal": {
+          "choix": "aider",
+          "sources": [
+            [
+              "Public Sénat, 16 nov. 2026",
+              "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+            ]
+          ]
+        },
+        "raphael-glucksmann": {
+          "choix": "aider"
+        },
+        "david-lisnard": {
+          "choix": "aider"
+        },
+        "jean-luc-melenchon": {
+          "choix": "aider",
+          "sources": [
+            [
+              "Public Sénat, 16 nov. 2026",
+              "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+            ]
+          ]
+        },
+        "edouard-philippe": {
+          "choix": "aider"
+        },
+        "natacha-polony": {
+          "choix": "aider"
+        },
+        "bruno-retailleau": {
+          "choix": "aider"
+        },
+        "dominique-de-villepin": {
+          "choix": "aider",
+          "sources": [
+            [
+              "Assemblée nationale, 9 avril 2025",
+              "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_afetr/l17cion_afetr2425051_compte-rendu.pdf"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/dominique-de-villepin"
+            ]
+          ]
+        },
+        "marine-le-pen": {
+          "choix": "argent",
+          "sources": [
+            [
+              "Public Sénat, 16 nov. 2026",
+              "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+            ]
+          ]
+        },
+        "nathalie-arthaud": {
+          "choix": "arreter"
+        },
+        "nicolas-dupont-aignan": {
+          "choix": "arreter",
+          "sources": [
+            [
+              "Public Sénat, 16 nov. 2026",
+              "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+            ]
+          ]
+        },
+        "eric-zemmour": {
+          "choix": "arreter",
+          "sources": [
+            [
+              "Public Sénat, 16 nov. 2026",
+              "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "ue",
+      "sujet": "europe",
+      "choix": [
+        "plus",
+        "autrement",
+        "sortir"
+      ],
+      "positions": {
+        "gabriel-attal": {
+          "choix": "plus"
+        },
+        "raphael-glucksmann": {
+          "choix": "plus"
+        },
+        "dominique-de-villepin": {
+          "choix": "plus"
+        },
+        "marine-le-pen": {
+          "choix": "autrement"
+        },
+        "jean-luc-melenchon": {
+          "choix": "autrement"
+        },
+        "natacha-polony": {
+          "choix": "autrement"
+        },
+        "bruno-retailleau": {
+          "choix": "autrement",
+          "sources": [
+            [
+              "Politico, 13 oct. 2026",
+              "https://www.politico.eu/article/il-faut-absolument-reduire-la-contribution-francaise-au-budget-de-lue-selon-bruno-retailleau/"
+            ],
+            [
+              "avecretailleau.fr",
+              "https://www.avecretailleau.fr/projet/"
+            ],
+            [
+              "Swipe Your President",
+              "https://swipeyourpresident.com/candidats/bruno-retailleau"
+            ]
+          ]
+        },
+        "eric-zemmour": {
+          "choix": "autrement"
+        },
+        "nicolas-dupont-aignan": {
+          "choix": "sortir"
+        }
+      }
+    }
+  ],
+  "carte": {
+    "institut": "YouGov",
+    "debut": "2026-12-09",
+    "fin": "2026-12-15",
+    "zones": {
+      "no": {
+        "x": 178,
+        "y": 190,
+        "base": 165
+      },
+      "ne": {
+        "x": 450,
+        "y": 165,
+        "base": 191
+      },
+      "idf": {
+        "x": 312,
+        "y": 144,
+        "base": 128
+      },
+      "se": {
+        "x": 430,
+        "y": 360,
+        "base": 213
+      },
+      "so": {
+        "x": 240,
+        "y": 390,
+        "base": 89
+      }
+    },
+    "scores": {
+      "marine-le-pen": {
+        "france": 32,
+        "no": 33,
+        "ne": 40,
+        "idf": 23,
+        "se": 35,
+        "so": 23
+      },
+      "jean-luc-melenchon": {
+        "france": 13,
+        "no": 12,
+        "ne": 11,
+        "idf": 20,
+        "se": 13,
+        "so": 11
+      },
+      "david-lisnard": {
+        "france": 14,
+        "no": 12,
+        "ne": 13,
+        "idf": 11,
+        "se": 17,
+        "so": 20
+      },
+      "raphael-glucksmann": {
+        "france": 12,
+        "no": 14,
+        "ne": 13,
+        "idf": 13,
+        "se": 7,
+        "so": 14
+      },
+      "edouard-philippe": {
+        "france": 6,
+        "no": 7,
+        "ne": 6,
+        "idf": 3,
+        "se": 6,
+        "so": 5
+      },
+      "gabriel-attal": {
+        "france": 3,
+        "no": 3,
+        "ne": 2,
+        "idf": 8,
+        "se": 4,
+        "so": 1
+      },
+      "bruno-retailleau": {
+        "france": 4,
+        "no": 8,
+        "ne": 1,
+        "idf": 6,
+        "se": 3,
+        "so": 1
+      },
+      "eric-zemmour": {
+        "france": 4,
+        "no": 3,
+        "ne": 4,
+        "idf": 4,
+        "se": 4,
+        "so": 6
+      },
+      "dominique-de-villepin": {
+        "france": 2,
+        "no": 2,
+        "ne": 2,
+        "idf": 3,
+        "se": 1,
+        "so": 7
+      },
+      "nathalie-arthaud": {
+        "france": 1,
+        "no": 1,
+        "ne": 2,
+        "idf": 2,
+        "se": 0,
+        "so": 1
+      },
+      "nicolas-dupont-aignan": {
+        "france": 2,
+        "no": 1,
+        "ne": 2,
+        "idf": 2,
+        "se": 3,
+        "so": 1
+      },
+      "teddy-riner": {
+        "france": 1,
+        "no": 1,
+        "ne": 1,
+        "idf": 0,
+        "se": 1,
+        "so": 3
+      },
+      "fabien-roussel": {
+        "france": 2,
+        "no": 2,
+        "ne": 2,
+        "idf": 2,
+        "se": 2,
+        "so": 2
+      },
+      "natacha-polony": {
+        "france": 1,
+        "no": 1,
+        "ne": 2,
+        "idf": 0,
+        "se": 1,
+        "so": 1
+      }
+    },
+    "liens": [
+      [
+        "YouGov pour Le HuffPost, résultats détaillés",
+        "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+      ],
+      [
+        "notice officielle",
+        "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
+      ]
+    ],
+    "projection": [
+      "Repère 2027",
+      "https://repere2027.fr/carte/"
+    ],
+    "fond": [
+      "svg-maps",
+      "https://www.npmjs.com/package/@svg-maps/france.departments"
+    ],
+    "contour": "M570 536L571 541L576 543L578 546L572 551L573 555L578 553L581 555L575 564L585 567L581 569L580 574L598 584L600 575L604 572L606 552L612 543L611 518L607 511L609 504L608 494L603 493L602 511L594 508L590 513L581 515L580 518L577 517L574 526L570 528L576 534ZM18 164L17 177L32 173L30 177L36 176L33 180L27 179L27 176L23 180L26 182L26 187L29 183L36 185L37 192L32 191L19 195L32 200L34 210L41 210L43 206L50 206L51 204L55 210L61 210L68 212L72 216L79 217L84 222L85 230L87 230L86 224L91 224L98 229L112 228L113 233L109 236L111 238L110 241L120 244L125 243L125 248L122 251L130 253L133 257L127 265L123 258L119 257L120 259L124 261L126 270L138 282L140 289L161 301L165 303L166 300L169 300L164 309L168 311L171 318L169 319L170 327L167 327L168 331L164 331L166 326L164 320L157 316L158 322L163 326L164 337L173 342L184 354L190 375L187 373L182 358L171 348L171 344L167 350L163 399L167 392L173 399L166 398L155 456L148 470L141 472L143 476L148 476L148 479L151 476L158 478L158 482L154 488L155 490L159 491L161 487L161 489L168 492L176 496L184 495L192 505L194 503L199 504L202 502L215 511L223 508L227 511L230 509L243 510L243 502L245 501L260 505L264 509L271 509L275 515L279 512L287 515L289 517L287 521L295 524L299 529L309 525L318 530L326 530L326 527L333 523L347 525L346 520L342 519L341 512L341 496L346 486L354 477L361 477L367 471L382 461L386 462L387 466L391 467L404 467L406 473L417 474L417 471L420 468L425 475L436 473L438 481L451 483L457 490L464 487L471 491L473 486L480 488L481 485L491 483L493 478L489 477L495 470L501 469L505 462L512 462L512 456L520 455L528 448L527 443L535 434L534 426L521 429L506 422L501 415L504 411L500 406L505 396L509 396L507 388L496 384L495 377L492 377L491 372L496 369L501 370L506 365L509 365L514 354L506 348L506 340L499 336L498 329L503 328L508 323L503 315L501 316L502 311L498 310L500 302L497 298L498 293L486 292L475 297L474 300L477 305L470 310L464 310L463 307L470 304L471 297L467 294L471 287L469 284L483 272L483 263L494 256L494 254L508 238L507 236L501 237L506 231L505 229L514 229L513 232L516 233L522 232L530 223L527 216L532 199L530 190L537 177L541 158L551 147L557 137L545 131L533 132L524 123L518 128L510 125L508 127L507 123L503 121L499 122L499 125L495 125L487 108L482 105L472 103L468 106L464 106L463 104L454 99L442 103L440 97L436 95L434 91L430 91L423 84L417 84L418 77L414 73L419 62L416 60L410 65L410 71L400 75L390 74L387 70L391 67L387 62L390 54L382 48L377 50L371 49L369 51L365 39L361 40L359 37L355 39L352 37L351 26L346 20L338 23L336 26L331 24L328 19L323 16L325 10L321 0L289 9L281 15L280 45L282 47L279 54L285 59L278 58L275 64L261 75L240 80L223 90L218 103L226 108L215 114L206 117L176 110L168 113L161 101L164 96L163 91L154 91L148 94L134 89L138 95L137 101L140 111L148 122L151 139L148 145L150 151L157 158L139 159L139 154L135 154L125 161L122 157L119 159L119 155L112 157L103 166L93 150L90 149L90 146L87 143L82 145L81 143L74 148L70 145L67 147L66 156L57 153L52 156L50 152L40 157L35 155L27 158Z"
+  }
+}

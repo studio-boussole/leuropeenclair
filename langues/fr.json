@@ -1,0 +1,417 @@
+{
+  "locale": "fr-FR",
+  "eurostat": "fr",
+  "textes": {
+    "titre": "L’Europe en clair",
+    "intro": "Le comparateur des pays européens : leurs chiffres côte à côte. Pour tout savoir sur un seul pays, touche son drapeau en haut.",
+    "dernier": "Il faut garder au moins un pays.",
+    "groupe": "Pays à comparer",
+    "langue": "Langue",
+    "derniers": "Les derniers chiffres",
+    "evolution": "L’évolution depuis 2016",
+    "indicateur": "Indicateur",
+    "tableau": "Voir les chiffres en tableau",
+    "chargement": "Chargement des chiffres…",
+    "erreur": "Les chiffres n’ont pas pu être chargés. Recharge la page.",
+    "pied": "Source des chiffres : Eurostat. Récupérés le {date}. « Provisoire » veut dire qu’Eurostat peut encore corriger le chiffre.",
+    "avecUnite": "{nom}, en {unite}",
+    "courbe": "Courbe : {nom}, depuis 2016",
+    "date": "Date",
+    "aucun": "Aucun chiffre pour ce choix.",
+    "echelle": "L’échelle ne part pas de zéro.",
+    "absent": "{pays} : {raison}.",
+    "pasDeChiffre": "pas de chiffre chez Eurostat",
+    "methode": "Méthode et pays sans minimum",
+    "comparateur": "Comparateur",
+    "navigation": "Pages du site",
+    "themes": "Thèmes",
+    "ficheChiffres": "Ses chiffres",
+    "gouvernement": "Qui gouverne",
+    "retraite": "La retraite",
+    "verifie": "Vérifié le {date}.",
+    "sources": "Sources :",
+    "remarque": "{remarque} pour {pays}",
+    "exemple": "Exemple",
+    "exemplesNote": "Les exemples sont simplifiés, avec les taux connus au 1er janvier 2027 et des montants bruts, avant impôts. Pour l’Italie, les taux de cotisation sont ceux de 2026 : la circulaire de 2027 n’a pas été trouvée.",
+    "duAu": "Du {debut} au {fin}.",
+    "lois": "Grandes lois et décisions",
+    "historiqueNote": "Pour chaque gouvernement, le site retient cinq à sept textes adoptés pendant son mandat, dans des domaines variés. Ce choix n’est pas complet. Certains textes ont été préparés plus tôt ou proposés par le Parlement. Chaque phrase dit ce que le texte prévoyait à son adoption : il a pu changer depuis.",
+    "politique": "Politique et retraite",
+    "ficheConsigne": "Touche une ligne pour l’ouvrir ou la fermer.",
+    "toutOuvrir": "Tout ouvrir",
+    "toutFermer": "Tout fermer",
+    "ilYA": "Qui gouvernait il y a {n} ans",
+    "chefEtDate": "{chef} ({date})",
+    "calculSite": "Calcul du site avec la population au 1er janvier :",
+    "mentions": "Mentions légales"
+  },
+  "semestres": [
+    "1er semestre",
+    "2e semestre"
+  ],
+  "trimestres": [
+    "1er trimestre",
+    "2e trimestre",
+    "3e trimestre",
+    "4e trimestre"
+  ],
+  "absences": {
+    "smic": {
+      "IT": "pas de minimum national, mais des accords par branche"
+    }
+  },
+  "indicateurs": {
+    "chomage": {
+      "nom": "Taux de chômage",
+      "unite": "%",
+      "aide": "Part des actifs sans emploi qui en cherchent un, corrigée des variations saisonnières.",
+      "exemple": "Sur 1 000 personnes qui travaillent ou cherchent un emploi, {a} sont au chômage."
+    },
+    "smic": {
+      "nom": "Salaire minimum brut",
+      "unite": "€ par mois",
+      "aide": "Montant mensuel ramené à 12 mois, même là où il est versé en 14 fois.",
+      "exemple": "{v} € × 12 mois = {a} € bruts par an."
+    },
+    "pibtotal": {
+      "nom": "PIB",
+      "unite": "milliards d’€",
+      "aide": "Valeur de tout ce que le pays produit en un an, aux prix de l’année. D’une année à l’autre, une partie de la hausse vient de l’inflation.",
+      "exemple": "{v} milliards d’€ ÷ 365 jours = {a} milliards d’€ produits par jour en moyenne."
+    },
+    "pib": {
+      "nom": "PIB par habitant (moyenne de l’UE = 100)",
+      "unite": "",
+      "aide": "Indice où 100 est la moyenne de l’Union européenne, corrigé des différences de prix.",
+      "exemple": "Quand l’habitant moyen de l’UE produit 100 €, celui du pays produit {v} €, à prix comparables."
+    },
+    "inflation": {
+      "nom": "Inflation sur un an",
+      "unite": "%",
+      "aide": "Hausse des prix à la consommation par rapport au même mois un an plus tôt.",
+      "exemple": "Un panier de courses à 100 € un an plus tôt coûte maintenant {a} €."
+    },
+    "dette": {
+      "nom": "Dette publique",
+      "unite": "% du PIB",
+      "aide": "Ce que doivent l’État, les collectivités et la sécurité sociale.",
+      "exemple": "Pour 100 € produits dans le pays en un an, la dette est de {a} €."
+    },
+    "montantdette": {
+      "nom": "Montant de la dette publique",
+      "unite": "milliards d’€",
+      "aide": "La même dette, en euros. Pour comparer des pays de tailles différentes, le % du PIB et le montant par habitant sont plus parlants.",
+      "exemple": "{v} milliards d’€ s’écrivent {a} €."
+    },
+    "dettehabitant": {
+      "nom": "Dette publique par habitant",
+      "unite": "€",
+      "aide": "Dette publique divisée par la population. C’est une moyenne, pas une somme que chaque habitant doit rembourser.",
+      "exemple": "{n} millions d’€ ÷ {h} habitants = {v} €."
+    },
+    "pauvrete": {
+      "nom": "Risque de pauvreté",
+      "unite": "%",
+      "aide": "Part des habitants sous 60 % du revenu médian de leur propre pays.",
+      "exemple": "Si le revenu médian est de 2 000 € par mois, le seuil est de 2 000 × 60 % = 1 200 €. Sur 1 000 habitants, {a} sont sous le seuil de leur pays."
+    },
+    "habitants": {
+      "nom": "Nombre d’habitants",
+      "unite": "millions",
+      "aide": "Toutes les personnes qui vivent dans le pays au 1er janvier, quelle que soit leur nationalité.",
+      "exemple": "{v} millions d’habitants ÷ 80 000 places = de quoi remplir {a} grands stades."
+    },
+    "age": {
+      "nom": "Âge médian",
+      "unite": "ans",
+      "aide": "La moitié de la population est plus jeune, l’autre moitié plus âgée.",
+      "exemple": "Sur 100 habitants, 50 ont moins de {v} ans et 50 ont plus."
+    },
+    "vie": {
+      "nom": "Espérance de vie à la naissance",
+      "unite": "ans",
+      "aide": "Durée de vie moyenne si les conditions de mortalité de l’année ne changeaient plus.",
+      "exemple": "Un bébé né en {annee} vivrait en moyenne jusqu’en {a}."
+    },
+    "femmes": {
+      "nom": "Part des femmes",
+      "unite": "% de la population",
+      "aide": "Calcul du site : nombre de femmes divisé par la population totale au 1er janvier.",
+      "exemple": "Sur 1 000 habitants, il y a {a} femmes et {b} hommes."
+    },
+    "jeunes": {
+      "nom": "Chômage des moins de 25 ans",
+      "unite": "%",
+      "aide": "Part des jeunes actifs sans emploi. Les étudiants qui ne cherchent pas de travail ne comptent pas.",
+      "exemple": "Sur 1 000 jeunes qui travaillent ou cherchent un emploi, {a} sont au chômage."
+    },
+    "emploi": {
+      "nom": "Taux d’emploi des 20-64 ans",
+      "unite": "%",
+      "aide": "Part des habitants de 20 à 64 ans qui ont un emploi.",
+      "exemple": "Sur 1 000 habitants de 20 à 64 ans, {a} ont un emploi."
+    },
+    "vieactive": {
+      "nom": "Durée de vie active",
+      "unite": "ans",
+      "aide": "Nombre d’années qu’une personne de 15 ans devrait passer sur le marché du travail.",
+      "exemple": "Une personne qui commence à 20 ans et ne s’arrête jamais atteint cette durée à {a} ans."
+    },
+    "ecart": {
+      "nom": "Écart de salaire femmes-hommes",
+      "unite": "%",
+      "aide": "Écart brut de salaire horaire, sans tenir compte du métier. Hors administration publique.",
+      "exemple": "Quand les hommes gagnent en moyenne 20 € brut de l’heure, les femmes gagnent 20 × (100 % − {v} %) = {a} €."
+    },
+    "seniors": {
+      "nom": "Part des 65 ans et plus",
+      "unite": "% de la population",
+      "aide": "Au 1er janvier.",
+      "exemple": "Sur 1 000 habitants, {a} ont 65 ans ou plus."
+    },
+    "fecondite": {
+      "nom": "Fécondité (enfants par femme)",
+      "unite": "",
+      "aide": "Nombre d’enfants qu’aurait une femme si les taux de l’année ne changeaient plus.",
+      "exemple": "100 femmes auraient {a} enfants au total."
+    },
+    "dependance": {
+      "nom": "Seniors pour 100 personnes en âge de travailler",
+      "unite": "",
+      "aide": "Nombre de personnes de 65 ans et plus pour 100 personnes de 15 à 64 ans.",
+      "exemple": "100 ÷ {v} = {a} personnes de 15 à 64 ans pour une personne de 65 ans ou plus."
+    },
+    "pensions": {
+      "nom": "Dépenses de pensions",
+      "unite": "% du PIB",
+      "aide": "Toutes les pensions : vieillesse, invalidité et réversion.",
+      "exemple": "Pour 100 € produits dans le pays en un an, {a} € servent à payer des pensions."
+    },
+    "retraites": {
+      "nom": "Retraités",
+      "unite": "millions",
+      "aide": "Personnes touchant une pension de vieillesse, y compris celles qui vivent à l’étranger."
+    },
+    "foyer": {
+      "nom": "Âge de départ de chez les parents",
+      "unite": "ans",
+      "aide": "Moyenne estimée par Eurostat."
+    },
+    "gini": {
+      "nom": "Inégalités de revenus (indice de Gini)",
+      "unite": "",
+      "aide": "0 : tout le monde a le même revenu. 100 : une seule personne a tout.",
+      "exemple": "Si le revenu moyen est de 2 000 € par mois, l’écart moyen entre deux habitants pris au hasard est de 2 × {v} % × 2 000 = {a} €."
+    },
+    "renouvelables": {
+      "nom": "Énergies renouvelables",
+      "unite": "% de l’énergie consommée",
+      "aide": "Part dans toute l’énergie consommée, pas seulement l’électricité.",
+      "exemple": "Sur 1 000 kWh d’énergie consommés, {a} viennent de sources renouvelables."
+    },
+    "nes": {
+      "nom": "Habitants nés à l’étranger",
+      "unite": "% de la population",
+      "aide": "Une partie d’entre eux a la nationalité du pays : ce chiffre regarde le lieu de naissance, pas le passeport.",
+      "exemple": "{n} habitants nés à l’étranger ÷ {h} habitants × 100 = {v} %."
+    },
+    "etrangers": {
+      "nom": "Habitants de nationalité étrangère",
+      "unite": "% de la population",
+      "aide": "Habitants qui n’ont pas la nationalité du pays, y compris ceux qui y sont nés.",
+      "exemple": "{n} habitants de nationalité étrangère ÷ {h} habitants × 100 = {v} %."
+    },
+    "arrivees": {
+      "nom": "Arrivées pour 1 000 habitants",
+      "unite": "",
+      "aide": "Personnes venues s’installer dans l’année pour au moins un an, toutes nationalités comprises. Les citoyens du pays qui reviennent comptent aussi.",
+      "exemple": "En {annee}, {n} arrivées ÷ {h} habitants × 1 000 = {v}."
+    },
+    "departs": {
+      "nom": "Départs pour 1 000 habitants",
+      "unite": "",
+      "aide": "Personnes parties dans l’année vivre dans un autre pays pour au moins un an, toutes nationalités comprises.",
+      "exemple": "En {annee}, {n} départs ÷ {h} habitants × 1 000 = {v}."
+    },
+    "solde": {
+      "nom": "Solde migratoire pour 1 000 habitants",
+      "unite": "",
+      "aide": "Arrivées moins départs. Eurostat le déduit de l’évolution de la population, sans les naissances ni les décès : il peut différer un peu des deux chiffres précédents.",
+      "exemple": "Dans une ville de 10 000 habitants, cela donnerait {a} habitants en un an, sans compter les naissances et les décès."
+    },
+    "titres": {
+      "nom": "Premiers titres de séjour pour 1 000 habitants",
+      "unite": "",
+      "aide": "Titres d’au moins 3 mois donnés dans l’année à des citoyens de pays hors UE, par exemple pour le travail, les études ou la famille. La protection temporaire est comptée à part.",
+      "exemple": "En {annee}, {n} premiers titres ÷ {h} habitants × 1 000 = {v}."
+    },
+    "asile": {
+      "nom": "Premières demandes d’asile pour 1 000 habitants",
+      "unite": "",
+      "aide": "Personnes venues de pays hors UE qui demandent l’asile dans ce pays pour la première fois. La protection temporaire, accordée aux personnes qui fuient l’Ukraine, est comptée à part.",
+      "exemple": "En {annee}, {n} premières demandes ÷ {h} habitants × 1 000 = {v}."
+    },
+    "emploines": {
+      "nom": "Taux d’emploi des 20-64 ans nés à l’étranger",
+      "unite": "%",
+      "aide": "Part des habitants de 20 à 64 ans nés à l’étranger qui ont un emploi. Le taux de tous les habitants est dans le thème Travail.",
+      "exemple": "Sur 1 000 habitants de 20 à 64 ans nés à l’étranger, {a} ont un emploi."
+    },
+    "superieur": {
+      "nom": "Diplômés du supérieur chez les 25-34 ans",
+      "unite": "%",
+      "aide": "Part des 25-34 ans qui ont un diplôme obtenu après le bac : BTS, licence, master, doctorat ou équivalent.",
+      "exemple": "Sur 1 000 habitants de 25 à 34 ans, {a} ont un diplôme du supérieur."
+    },
+    "college": {
+      "nom": "Niveau collège ou moins chez les 25-64 ans",
+      "unite": "%",
+      "aide": "Part des 25-64 ans sans diplôme au-dessus du collège : ni CAP, ni bac, ni équivalent.",
+      "exemple": "Sur 1 000 habitants de 25 à 64 ans, {a} n’ont pas de diplôme au-dessus du collège."
+    },
+    "decrochage": {
+      "nom": "Sortie précoce des études chez les 18-24 ans",
+      "unite": "%",
+      "aide": "Part des 18-24 ans qui ont un niveau collège au plus et ne suivent plus ni études ni formation.",
+      "exemple": "Sur 1 000 jeunes de 18 à 24 ans, {a} ont arrêté avec un niveau collège au plus."
+    },
+    "maths": {
+      "nom": "Élèves de 15 ans sous le niveau de base en maths",
+      "unite": "%",
+      "aide": "Part des élèves qui n’atteignent pas le niveau 2 de l’enquête internationale PISA, considéré comme le niveau de base.",
+      "exemple": "Sur 1 000 élèves de 15 ans, {a} n’atteignent pas le niveau de base en maths."
+    },
+    "emploi20": {
+      "nom": "Taux d’emploi des 20-24 ans",
+      "unite": "%",
+      "aide": "Part des 20-24 ans qui ont un emploi, y compris les apprentis et les étudiants qui travaillent.",
+      "exemple": "Sur 1 000 jeunes de 20 à 24 ans, {a} ont un emploi."
+    },
+    "insertion": {
+      "nom": "Taux d’emploi des jeunes diplômés",
+      "unite": "%",
+      "aide": "Part des 20-34 ans qui ont un emploi, parmi ceux qui ont fini leurs études depuis 1 à 3 ans avec au moins un CAP, un bac ou un équivalent.",
+      "exemple": "Sur 1 000 jeunes diplômés depuis 1 à 3 ans, {a} ont un emploi."
+    },
+    "surqualif": {
+      "nom": "Diplômés du supérieur surqualifiés, de 25 à 34 ans",
+      "unite": "%",
+      "aide": "Parmi les diplômés du supérieur qui ont un emploi, part de ceux dont le métier ne demande pas ce niveau de diplôme.",
+      "exemple": "Sur 1 000 diplômés du supérieur de 25 à 34 ans qui ont un emploi, {a} sont dans ce cas."
+    },
+    "salaire30": {
+      "nom": "Salaire brut des moins de 30 ans",
+      "unite": "€ par heure",
+      "aide": "Salaire médian : la moitié des salariés de moins de 30 ans gagne plus, l’autre moitié gagne moins. Entreprises d’au moins 10 salariés, sans l’administration publique ni les apprentis. Enquête menée tous les 4 ans.",
+      "exemple": "{v} € × 35 heures × 52 semaines ÷ 12 mois = {a} € bruts par mois, pour un temps plein de 35 heures."
+    }
+  },
+  "themes": {
+    "travail": "Travail",
+    "etudes": "Études et premier emploi",
+    "economie": "Économie",
+    "population": "Population",
+    "immigration": "Immigration",
+    "retraites": "Retraites",
+    "quotidien": "Vie quotidienne",
+    "tout": "Tout voir"
+  },
+  "remarques": {
+    "p": "provisoire",
+    "e": "estimation",
+    "d": "définition différente",
+    "b": "méthode modifiée"
+  },
+  "rubriques": {
+    "chef": "Chef du gouvernement",
+    "depuis": "En fonction depuis",
+    "partis": "Partis au gouvernement",
+    "situation": "Situation",
+    "echeance": "Prochaine échéance",
+    "etat": "Chef de l’État",
+    "bref": "En bref",
+    "age": "Âge légal en 2026",
+    "evolution": "Évolution prévue",
+    "qui": "Qui paie ?",
+    "calcul": "Calcul de la pension",
+    "duree": "Durée de cotisation",
+    "tot": "Partir plus tôt",
+    "salarie": "Cotisation du salarié",
+    "employeur": "Cotisation de l’employeur",
+    "change": "Ce qui change",
+    "mandat": "En fonction"
+  },
+  "pourcent": " ",
+  "groupes": {
+    "quand": "Quand partir ?",
+    "cotiser": "Combien cotiser ?",
+    "pension": "Combien toucher ?"
+  },
+  "notesThemes": {
+    "etudes": "Eurostat n’a pas de chiffre récent sur l’âge du premier emploi ni sur le premier salaire. L’emploi entre 20 et 24 ans et le salaire avant 30 ans sont les chiffres comparables les plus proches.",
+    "immigration": "Une personne née à l’étranger peut avoir la nationalité du pays, et une personne de nationalité étrangère peut y être née. Les arrivées comptent aussi les citoyens du pays qui reviennent. La protection temporaire, accordée aux personnes qui fuient l’Ukraine, n’est ni dans les titres de séjour ni dans les demandes d’asile."
+  },
+  "euroDevant": false,
+  "mentions": [
+    {
+      "titre": "Qui publie ce site",
+      "textes": [
+        "Ce site est publié par un particulier, à titre non professionnel. Il n’y a ni publicité ni vente.",
+        "Comme la loi le permet dans ce cas, son nom n’est pas affiché. Seul l’hébergeur est indiqué (article 1-1 de la loi du 21 juin 2004 pour la confiance dans l’économie numérique)."
+      ],
+      "liens": [
+        [
+          "Légifrance",
+          "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000801164"
+        ]
+      ]
+    },
+    {
+      "titre": "Qui l’héberge",
+      "textes": [
+        "GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis. Le service utilisé s’appelle GitHub Pages."
+      ],
+      "liens": [
+        [
+          "GitHub",
+          "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+        ]
+      ]
+    },
+    {
+      "titre": "Tes données",
+      "textes": [
+        "Le site n’a ni compte, ni cookie, ni mesure d’audience. Tes réponses au jeu ne sont ni enregistrées ni envoyées.",
+        "Tes choix d’affichage (pays, thème, indicateur et langue) sont gardés dans ton navigateur seulement. Tu peux les effacer en supprimant les données du site dans les réglages du navigateur.",
+        "GitHub enregistre l’adresse IP des visiteurs pour des raisons de sécurité."
+      ],
+      "liens": [
+        [
+          "GitHub Pages",
+          "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages"
+        ],
+        [
+          "Confidentialité chez GitHub",
+          "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+        ]
+      ]
+    },
+    {
+      "titre": "D’où vient le contenu",
+      "textes": [
+        "Les chiffres viennent d’Eurostat. Pour le reste, les sources sont citées sous chaque partie.",
+        "Police d’écriture : Archivo, sous licence libre SIL Open Font License 1.1."
+      ],
+      "liens": [
+        [
+          "Eurostat",
+          "https://ec.europa.eu/eurostat"
+        ],
+        [
+          "Archivo",
+          "https://github.com/Omnibus-Type/Archivo"
+        ]
+      ]
+    }
+  ]
+}

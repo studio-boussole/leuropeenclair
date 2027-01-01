@@ -1,0 +1,111 @@
+{
+  "FR": {
+    "gouvernement": {
+      "chef": "Sébastien Lecornu, Prime Minister",
+      "depuis": "September 2025, reappointed in October 2025",
+      "partis": "When formed in October 2025: Renaissance, Horizons, MoDem, UDI, one member of the Liot group, ministers from Les Républicains without their party’s agreement, and people with no party.",
+      "situation": "In office. Government reshuffled on 26 February 2026.",
+      "echeance": "Presidential election on 11 and 25 April 2027.",
+      "etat": "Emmanuel Macron, President of the Republic"
+    },
+    "retraite": {
+      "bref": "A basic pension based on the 25 best years, plus a points-based supplementary pension.",
+      "age": "62 years and 9 months for people born in 1964 or in the first quarter of 1965.",
+      "evolution": "Rises to 64 for people born from 1969 onwards.",
+      "qui": "Workers’ contributions pay for current pensions: this is called pay-as-you-go.",
+      "calcul": "Average pay over the 25 best years × rate (50% at most) × period contributed ÷ period required. Private-sector employees also receive Agirc-Arrco points.",
+      "duree": "170 quarters (42 and a half years) for the full rate, for people born in 1964. Full rate is automatic at 67.",
+      "tot": "Possible for long careers that began before the age of 16, 18, 20 or 21.",
+      "salarie": "6.9% of gross pay up to €4,075 per month, plus 0.4% of all pay. The supplementary pension comes on top.",
+      "employeur": "8.55% of gross pay up to €4,075 per month, plus 2.11% of all pay. The supplementary pension comes on top.",
+      "change": "The 2023 reform is suspended until January 2028. The 2027 social security budget, mostly upheld by the Constitutional Council on 30 December 2026, keeps this suspension."
+    },
+    "exemples": {
+      "calcul": "With average pay of €2,400 per month over the 25 best years and 170 quarters: 2,400 × 50% × 170 ÷ 170 = €1,200 per month. With 160 quarters and retirement at 67: 2,400 × 50% × 160 ÷ 170 = €1,129 per month. The supplementary pension comes on top.",
+      "salarie": "On gross pay of €3,000 per month: 3,000 × (6.9% + 0.4%) = €219. The supplementary pension adds 3,000 × (3.15% + 0.86%) = €120.30. Total: €339.30 taken from pay each month.",
+      "employeur": "For the same pay of €3,000: 3,000 × (8.55% + 2.11%) = €319.80. The supplementary pension adds 3,000 × (4.72% + 1.29%) = €180.30. Total: €500.10 paid on top of the salary each month."
+    }
+  },
+  "ES": {
+    "gouvernement": {
+      "chef": "Pedro Sánchez, acting Prime Minister",
+      "depuis": "June 2018",
+      "partis": "PSOE and Sumar (outgoing government).",
+      "situation": "The outgoing government has been acting as caretaker since the election of 29 November 2026. Seats: PP 134, PSOE 116, Vox 52, out of 350. An absolute majority is 176.",
+      "echeance": "The King proposed Alberto Núñez Feijóo (PP) as head of government on 29 December 2026. Investiture debate on 12 and 13 January 2027.",
+      "etat": "Felipe VI, King"
+    },
+    "retraite": {
+      "bref": "A pension based on the pay on which contributions were made and on career length.",
+      "age": "67 with less than 38 years and 6 months of contributions, 65 beyond that.",
+      "evolution": "No further increase planned: 2027 is the last step.",
+      "qui": "Workers’ contributions pay for current pensions: this is called pay-as-you-go.",
+      "calcul": "In 2027, average of the best 304 months out of the last 308, or of the last 300 if that is better. The pension is 50% of that after 15 years of contributions, and 100% from 37 years.",
+      "duree": "15 years at least.",
+      "tot": "Possible up to 2 years before the legal age, with 35 years of contributions.",
+      "salarie": "4.7% of gross pay, plus 0.17%. Also covers sick leave.",
+      "employeur": "23.6% of gross pay, plus 0.83%. Also covers sick leave.",
+      "change": "The legal age reached 67 in 2027, which completes the gradual increase."
+    },
+    "exemples": {
+      "calcul": "With pay of €2,000 per month over those 304 months: 304 × 2,000 ÷ 354.67 = €1,714, paid 14 times a year after 37 years of contributions, or about €24,000 per year. After 15 years of contributions, half of that: about €12,000 per year.",
+      "salarie": "On gross pay of €3,000 per month: 3,000 × (4.7% + 0.17%) = €146.10 taken from pay each month.",
+      "employeur": "For the same pay of €3,000: 3,000 × (23.6% + 0.83%) = €732.90 paid on top of the salary each month."
+    }
+  },
+  "IT": {
+    "gouvernement": {
+      "chef": "Giorgia Meloni, President of the Council of Ministers",
+      "depuis": "22 October 2022",
+      "partis": "Fratelli d’Italia, Lega, Forza Italia and Noi moderati.",
+      "situation": "In office.",
+      "echeance": "General election in 2027, date not set.",
+      "etat": "Sergio Mattarella, President of the Republic"
+    },
+    "retraite": {
+      "bref": "A virtual account: each person builds up contributions, which are converted into a pension on retirement.",
+      "age": "67 years and 1 month in 2027.",
+      "evolution": "67 years and 3 months in 2028.",
+      "qui": "Workers’ contributions pay for current pensions. The account is virtual: the money is not invested.",
+      "calcul": "Contributions uprated with GDP growth × a coefficient linked to the retirement age. A mixed rule applies to people who contributed before 1996.",
+      "duree": "20 years at least.",
+      "tot": "Possible in 2027 at any age after 42 years and 11 months of contributions for men, 41 years and 11 months for women. On a trial basis, also for people who were 64 with 39 years of contributions (38 for women) at the end of 2026, with a different pension calculation and an application by 30 April 2027.",
+      "salarie": "9.19% of gross pay. Also covers disability and survivors’ pensions.",
+      "employeur": "23.81% of gross pay. Also covers disability and survivors’ pensions.",
+      "change": "The age follows life expectancy. The contribution period required to retire earlier also rose by one month in 2027, and will rise by two months in 2028."
+    },
+    "exemples": {
+      "calcul": "With pay of €30,000 per year for 40 years: 30,000 × 33% = €9,900 credited to the account each year, so €396,000 after 40 years, before uprating. The coefficient at 67 is 5.514% in 2027: 396,000 × 5.514% = €21,835 per year. It rises slightly for each extra month.",
+      "salarie": "On gross pay of €3,000 per month: 3,000 × 9.19% = €275.70 taken from pay each month.",
+      "employeur": "For the same pay of €3,000: 3,000 × 23.81% = €714.30 paid on top of the salary each month."
+    }
+  },
+  "DE": {
+    "gouvernement": {
+      "chef": "Friedrich Merz, Chancellor",
+      "depuis": "6 May 2025",
+      "partis": "CDU, CSU and SPD.",
+      "situation": "In office.",
+      "echeance": "Election of the Federal President on 30 January 2027. General election in 2029.",
+      "etat": "Frank-Walter Steinmeier, Federal President"
+    },
+    "retraite": {
+      "bref": "Points earned each year according to pay, multiplied by the value of a point.",
+      "age": "66 years and 4 months for people born in 1960, 66 years and 6 months for those born in 1961.",
+      "evolution": "67 for people born from 1964 onwards.",
+      "qui": "Workers’ contributions pay for current pensions. Company or personal savings come on top.",
+      "calcul": "Points earned × value of a point, which is €42.52 per month since 1 July 2026.",
+      "duree": "5 years at least.",
+      "tot": "Possible 2 years earlier with no reduction after 45 years of contributions. With 35 years of contributions, possible from the age of 63, with 0.3% less for each month early.",
+      "salarie": "9.3% of gross pay. Also covers disability and survivors’ pensions.",
+      "employeur": "9.3% of gross pay. Also covers disability and survivors’ pensions.",
+      "change": "A reform is being discussed but has not been adopted. The government’s decision is expected in 2027."
+    },
+    "exemples": {
+      "calcul": "Earning the average wage (€53,452 per year in 2027, provisional figure) gives 1 point; earning half of it gives half a point. After 45 years on the average wage: 45 × €42.52 = €1,913.40 per month.",
+      "tot": "With 35 years of contributions and retirement 12 months before the set age: 12 × 0.3% = 3.6% less. A pension of €1,500 becomes 1,500 × 96.4% = €1,446 per month.",
+      "salarie": "On gross pay of €3,000 per month: 3,000 × 9.3% = €279 taken from pay each month.",
+      "employeur": "For the same pay of €3,000: 3,000 × 9.3% = €279 paid on top of the salary each month."
+    }
+  }
+}

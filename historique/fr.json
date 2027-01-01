@@ -1,0 +1,274 @@
+{
+  "FR": {
+    "2016-12": {
+      "chef": "Bernard Cazeneuve, Premier ministre",
+      "etat": "François Hollande, président de la République",
+      "partis": "Parti socialiste, Parti radical de gauche et Parti écologiste.",
+      "fin": "Le gouvernement démissionne après l’élection présidentielle de 2017.",
+      "lois": {
+        "sapin2": {
+          "nom": "Loi « Sapin 2 » contre la corruption",
+          "texte": "Crée l’Agence française anticorruption, un registre public des lobbyistes et une protection des lanceurs d’alerte."
+        },
+        "source": {
+          "nom": "Loi de finances pour 2017",
+          "texte": "Son article 60 crée le prélèvement à la source : l’impôt sur le revenu est payé au moment où le revenu est versé. Appliqué depuis le 1er janvier 2019."
+        },
+        "citoyennete": {
+          "nom": "Loi égalité et citoyenneté",
+          "texte": "Crée une réserve civique ouverte dès 16 ans et change les règles d’attribution des logements sociaux."
+        },
+        "securite": {
+          "nom": "Loi sur la sécurité publique",
+          "texte": "Fixe un cadre commun pour l’usage des armes par les policiers, les gendarmes, les douaniers et les militaires de l’opération Sentinelle."
+        },
+        "entrave": {
+          "nom": "Loi sur le délit d’entrave à l’avortement",
+          "texte": "Étend ce délit aux pratiques en ligne. Peine prévue : jusqu’à 2 ans de prison et 30 000 € d’amende."
+        },
+        "vigilance": {
+          "nom": "Loi sur le devoir de vigilance",
+          "texte": "Les entreprises d’au moins 5 000 salariés en France, ou 10 000 dans le monde, doivent publier et appliquer un plan de vigilance."
+        }
+      }
+    },
+    "2021-12": {
+      "chef": "Jean Castex, Premier ministre",
+      "etat": "Emmanuel Macron, président de la République",
+      "partis": "La République en marche, MoDem, Agir, Territoires de progrès, En commun et Parti radical.",
+      "fin": "Le gouvernement démissionne après l’élection présidentielle de 2022.",
+      "lois": {
+        "recherche": {
+          "nom": "Loi de programmation de la recherche",
+          "texte": "Prévoit 25 milliards d’euros de plus pour la recherche publique sur dix ans, de 2021 à 2030."
+        },
+        "bioethique": {
+          "nom": "Loi de bioéthique",
+          "texte": "Ouvre la procréation médicalement assistée aux couples de femmes et aux femmes célibataires."
+        },
+        "sanitaire": {
+          "nom": "Loi sur la gestion de la crise sanitaire",
+          "texte": "Étend le passe sanitaire à de nouveaux lieux, dont les restaurants, et rend le vaccin contre le Covid-19 obligatoire pour les soignants."
+        },
+        "climat": {
+          "nom": "Loi climat et résilience",
+          "texte": "Prévoit d’interdire par étapes la location des logements les moins bien isolés, et interdit certains vols intérieurs quand le train met moins de 2 h 30."
+        },
+        "republique": {
+          "nom": "Loi confortant le respect des principes de la République",
+          "texte": "Soumet l’instruction en famille à autorisation et demande un contrat d’engagement républicain aux associations subventionnées."
+        },
+        "rixain": {
+          "nom": "Loi « Rixain » sur l’égalité professionnelle",
+          "texte": "Fixe un quota de 40 % de femmes aux postes de direction des grandes entreprises."
+        },
+        "ivg": {
+          "nom": "Loi sur le délai de l’avortement",
+          "texte": "Fait passer le délai légal de 12 à 14 semaines."
+        }
+      }
+    }
+  },
+  "ES": {
+    "2016-12": {
+      "chef": "Mariano Rajoy, président du gouvernement",
+      "etat": "Felipe VI, roi",
+      "partis": "Partido Popular (PP), gouvernement minoritaire.",
+      "fin": "Le Congrès renverse le gouvernement par une motion de censure.",
+      "lois": {
+        "smi": {
+          "nom": "Décret sur le salaire minimum 2017",
+          "texte": "Augmente le salaire minimum de 8 %, à 707,70 € par mois."
+        },
+        "suelo": {
+          "nom": "Décret-loi sur les « clauses plancher »",
+          "texte": "Crée une procédure gratuite, sans juge, pour demander à sa banque le remboursement de ces clauses des prêts immobiliers à taux variable."
+        },
+        "autonomos": {
+          "nom": "Loi sur le travail indépendant",
+          "texte": "Fait passer de 6 à 12 mois la période initiale de cotisations réduites pour les nouveaux indépendants."
+        },
+        "art155": {
+          "nom": "Application de l’article 155 de la Constitution",
+          "texte": "Le Sénat approuve les mesures demandées par le gouvernement en Catalogne : destitution du gouvernement régional et élections le 21 décembre 2017."
+        },
+        "contrats": {
+          "nom": "Loi sur les contrats publics",
+          "texte": "Supprime les contrats passés sans publicité et demande de découper les grands marchés en lots."
+        }
+      }
+    },
+    "2021-12": {
+      "chef": "Pedro Sánchez, président du gouvernement",
+      "etat": "Felipe VI, roi",
+      "partis": "PSOE et Unidas Podemos, en coalition.",
+      "fin": "Un nouveau gouvernement Sánchez lui succède après les élections de 2023.",
+      "lois": {
+        "imv": {
+          "nom": "Décret-loi sur le revenu minimum vital",
+          "texte": "Crée un revenu garanti par l’État, fixé au départ à 462 € par mois pour une personne seule."
+        },
+        "euthanasie": {
+          "nom": "Loi sur l’euthanasie",
+          "texte": "Autorise l’aide à mourir pour les adultes atteints d’une maladie grave et incurable, ou d’une affection grave, chronique et invalidante, après deux demandes."
+        },
+        "climat": {
+          "nom": "Loi sur le changement climatique",
+          "texte": "Fixe un objectif de baisse des émissions de 23 % en 2030 par rapport à 1990, et la neutralité climatique d’ici 2050."
+        },
+        "travail": {
+          "nom": "Décret-loi sur le travail",
+          "texte": "Fait du contrat à durée indéterminée la règle et supprime le contrat temporaire lié à un chantier ou à un projet."
+        },
+        "pensions": {
+          "nom": "Loi sur les pensions",
+          "texte": "Augmente les pensions chaque 1er janvier selon l’inflation moyenne de l’année précédente."
+        },
+        "consentement": {
+          "nom": "Loi sur la liberté sexuelle, dite « solo sí es sí »",
+          "texte": "Définit l’agression sexuelle par l’absence de consentement et supprime la distinction entre abus et agression."
+        },
+        "logement": {
+          "nom": "Loi sur le logement",
+          "texte": "Limite les loyers dans les zones déclarées tendues et met les frais d’agence à la charge du propriétaire."
+        }
+      }
+    }
+  },
+  "IT": {
+    "2016-12": {
+      "chef": "Paolo Gentiloni, président du Conseil",
+      "etat": "Sergio Mattarella, président de la République",
+      "partis": "Parti démocrate, Nouveau Centre-droit (devenu Alternative populaire en 2017) et Centristes pour l’Europe.",
+      "fin": "Un nouveau gouvernement lui succède après les élections de mars 2018.",
+      "lois": {
+        "banques": {
+          "nom": "Décret-loi sur les banques",
+          "texte": "Crée un fonds de 20 milliards d’euros pour garantir ou recapitaliser des banques en difficulté."
+        },
+        "vaccins": {
+          "nom": "Loi sur les vaccins",
+          "texte": "Rend dix vaccins obligatoires jusqu’à 16 ans. Ils sont exigés pour entrer à la crèche et à l’école maternelle."
+        },
+        "concurrence": {
+          "nom": "Loi sur la concurrence",
+          "texte": "Change les règles dans l’assurance auto, les télécoms, l’énergie et les pharmacies, et prévoit la fin des prix réglementés du gaz et de l’électricité."
+        },
+        "rei": {
+          "nom": "Décret sur le revenu d’inclusion",
+          "texte": "Crée une aide unique contre la pauvreté, versée avec un accompagnement : jusqu’à environ 485 € par mois pour les familles les plus nombreuses."
+        },
+        "electorale": {
+          "nom": "Loi électorale, dite « Rosatellum »",
+          "texte": "Trois sièges de députés sur huit vont au candidat arrivé en tête dans sa circonscription, les autres sont répartis à la proportionnelle."
+        },
+        "biotestament": {
+          "nom": "Loi sur le consentement aux soins",
+          "texte": "Permet d’écrire à l’avance ses volontés sur les soins, au cas où l’on ne pourrait plus décider. Tout soin demande un consentement."
+        }
+      }
+    },
+    "2021-12": {
+      "chef": "Mario Draghi, président du Conseil",
+      "etat": "Sergio Mattarella, président de la République",
+      "partis": "À la formation : Mouvement 5 étoiles, Lega, Parti démocrate, Forza Italia, Italia Viva, Article 1 et des ministres sans parti.",
+      "fin": "Draghi démissionne le 21 juillet 2022. Un nouveau gouvernement lui succède après les élections de septembre.",
+      "lois": {
+        "pnrr": {
+          "nom": "Décret-loi sur le plan de relance",
+          "texte": "Organise le pilotage du plan de relance italien (PNRR) et simplifie des procédures, par exemple pour les travaux publics."
+        },
+        "greenpass": {
+          "nom": "Décret-loi sur le passe sanitaire au travail",
+          "texte": "Rend le passe Covid-19 obligatoire pour accéder à son lieu de travail à partir du 15 octobre 2021."
+        },
+        "penal": {
+          "nom": "Loi sur le procès pénal",
+          "texte": "Limite en principe la durée des recours : deux ans en appel et un an en cassation, avec des exceptions."
+        },
+        "parite": {
+          "nom": "Loi sur l’égalité salariale",
+          "texte": "Oblige les entreprises de plus de 50 salariés, contre 100 auparavant, à publier un rapport sur la situation des femmes et des hommes."
+        },
+        "enfants": {
+          "nom": "Décret sur l’allocation unique pour enfants",
+          "texte": "Crée une allocation mensuelle pour les enfants à charge, calculée selon les ressources de la famille, depuis le 1er mars 2022."
+        },
+        "environnement": {
+          "nom": "Loi constitutionnelle sur l’environnement",
+          "texte": "Inscrit dans la Constitution la protection de l’environnement, de la biodiversité et des écosystèmes."
+        }
+      }
+    }
+  },
+  "DE": {
+    "2016-12": {
+      "chef": "Angela Merkel, chancelière",
+      "etat": "Joachim Gauck, président fédéral, puis Frank-Walter Steinmeier à partir de mars 2017",
+      "partis": "CDU, CSU et SPD.",
+      "fin": "Le gouvernement assure l’intérim à partir du 24 octobre 2017. Un nouveau gouvernement Merkel lui succède.",
+      "lois": {
+        "retraite63": {
+          "nom": "Loi sur les retraites",
+          "texte": "Permet de partir dès 63 ans sans perte après 45 ans de cotisation, un âge qui remonte ensuite par étapes. Augmente la pension des parents d’enfants nés avant 1992."
+        },
+        "smic": {
+          "nom": "Loi sur le salaire minimum",
+          "texte": "Crée le premier salaire minimum national : 8,50 € brut de l’heure à partir de 2015, avec des exceptions."
+        },
+        "quota": {
+          "nom": "Loi sur les femmes aux postes de direction",
+          "texte": "Fixe un quota de 30 % dans les conseils de surveillance de grandes entreprises cotées à partir de 2016."
+        },
+        "integration": {
+          "nom": "Loi sur l’intégration",
+          "texte": "Fixe pour trois ans la région de résidence des réfugiés reconnus, avec des exceptions, et protège de l’expulsion pendant une formation professionnelle."
+        },
+        "eeg": {
+          "nom": "Loi sur les énergies renouvelables",
+          "texte": "Les aides à l’électricité renouvelable sont fixées par appels d’offres depuis janvier 2017, et non plus par l’État."
+        },
+        "mariage": {
+          "nom": "Loi sur le mariage des couples de même sexe",
+          "texte": "Ouvre le mariage aux couples de même sexe à partir du 1er octobre 2017."
+        }
+      }
+    },
+    "2021-12": {
+      "chef": "Olaf Scholz, chancelier",
+      "etat": "Frank-Walter Steinmeier, président fédéral",
+      "partis": "SPD, Verts et FDP. Le FDP quitte la coalition en novembre 2024.",
+      "fin": "Un nouveau gouvernement lui succède après les élections de février 2025.",
+      "lois": {
+        "smic12": {
+          "nom": "Loi augmentant le salaire minimum",
+          "texte": "Porte le salaire minimum à 12 € brut de l’heure à partir du 1er octobre 2022."
+        },
+        "armee": {
+          "nom": "Loi sur le fonds spécial pour l’armée",
+          "texte": "Autorise l’État à emprunter jusqu’à 100 milliards d’euros pour équiper l’armée."
+        },
+        "burgergeld": {
+          "nom": "Loi sur le « Bürgergeld »",
+          "texte": "Rebaptise et modifie l’aide sociale aux demandeurs d’emploi. Montant de base en 2023 : 502 € par mois pour une personne seule."
+        },
+        "travailleurs": {
+          "nom": "Loi sur l’immigration de travailleurs qualifiés",
+          "texte": "Crée une « carte des chances » : un an pour chercher un emploi en Allemagne, pour des personnes qualifiées venant de pays hors UE. Disponible depuis juin 2024."
+        },
+        "chauffage": {
+          "nom": "Loi sur le chauffage des bâtiments",
+          "texte": "Prévoit au moins 65 % d’énergie renouvelable pour les nouveaux chauffages, dès 2024 dans les zones de construction neuve et plus tard ailleurs."
+        },
+        "nationalite": {
+          "nom": "Loi sur la nationalité",
+          "texte": "Permet de demander la nationalité après cinq ans de résidence au lieu de huit, et autorise la double nationalité."
+        },
+        "cannabis": {
+          "nom": "Loi sur le cannabis",
+          "texte": "Autorise les adultes à posséder jusqu’à 25 g de cannabis dans l’espace public et à cultiver jusqu’à trois plantes, depuis le 1er avril 2024."
+        }
+      }
+    }
+  }
+}
